@@ -35,3 +35,4 @@ jobs:
         with:
           name: AVATAR_NST_rebuilt
           path: AVATAR_NST_rebuilt.jar
+

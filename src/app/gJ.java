@@ -92,18 +92,18 @@ implements Runnable {
             gJ.a(gJ.a(gJ.class.getResourceAsStream("/arrows.bin")));
         }
         catch (Throwable throwable) {
-            fr.a("n\u1ea1p m\u1eabu m\u0169i t\u00ean", throwable);
+            fr.a("nạp mẫu mũi tên", throwable);
         }
         finally {
             cfr_renamed_0 = false;
         }
         int[][][][] nArray = gJ.a();
         if (gJ.A()) {
-            fr.B("FISH n\u1ea1p m\u1eabu m\u0169i t\u00ean trong jar: " + nArray[0].length + "/" + nArray[1].length + "/" + nArray[2].length + "/" + nArray[3].length);
+            fr.B("FISH nạp mẫu mũi tên trong jar: " + nArray[0].length + "/" + nArray[1].length + "/" + nArray[2].length + "/" + nArray[3].length);
             fv.a.eu();
             return;
         }
-        fL.K("Thi\u1ebfu d\u1eef li\u1ec7u m\u0169i t\u00ean trong jar!");
+        fL.K("Thiếu dữ liệu mũi tên trong jar!");
     }
 
     public static int b(int[][] nArray) {

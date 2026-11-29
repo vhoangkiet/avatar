@@ -21,7 +21,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto cho \u0103n xin";
+        return "Auto cho ăn xin";
     }
 
     @Override
@@ -30,7 +30,7 @@ extends fh {
         if (this.gS > 0 && this.me >= this.gS) {
             fi.eL();
             fU.f(1500L);
-            fL.K("\u0110\u00e3 cho \u0103n xin: " + this.me + " / " + this.gS + " l\u1ea7n!");
+            fL.K("Đã cho ăn xin: " + this.me + " / " + this.gS + " lần!");
             return;
         }
         if (this.a(180000L)) {
@@ -40,15 +40,15 @@ extends fh {
         }
         if (!fv2.L()) {
             if (hE.a.aj() < 100 && this.boolean_w()) {
-                fr.B("\u0102N XIN kh\u00f4ng \u0111\u1ee7 xu, tr\u1ea3 quy\u1ec1n cho " + this.fh_a());
-                fL.J("Kh\u00f4ng \u0111\u1ee7 xu cho \u0103n xin");
+                fr.B("ĂN XIN không đủ xu, trả quyền cho " + this.fh_a());
+                fL.J("Không đủ xu cho ăn xin");
                 fi.eJ();
                 return;
             }
             if (hE.a.aj() < 100) {
                 fi.eL();
                 fU.f(1500L);
-                fL.K("Kh\u00f4ng \u0111\u1ee7 xu!\nS\u1ed1 l\u1eabn \u0111\u00e3 cho: " + this.me + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH") + " l\u1ea7n!");
+                fL.K("Không đủ xu!\nSố lẫn đã cho: " + this.me + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH") + " lần!");
                 return;
             }
             if (fv2.w() == 23) {
@@ -67,7 +67,7 @@ extends fh {
     }
 
     public static void hS() {
-        fd.var_dd_a.a("Nh\u1eadp s\u1ed1 l\u1ea7n (\u0111\u1ec3 tr\u1ed1ng: KGH)", new a(), 1);
+        fd.var_dd_a.a("Nhập số lần (để trống: KGH)", new a(), 1);
     }
 
     private boolean b(fv fv2) {
@@ -141,11 +141,11 @@ extends fh {
     @Override
     protected void void_a(Graphics graphics, int n2) {
         fz.a(graphics, this.B(), n2);
-        fz.a(graphics, "Khu hi\u1ec7n t\u1ea1i: " + fv.a.B(), n2 + 14);
+        fz.a(graphics, "Khu hiện tại: " + fv.a.B(), n2 + 14);
     }
 
     public String B() {
-        return "S\u1ed1 l\u1ea7n cho: " + this.me + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH");
+        return "Số lần cho: " + this.me + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH");
     }
 
     static final class a
@@ -175,7 +175,7 @@ extends fh {
             }
             Vector<G> vector = new Vector<G>();
             vector.addElement(new G("OK", new b()));
-            fd.a("Nh\u1eadp s\u1ed1 l\u1ea7n cho ho\u1eb7c \u0111\u1ec3 tr\u1ed1ng \u0111\u1ec3 cho kh\u00f4ng gi\u1edbi h\u1ea1n!", vector);
+            fd.a("Nhập số lần cho hoặc để trống để cho không giới hạn!", vector);
         }
 
     }

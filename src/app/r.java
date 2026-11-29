@@ -104,7 +104,7 @@ extends dF {
             case 6: {
                 Vector<G> vector = new Vector<G>();
                 vector.addElement(new G(et.aj, 5));
-                vector.addElement(new G("\u0110\u1ebfn b\u00e0n", 6));
+                vector.addElement(new G("Đến bàn", 6));
                 vector.addElement(dp.a().M);
                 vector.addElement(new G(et.bn, 7));
                 dr.a().a(vector, 0);
@@ -113,7 +113,7 @@ extends dF {
     }
 
     public final void an() {
-        fd.a("Hi\u1ec7n t\u1ea1i b\u1ea1n kh\u00f4ng \u0111\u1ee7 X\u00e8ng \u0111\u1ec3 tham gia m\u00e0n ch\u01a1i, b\u1ea1n c\u00f3 mu\u1ed1n n\u1ea1p th\u00eam X\u00e8ng kh\u00f4ng?", new cM(this));
+        fd.a("Hiện tại bạn không đủ Xèng để tham gia màn chơi, bạn có muốn nạp thêm Xèng không?", new cM(this));
     }
 
     @Override
@@ -158,7 +158,7 @@ extends dF {
     @Override
     public final void paint(Graphics graphics) {
         fd.N(graphics);
-        ei.a(graphics, "Ph\u00f2ng " + ei.var_java_lang_String_p + " " + this.T);
+        ei.a(graphics, "Phòng " + ei.var_java_lang_String_p + " " + this.T);
         this.c(graphics);
         dI.c(graphics, ((g)this).a, this.b, ((g)this).c);
         fd.M(graphics);

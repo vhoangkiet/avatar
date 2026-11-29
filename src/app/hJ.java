@@ -51,9 +51,9 @@ extends fh {
         }
         this.L = hJ.c();
         this.gm = "avatar";
-        this.ao[0] = "Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 nh\u1eadn \u0111\u01b0\u1ee3c";
+        this.ao[0] = "Chúc mừng bạn đã nhận được";
         this.ao[1] = "";
-        this.ao[2] = "S\u1ed1 l\u01b0\u1ee3ng";
+        this.ao[2] = "Số lượng";
         this.h();
     }
 
@@ -126,9 +126,9 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Khu hi\u1ec7n t\u1ea1i: " + fv.a.B(), n2);
+        fz.a(graphics, "Khu hiện tại: " + fv.a.B(), n2);
         if (mI != -1 && mJ != -1) {
-            fz.a(graphics, "S\u1ed1 l\u01b0\u1ee3ng: " + mI + "/" + mJ, n2 + 14);
+            fz.a(graphics, "Số lượng: " + mI + "/" + mJ, n2 + 14);
         }
     }
 
@@ -137,7 +137,7 @@ extends fh {
             this.mK = 1;
         }
         if (this.mK <= 0) {
-            int n3 = fv2.g("t\u1ef1 \u0111\u1ed9ng \u0111\u00e1nh");
+            int n3 = fv2.g("tự động đánh");
             if (n3 != -1) {
                 this.mK -= 1;
                 fv2.Z(n3, -1);
@@ -201,17 +201,17 @@ extends fh {
     }
 
     private boolean v(String string) {
-        if (string.startsWith("Khu v\u1ef1c \u0111\u00e3 \u0111\u1ea7y")) {
+        if (string.startsWith("Khu vực đã đầy")) {
             fH.a.fR();
             fv.a.eu();
             if (eK && mo != mF) {
-                fL.j(150, "Khu " + this.lD + " \u0111\u00e3 \u0111\u1ea7y.");
+                fL.j(150, "Khu " + this.lD + " đã đầy.");
                 this.jl();
             }
             return true;
         }
-        if (!string.startsWith("\u0110i ch\u1ea7m ch\u1eadm th\u00f4i ch\u1ee9 b\u1ea1n") && !string.startsWith("B\u1ea1n \u0111\u00e3 \u1edf khu v\u1ef1c n\u00e0y")) {
-            if (!fQ.bT && !fQ.cq && !fJ.L() && string.startsWith("Th\u00e0nh ph\u1ed1 t\u1ea1m d\u1eebng \u0111\u1ec3 b\u1ea3o tr\u00ec")) {
+        if (!string.startsWith("Đi chầm chậm thôi chứ bạn") && !string.startsWith("Bạn đã ở khu vực này")) {
+            if (!fQ.bT && !fQ.cq && !fJ.L() && string.startsWith("Thành phố tạm dừng để bảo trì")) {
                 fJ.eA();
                 fQ.d(900000L);
                 return true;
@@ -239,20 +239,20 @@ extends fh {
                 fi.b(var2_2.c());
             } else {
                 fi.eL();
-                fL.K("\u0110\u00e3 nh\u1eadn \u0111\u1ee7 s\u1ed1 qu\u00e0!");
+                fL.K("Đã nhận đủ số quà!");
             }
             this.h();
             return;
         }
         if (this.ap == null) {
             fi.eL();
-            fL.K("Ch\u01b0a c\u00e0i \u0111\u1eb7t danh s\u00e1ch nh\u00e2n v\u1eadt");
+            fL.K("Chưa cài đặt danh sách nhân vật");
             return;
         }
         if (!fv2.L()) {
             if (this.lv < 0) {
                 if (this.L.length < 2) {
-                    fL.K("Ch\u01b0a c\u00e0i \u0111\u1eb7t danh s\u00e1ch map!");
+                    fL.K("Chưa cài đặt danh sách map!");
                     fi.eL();
                     return;
                 }
@@ -310,24 +310,24 @@ extends fh {
     @Override
     protected boolean boolean_b(String string) {
         String string2;
-        if ((string2 = string.toLowerCase().trim()).startsWith("b\u1ea1n \u0111\u00e3 b\u1eadt") || string2.startsWith("b\u1ea1n \u0111\u00e3 t\u1eaft")) {
-            if (string2.indexOf("t\u1ef1 \u0111\u1ed9ng t\u1ea5n c\u00f4ng") == -1) {
+        if ((string2 = string.toLowerCase().trim()).startsWith("bạn đã bật") || string2.startsWith("bạn đã tắt")) {
+            if (string2.indexOf("tự động tấn công") == -1) {
                 return false;
             }
-            this.mK = string2.startsWith("b\u1ea1n \u0111\u00e3 b\u1eadt") ? 1 : 0;
+            this.mK = string2.startsWith("bạn đã bật") ? 1 : 0;
             fH.e.fR();
             return true;
         }
-        if (string2.equals("hihi c\u00e1c b\u1ea1n l\u1ea1i g\u1ea7n \u0111\u00e2y nh\u1eadn qu\u00e0 n\u00e8")) {
+        if (string2.equals("hihi các bạn lại gần đây nhận quà nè")) {
             return true;
         }
-        if (!string2.startsWith("n\u00e9m t\u1eeb t\u1eeb") && !string2.startsWith("b\u1ea1n \u0111\u00e1nh nhanh qu\u00e1")) {
-            if (string2.startsWith("b\u1ea1n c\u1ea7n") && string2.indexOf("\u0111\u1ec3 t\u1ea5n c\u00f4ng") != -1) {
+        if (!string2.startsWith("ném từ từ") && !string2.startsWith("bạn đánh nhanh quá")) {
+            if (string2.startsWith("bạn cần") && string2.indexOf("để tấn công") != -1) {
                 this.cr = true;
                 this.jm();
                 return false;
             }
-            if (string2.startsWith("b\u1ea1n \u0111\u00e3 t\u1ea5n c\u00f4ng") && string2.endsWith("v\u00e0o ng\u00e0y mai nh\u00e9")) {
+            if (string2.startsWith("bạn đã tấn công") && string2.endsWith("vào ngày mai nhé")) {
                 mJ = mI;
                 this.cr = true;
                 this.jm();
@@ -377,12 +377,12 @@ extends fh {
 
     boolean t(String string) {
         boolean bl2;
-        String string2 = string.startsWith("ch\u00fac m\u1eebng ") ? string.substring(10).trim() : string;
+        String string2 = string.startsWith("chúc mừng ") ? string.substring(10).trim() : string;
         String string3 = this.ao[0].toLowerCase();
-        if (string3.startsWith("ch\u00fac m\u1eebng ")) {
+        if (string3.startsWith("chúc mừng ")) {
             string3 = string3.substring(10).trim();
         }
-        boolean bl3 = bl2 = string2.startsWith(string3) || string2.startsWith("b\u1ea1n nh\u1eadn \u0111\u01b0\u1ee3c") ? true : false;
+        boolean bl3 = bl2 = string2.startsWith(string3) || string2.startsWith("bạn nhận được") ? true : false;
         if (this.ao[1] != null && this.ao[1].length() > 0) {
             if (bl2 && string2.indexOf(this.ao[1].toLowerCase()) != -1) {
                 return true;
@@ -410,7 +410,7 @@ extends fh {
             if (System.currentTimeMillis() - this.bu <= 6000L) break;
             this.bu = System.currentTimeMillis();
             this.jj();
-            fL.J("\u0110\u00e3 t\u00ecm th\u1ea5y IG: " + n4.var_java_lang_String_a);
+            fL.J("Đã tìm thấy IG: " + n4.var_java_lang_String_a);
             break;
         }
         if (n3 != null) {
@@ -547,7 +547,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto T\u00ecm IG";
+        return "Auto Tìm IG";
     }
 
     public static interface a {

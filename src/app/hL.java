@@ -29,19 +29,19 @@ implements CommandListener {
     private static boolean eS;
 
     public hL() {
-        super("C\u00e0i \u0111\u1eb7t \u0111\u00e1nh boss");
+        super("Cài đặt đánh boss");
         String[] stringArray = new String[1];
-        stringArray[0] = "\u0110\u00e2y l\u00e0 acc ch\u00ednh";
-        this.G = new ChoiceGroup("Buff nick n\u00e0y?", 2, stringArray, null);
-        this.Y = new TextField("S\u1ed1 l\u01b0\u1ee3ng acc c\u1ee7a b\u1ea1n:", String.valueOf(mR), 2, 2);
-        this.N = new Command("\u0110\u00e1nh", 4, 0);
+        stringArray[0] = "Đây là acc chính";
+        this.G = new ChoiceGroup("Buff nick này?", 2, stringArray, null);
+        this.Y = new TextField("Số lượng acc của bạn:", String.valueOf(mR), 2, 2);
+        this.N = new Command("Đánh", 4, 0);
         hL hL2 = this;
         hL2.append((Item)hL2.G);
         hL hL3 = this;
         hL3.append((Item)hL3.Y);
         hL hL4 = this;
         hL4.addCommand(hL4.N);
-        this.addCommand(new Command("H\u1ee7y", 7, 0));
+        this.addCommand(new Command("Hủy", 7, 0));
         hL hL5 = this;
         hL5.setCommandListener(hL5);
         this.G.setSelectedIndex(0, eS);

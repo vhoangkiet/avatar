@@ -101,13 +101,13 @@ extends fh {
         this.var_fV$1_a = new fF(){
             @Override
             public boolean a(int n2, byte by2, String string, String[] stringArray) {
-                fV.this.B("popup -77 id=" + n2 + " ki\u1ec3u=" + by2 + ": " + string + " | n\u00fat: " + fV.a(stringArray));
+                fV.this.B("popup -77 id=" + n2 + " kiểu=" + by2 + ": " + string + " | nút: " + fV.a(stringArray));
                 return false;
             }
 
             @Override
             public boolean g(String string) {
-                fV.this.B("ch\u1eef server: ".concat(String.valueOf(string)));
+                fV.this.B("chữ server: ".concat(String.valueOf(string)));
                 return false;
             }
 
@@ -142,23 +142,23 @@ extends fh {
         af = 300000L;
         R = 5000L;
         String[] stringArray = new String[17];
-        stringArray[0] = "t\u00ecm v\u1ee3/ch\u1ed3ng";
-        stringArray[1] = "ch\u1edd gi\u1edd";
-        stringArray[2] = "v\u1ec1 Khu c\u01b0\u1edbi";
-        stringArray[3] = "c\u1eadp nh\u1eadt nhi\u1ec7m v\u1ee5";
-        stringArray[4] = "h\u1ecfi ch\u1ee7 h\u00f4n";
-        stringArray[5] = "ch\u1edd danh s\u00e1ch";
-        stringArray[6] = "l\u00e0m vi\u1ec7c";
-        stringArray[7] = "quay l\u1ea1i Khu c\u01b0\u1edbi";
-        stringArray[8] = "nh\u1eafn tin";
-        stringArray[9] = "c\u00e2u c\u00e1";
-        stringArray[10] = "v\u1ec1 nh\u00e0";
-        stringArray[11] = "ch\u1edd v\u1ee3 v\u00e0o nh\u00e0";
-        stringArray[12] = "\u0111\u00e1nh/h\u00f4n/mua";
-        stringArray[13] = "ch\u0103m s\u00f3c farm v\u1ee3";
-        stringArray[14] = "ra Khu ngo\u1ea1i \u00f4";
-        stringArray[15] = "ch\u1edd v\u1ee3 t\u1edbi";
-        stringArray[16] = "t\u1eb7ng qu\u00e0";
+        stringArray[0] = "tìm vợ/chồng";
+        stringArray[1] = "chờ giờ";
+        stringArray[2] = "về Khu cưới";
+        stringArray[3] = "cập nhật nhiệm vụ";
+        stringArray[4] = "hỏi chủ hôn";
+        stringArray[5] = "chờ danh sách";
+        stringArray[6] = "làm việc";
+        stringArray[7] = "quay lại Khu cưới";
+        stringArray[8] = "nhắn tin";
+        stringArray[9] = "câu cá";
+        stringArray[10] = "về nhà";
+        stringArray[11] = "chờ vợ vào nhà";
+        stringArray[12] = "đánh/hôn/mua";
+        stringArray[13] = "chăm sóc farm vợ";
+        stringArray[14] = "ra Khu ngoại ô";
+        stringArray[15] = "chờ vợ tới";
+        stringArray[16] = "tặng quà";
         var_java_lang_String_arr_U = stringArray;
         ag = 600000L;
         c = new Random();
@@ -172,9 +172,9 @@ extends fh {
             if (d2 != null && d2.fD.equals(this.var_java_lang_String_arr_W[i2]) && d2.jL == this.H[i2] && d2.jK <= this.I[i2]) {
                 int n2 = i2;
                 this.J[n2] = this.J[n2] + 1;
-                this.B("ti\u1ebfn \u0111\u1ed9 " + d2.fD + " kh\u00f4ng t\u0103ng sau khi l\u00e0m (" + d2.jK + "/" + d2.jL + "), l\u1ea7n " + this.J[i2]);
+                this.B("tiến độ " + d2.fD + " không tăng sau khi làm (" + d2.jK + "/" + d2.jL + "), lần " + this.J[i2]);
                 if (this.J[i2] < (i2 != 5 && i2 != 6 ? 2 : 1)) continue;
-                string = "\u0111\u00e3 l\u00e0m \"" + d2.fD + "\" m\u00e0 ti\u1ebfn \u0111\u1ed9 v\u1eabn " + d2.jK + "/" + d2.jL;
+                string = "đã làm \"" + d2.fD + "\" mà tiến độ vẫn " + d2.jK + "/" + d2.jL;
                 this.n(i2, string);
                 continue;
             }
@@ -206,7 +206,7 @@ extends fh {
             if (fV2 != null) {
                 fV2.jc += 1;
                 fF.b(fV2.var_fV$1_a);
-                fV2.B("t\u1eaft");
+                fV2.B("tắt");
             }
             return;
         }
@@ -242,17 +242,17 @@ extends fh {
         if (this.cs) {
             if (this.fu != null && this.fv == null && l2 >= this.aj && l2 < this.ak) {
                 this.aj = l2 + ac;
-                this.B("g\u1eedi l\u1ea1i v\u1ee3 v\u00ec ch\u01b0a tr\u1ea3 l\u1eddi: " + this.fu);
+                this.B("gửi lại vợ vì chưa trả lời: " + this.fu);
                 fV fV2 = this;
                 fV2.N(fV2.fu);
             }
             if (this.cU == 9 && this.jb == 2 && this.jo + this.jq >= this.jp) {
-                this.B("\u0111\u1ee7 c\u00e1 " + this.jo + " c\u1ee7a m\u00ecnh + " + this.jq + " c\u1ee7a v\u1ee3 / " + this.jp + ", l\u1ea5y l\u1ea1i quy\u1ec1n");
+                this.B("đủ cá " + this.jo + " của mình + " + this.jq + " của vợ / " + this.jp + ", lấy lại quyền");
                 this.var_fW_a.d(this);
                 return;
             }
             if (this.cU == 1 && this.jb == 1 && l2 >= this.Q) {
-                this.B("t\u1edbi gi\u1edd l\u00e0m nhi\u1ec7m v\u1ee5, l\u1ea5y l\u1ea1i quy\u1ec1n");
+                this.B("tới giờ làm nhiệm vụ, lấy lại quyền");
                 this.var_fW_a.d(this);
                 return;
             }
@@ -272,7 +272,7 @@ extends fh {
             for (int i2 = 0; i2 < a2.aR.size(); ++i2) {
                 stringBuffer.append(" [").append(i2).append("] ").append(a2.j(i2));
             }
-            fV2.B("g\u00f3i -81 \"" + string + "\" ti\u00eau \u0111\u1ec1 \"" + a2.p + "\" id=" + a2.fq + " trang=" + a2.jC + ":" + stringBuffer + " | n\u00fat: " + fV.a(a2.aa));
+            fV2.B("gói -81 \"" + string + "\" tiêu đề \"" + a2.p + "\" id=" + a2.fq + " trang=" + a2.jC + ":" + stringBuffer + " | nút: " + fV.a(a2.aa));
             fV2.var_gb$a_a = a2;
             return true;
         }
@@ -284,8 +284,8 @@ extends fh {
         this.cs = this.var_fW_a.J() == 1 ? true : false;
         Object[] objectArray = this.var_fW_a.a();
         if (objectArray == null) {
-            this.B("d\u1eebng v\u00ec kh\u00f4ng th\u1ea5y v\u1ee3/ch\u1ed3ng trong danh s\u00e1ch b\u1ea1n");
-            this.var_fW_a.K("Kh\u00f4ng t\u00ecm th\u1ea5y v\u1ee3 ho\u1eb7c ch\u1ed3ng trong danh s\u00e1ch b\u1ea1n b\u00e8!");
+            this.B("dừng vì không thấy vợ/chồng trong danh sách bạn");
+            this.var_fW_a.K("Không tìm thấy vợ hoặc chồng trong danh sách bạn bè!");
             this.var_fW_a.eL();
             fV.fS();
             return;
@@ -293,7 +293,7 @@ extends fh {
         this.ja = (Integer)objectArray[0];
         this.fs = (String)objectArray[1];
         this.ah = this.var_fW_a.c();
-        this.B("v\u1ee3/ch\u1ed3ng: " + this.fs + " (" + this.ja + ")");
+        this.B("vợ/chồng: " + this.fs + " (" + this.ja + ")");
         if (this.cs) {
             this.l(fX.a("DONE", this.ft, this.fs) == 1 ? 1 : 0);
             this.l(1, "");
@@ -304,14 +304,14 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Nhi\u1ec7m v\u1ee5 c\u1eb7p \u0111\u00f4i";
+        return "Nhiệm vụ cặp đôi";
     }
 
     public static void fW() {
         fV fV2;
         if ((fV2 = fV.fV_a()) != null) {
             fV2.ap = fV2.var_fW_a.long_d();
-            fV2.B("farm xong, h\u1eb9n v\u1ec1 farm sau " + (fV2.ap - fV2.var_fW_a.c()) / 1000L + " s");
+            fV2.B("farm xong, hẹn về farm sau " + (fV2.ap - fV2.var_fW_a.c()) / 1000L + " s");
         }
     }
 
@@ -339,7 +339,7 @@ extends fh {
     protected boolean a(int n2, int n3, int n4, String string) {
         if (this.cU == 12) {
             if (n4 == -1) {
-                this.B("server t\u1eeb ch\u1ed1i \u0111\u00e1nh/h\u00f4n: ".concat(String.valueOf(string)));
+                this.B("server từ chối đánh/hôn: ".concat(String.valueOf(string)));
             } else if (n2 == this.var_fW_a.y() && (n4 == 100 || n4 == 101)) {
                 this.jv += 1;
             }
@@ -383,7 +383,7 @@ extends fh {
                     this.jj = 0;
                     this.jk = 0;
                     this.jl = 0;
-                    this.l(2, "t\u1edbi gi\u1edd");
+                    this.l(2, "tới giờ");
                     return;
                 }
                 this.fV();
@@ -414,13 +414,13 @@ extends fh {
                     fV2.a(fV2.var_gb$c_a.v(n3), l2);
                     return;
                 }
-                this.l(7, "h\u1ebft h\u00e0ng \u0111\u1ee3i");
+                this.l(7, "hết hàng đợi");
                 return;
             }
             case 7: {
                 if (this.boolean_g(l2)) break;
                 if (this.I() == 1) {
-                    this.S("\u0110\u00e3 xong nhi\u1ec7m v\u1ee5 h\u00f4m nay");
+                    this.S("Đã xong nhiệm vụ hôm nay");
                     return;
                 }
                 this.a(l2, 1);
@@ -429,7 +429,7 @@ extends fh {
             case 8: {
                 if (this.fv == null && l2 < this.ak && !this.f(l2)) break;
                 if (this.fv == null) {
-                    this.B("v\u1ee3 ch\u01b0a tr\u1ea3 l\u1eddi tin nh\u1eafn, l\u00e0m vi\u1ec7c k\u1ebf");
+                    this.B("vợ chưa trả lời tin nhắn, làm việc kế");
                 }
                 this.h(l2);
                 return;
@@ -437,7 +437,7 @@ extends fh {
             case 9: {
                 if (n2 == 2) {
                     int n4 = this.jo + this.jq;
-                    this.B((n4 >= this.jp ? "c\u00e2u c\u00e1 xong " : "auto c\u00e2u c\u00e1 tr\u1ea3 quy\u1ec1n khi m\u1edbi ") + n4 + "/" + this.jp + " (m\u00ecnh " + this.jo + ", v\u1ee3 " + this.jq + ")");
+                    this.B((n4 >= this.jp ? "câu cá xong " : "auto câu cá trả quyền khi mới ") + n4 + "/" + this.jp + " (mình " + this.jo + ", vợ " + this.jq + ")");
                 }
                 this.h(l2);
                 return;
@@ -455,7 +455,7 @@ extends fh {
                 return;
             }
             case 13: {
-                this.B("ch\u0103m s\u00f3c farm v\u1ee3 xong");
+                this.B("chăm sóc farm vợ xong");
                 this.h(l2);
                 return;
             }
@@ -475,7 +475,7 @@ extends fh {
 
     void S(String string) {
         this.f_fz = string;
-        this.B("k\u1ebft th\u00fac h\u00f4m nay: ".concat(String.valueOf(string)));
+        this.B("kết thúc hôm nay: ".concat(String.valueOf(string)));
         this.var_fW_a.J(string);
         fX.a("DONE", this.ft, this.fs, 1);
         this.l(1);
@@ -493,10 +493,10 @@ extends fh {
             var_fV_a = fV2;
             // ** MonitorExit[var2_2] (shouldn't be in output)
             fF.a(fV2.var_fV$1_a);
-            fV2.B("b\u1eadt, nick " + fW2.q() + (fW2.J() == 1 ? " (nam: \u0111i\u1ec1u ph\u1ed1i)" : " (n\u1eef: \u0111i theo ch\u1ed3ng)"));
+            fV2.B("bật, nick " + fW2.q() + (fW2.J() == 1 ? " (nam: điều phối)" : " (nữ: đi theo chồng)"));
             fi.void_a(fV2);
             fV2.fT();
-            fW2.J("B\u1eadt Auto: Nhi\u1ec7m v\u1ee5 c\u1eb7p \u0111\u00f4i");
+            fW2.J("Bật Auto: Nhiệm vụ cặp đôi");
             return;
         }
     }
@@ -508,23 +508,23 @@ extends fh {
         long l2 = this.var_fW_a.c();
         this.aj = l2 + ac;
         this.ak = l2 + ab;
-        this.B("g\u1eedi v\u1ee3: " + this.fu);
+        this.B("gửi vợ: " + this.fu);
         fV fV2 = this;
         fV2.N(fV2.fu);
     }
 
     boolean d(String string, String string2) {
-        if ("C\u00e1".equals(string)) {
+        if ("Cá".equals(string)) {
             if (this.cs && this.cU == 9) {
                 this.jo += 1;
-                this.B("c\u00e1 " + this.jo + " + v\u1ee3 " + this.jq + " / " + this.jp);
+                this.B("cá " + this.jo + " + vợ " + this.jq + " / " + this.jp);
             } else if (!this.cs && this.cU == 22) {
                 this.js += 1;
             }
             return false;
         }
         if (gb.i(string2)) {
-            this.B("g\u00f3i -58 \"" + string + "\": " + string2.replace((char)10, (char)124));
+            this.B("gói -58 \"" + string + "\": " + string2.replace((char)10, (char)124));
             if (this.cs) {
                 this.fx = string2;
                 return true;
@@ -547,17 +547,17 @@ extends fh {
             int n2 = fV.i(stringArray[3]);
             if (fV.i(stringArray[2]) == this.jr && n2 >= 0 && n2 != this.jq) {
                 this.jq = n2;
-                this.B("v\u1ee3 b\u00e1o \u0111\u00e3 c\u00e2u " + n2 + " con (l\u1ec7nh " + this.jr + ")");
+                this.B("vợ báo đã câu " + n2 + " con (lệnh " + this.jr + ")");
             }
             return;
         }
         if (stringArray.length >= 4 && "r".equals(stringArray[0])) {
             if (fV.i(stringArray[1]) == this.jd && fV.i(stringArray[2]) == this.je) {
                 this.fv = string.substring(stringArray[0].length() + stringArray[1].length() + stringArray[2].length() + 3);
-                this.B("v\u1ee3 tr\u1ea3 l\u1eddi l\u1ec7nh " + this.je + ": " + this.fv);
+                this.B("vợ trả lời lệnh " + this.je + ": " + this.fv);
                 return;
             }
-            this.B("b\u1ecf tr\u1ea3 l\u1eddi c\u0169: ".concat(String.valueOf(string)));
+            this.B("bỏ trả lời cũ: ".concat(String.valueOf(string)));
         }
     }
 
@@ -565,11 +565,11 @@ extends fh {
         if (l2 >= this.ak) {
             int n2 = fX.a("SLNV", this.ft, this.fs);
             if (n2 >= ga.jA) {
-                this.S("\u0110\u00e3 l\u00e0m xong " + ga.jA + " nhi\u1ec7m v\u1ee5");
+                this.S("Đã làm xong " + ga.jA + " nhiệm vụ");
                 return;
             }
             if (this.I() == 1) {
-                this.S("\u0110\u00e3 xong nhi\u1ec7m v\u1ee5 h\u00f4m nay");
+                this.S("Đã xong nhiệm vụ hôm nay");
                 return;
             }
             this.l(4, "NV " + n2 + "/" + ga.jA);
@@ -578,7 +578,7 @@ extends fh {
 
     void m(int n2, String string) {
         if (this.ja <= 0 || n2 != this.ja) {
-            this.B("b\u1ecf tin c\u1ee7a id " + n2 + " v\u00ec kh\u00f4ng ph\u1ea3i v\u1ee3/ch\u1ed3ng: " + string);
+            this.B("bỏ tin của id " + n2 + " vì không phải vợ/chồng: " + string);
             return;
         }
         this.ah = this.var_fW_a.c();
@@ -594,21 +594,21 @@ extends fh {
             return var_java_lang_String_arr_U[n2];
         }
         if (n2 == 20) {
-            return "r\u1ea3nh";
+            return "rảnh";
         }
         if (n2 == 21) {
-            return "\u0111\u1ee9ng ch\u1edd ch\u1ed3ng";
+            return "đứng chờ chồng";
         }
         if (n2 == 22) {
-            return "c\u00e2u c\u00e1 theo ch\u1ed3ng";
+            return "câu cá theo chồng";
         }
         return String.valueOf(n2);
     }
 
     void T(String string) {
-        this.B("D\u1eeaNG: ".concat(String.valueOf(string)));
+        this.B("DỪNG: ".concat(String.valueOf(string)));
         this.O("nghi");
-        this.var_fW_a.K("Auto Nhi\u1ec7m v\u1ee5 c\u1eb7p \u0111\u00f4i d\u1eebng: ".concat(String.valueOf(string)));
+        this.var_fW_a.K("Auto Nhiệm vụ cặp đôi dừng: ".concat(String.valueOf(string)));
         this.var_fW_a.eL();
         fV.fS();
     }
@@ -617,7 +617,7 @@ extends fh {
     public void eE() {
         super.eE();
         if (this.cs && this.cU >= 2 && this.cU != 1) {
-            this.l(7, "v\u00e0o l\u1ea1i game");
+            this.l(7, "vào lại game");
             return;
         }
         if (!this.cs && this.cU == 21) {
@@ -646,7 +646,7 @@ extends fh {
                 this.jq = 0;
                 this.O("cauca");
                 this.jr = this.je;
-                this.l(9, "c\u1ea7n " + this.jp + " con");
+                this.l(9, "cần " + this.jp + " con");
                 this.jb = 2;
                 fh fh2 = this.var_fW_a.b(true);
                 this.var_fW_a.a(fh2, fV.S() ? this.ap : 0x1FFFFFFFFFFFFFFFL);
@@ -660,7 +660,7 @@ extends fh {
                 if (c2.K[5] > 0) {
                     this.var_gb$b_a = gb.a(c2.K[5], c2.ab[5], this.var_fW_a.K(), this.var_fW_a.L(), this.var_fW_a.M(), ga.cv, ga.cw);
                     if (this.var_gb$b_a.fC != null) {
-                        this.n(5, "mua \u0111\u1ed3: " + this.var_gb$b_a.fC);
+                        this.n(5, "mua đồ: " + this.var_gb$b_a.fC);
                         this.var_gb$b_a = null;
                     }
                 }
@@ -669,12 +669,12 @@ extends fh {
                     return;
                 }
                 this.jl = 0;
-                this.l(10, "\u0111\u00e1nh " + this.jt + ", h\u00f4n " + this.ju + (this.var_gb$b_a != null ? ", mua " + this.var_gb$b_a.jF + " m\u00f3n " + this.var_gb$b_a.jD : ""));
+                this.l(10, "đánh " + this.jt + ", hôn " + this.ju + (this.var_gb$b_a != null ? ", mua " + this.var_gb$b_a.jF + " món " + this.var_gb$b_a.jD : ""));
                 return;
             }
             case 4: {
                 int n3 = gb.u(c2.K[4]);
-                this.l(13, "ch\u0103m " + n3 + " l\u1ea7n");
+                this.l(13, "chăm " + n3 + " lần");
                 this.jb = 3;
                 this.var_fW_a.b(this.var_fW_a.a(n3));
                 return;
@@ -682,12 +682,12 @@ extends fh {
             case 5: {
                 this.var_gb$b_a = gb.b(c2.K[6], c2.ab[6], this.var_fW_a.K(), this.var_fW_a.L(), this.var_fW_a.M(), ga.cv, ga.cw);
                 if (this.var_gb$b_a.fC != null) {
-                    this.n(6, "t\u1eb7ng qu\u00e0: " + this.var_gb$b_a.fC);
+                    this.n(6, "tặng quà: " + this.var_gb$b_a.fC);
                     this.h(l2);
                     return;
                 }
                 this.jl = 0;
-                this.l(14, "t\u1eb7ng " + this.var_gb$b_a.t());
+                this.l(14, "tặng " + this.var_gb$b_a.t());
                 return;
             }
         }
@@ -732,7 +732,7 @@ extends fh {
     boolean boolean_g(long l2) {
         if (fV.S() && l2 >= this.ap) {
             this.ap = l2 + ag;
-            this.B("v\u1ec1 ch\u0103m farm (t\u1edbi h\u1eb9n) \u1edf b\u01b0\u1edbc " + fV.i(this.cU));
+            this.B("về chăm farm (tới hẹn) ở bước " + fV.i(this.cU));
             this.jb = 4;
             this.var_fW_a.b(this.var_fW_a.e());
             return true;
@@ -760,13 +760,13 @@ extends fh {
                 }
             } else {
                 if (n2 == this.jf && n3 < this.jg) {
-                    this.B("b\u1ecf l\u1ec7nh c\u0169: ".concat(String.valueOf(string)));
+                    this.B("bỏ lệnh cũ: ".concat(String.valueOf(string)));
                     return;
                 }
                 this.jf = n2;
                 this.jg = n3;
                 this.fw = null;
-                this.B("ch\u1ed3ng giao: ".concat(String.valueOf(string)));
+                this.B("chồng giao: ".concat(String.valueOf(string)));
                 if ("nhantin".equals(stringArray[3])) {
                     this.P("ok");
                     return;
@@ -780,7 +780,7 @@ extends fh {
     void m(long l2) {
         int n2;
         if (this.jt + this.ju > 0 && this.var_fW_a.N() < 30) {
-            this.B("s\u1ee9c kh\u1ecfe " + this.var_fW_a.N() + " < 30: \u0111i \u0103n b\u00e1nh m\u1ef3 tr\u01b0\u1edbc khi \u0111\u00e1nh/h\u00f4n");
+            this.B("sức khỏe " + this.var_fW_a.N() + " < 30: đi ăn bánh mỳ trước khi đánh/hôn");
             String string = this.var_fW_a.s();
             if (string != null) {
                 this.S(string);
@@ -790,7 +790,7 @@ extends fh {
         int n3 = n2 = this.jt + this.ju > 0 ? 1 : 0;
         if (!this.var_fW_a.U()) {
             if ((this.jl += 1) > 3) {
-                this.T("kh\u00f4ng v\u00e0o \u0111\u01b0\u1ee3c nh\u00e0 \u0111\u00f4i");
+                this.T("không vào được nhà đôi");
                 return;
             }
             this.var_fW_a.f(R);
@@ -799,7 +799,7 @@ extends fh {
         if (n2 != 0) {
             this.O("nhadoi");
             this.al = l2 + aa;
-            this.l(11, "ch\u1edd v\u1ee3 v\u00e0o nh\u00e0 \u0111\u00f4i");
+            this.l(11, "chờ vợ vào nhà đôi");
             return;
         }
         this.l(12, "");
@@ -812,11 +812,11 @@ extends fh {
 
     void q(long l2) {
         if (this.var_fW_a.x(this.ja)) {
-            this.l(16, "v\u1ee3 \u0111\u00e3 t\u1edbi");
+            this.l(16, "vợ đã tới");
             return;
         }
         if (l2 >= this.al || this.f(l2)) {
-            this.S("V\u1ee3 kh\u00f4ng ph\u1ea3n h\u1ed3i");
+            this.S("Vợ không phản hồi");
             return;
         }
         if (this.fv != null && l2 >= this.aj) {
@@ -850,7 +850,7 @@ extends fh {
             return;
         }
         if (this.cU == 21 && this.f(l2)) {
-            this.B("ch\u1ed3ng m\u1ea5t li\u00ean l\u1ea1c, chuy\u1ec3n sang l\u00e0m xong nhi\u1ec7m v\u1ee5");
+            this.B("chồng mất liên lạc, chuyển sang làm xong nhiệm vụ");
             this.l(20, "");
             this.fV();
             return;
@@ -872,15 +872,15 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("B\u1ea1n \u0111\u00e3 \u0103n")) {
+        if (string.startsWith("Bạn đã ăn")) {
             fH.f.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 \u0111\u00e1nh nhau") && string.indexOf("s\u1ee9c kh\u1ecfe nh\u1ecf h\u01a1n") != -1) {
+        if (string.startsWith("Bạn không thể đánh nhau") && string.indexOf("sức khỏe nhỏ hơn") != -1) {
             this.cu = true;
             return true;
         }
-        if (this.cU == 16 && string.startsWith("Ng\u01b0\u1eddi nh\u1eadn \u0111ang c\u00f3")) {
+        if (this.cU == 16 && string.startsWith("Người nhận đang có")) {
             this.ct = true;
             return true;
         }
@@ -894,7 +894,7 @@ extends fh {
         }
         if (!bl3 || this.var_fW_a.w() != 10) {
             if ((this.jl += 1) > 5) {
-                this.T("kh\u00f4ng t\u1edbi \u0111\u01b0\u1ee3c Khu c\u01b0\u1edbi");
+                this.T("không tới được Khu cưới");
                 return;
             }
             this.var_fW_a.f(R);
@@ -904,7 +904,7 @@ extends fh {
         this.jm = -1;
         this.var_fW_a.d(12, 0, 0, 1);
         this.ak = l2 + var_long_V;
-        this.l(3, "\u0111\u00e3 b\u1ea5m C\u1eadp nh\u1eadt");
+        this.l(3, "đã bấm Cập nhật");
     }
 
     void b(String[] stringArray) {
@@ -943,7 +943,7 @@ extends fh {
                     nArray[n4] = fV.i(stringArray2[n4]);
                 }
                 n4 = this.var_fW_a.b(nArray);
-                this.B("c\u1ea5t " + n4 + " m\u00f3n \u0111ang m\u1eb7c c\u00f9ng \u00f4 v\u1edbi qu\u00e0 " + stringArray[6] + " v\u00e0o r\u01b0\u01a1ng (m\u00e1y ch\u1ee7 ch\u1eb7n t\u1eb7ng khi \u0111ang c\u00f3 m\u00f3n t\u01b0\u01a1ng t\u1ef1)");
+                this.B("cất " + n4 + " món đang mặc cùng ô với quà " + stringArray[6] + " vào rương (máy chủ chặn tặng khi đang có món tương tự)");
             }
             this.P(n3 != 0 ? "toi" : "loi chua toi khu");
             this.l(21, "");
@@ -972,9 +972,9 @@ extends fh {
             this.var_fW_a.o(this.ja, this.var_gb$b_a.jG, this.var_gb$b_a.jE);
             this.var_fW_a.f(Y);
         }
-        this.B("\u0111\u00e3 g\u1eedi t\u1eb7ng " + this.var_gb$b_a.t() + " cho " + this.fs + ", xu " + n3 + " -> " + this.var_fW_a.K() + ", l\u01b0\u1ee3ng m\u1edf " + n4 + " -> " + this.var_fW_a.L() + (this.ct ? " (m\u00e1y ch\u1ee7 t\u1eeb ch\u1ed1i)" : ""));
+        this.B("đã gửi tặng " + this.var_gb$b_a.t() + " cho " + this.fs + ", xu " + n3 + " -> " + this.var_fW_a.K() + ", lượng mở " + n4 + " -> " + this.var_fW_a.L() + (this.ct ? " (máy chủ từ chối)" : ""));
         if (this.ct) {
-            this.n(6, "m\u00e1y ch\u1ee7 t\u1eeb ch\u1ed1i qu\u00e0 (v\u1ee3 \u0111ang c\u00f3 m\u00f3n t\u01b0\u01a1ng t\u1ef1)");
+            this.n(6, "máy chủ từ chối quà (vợ đang có món tương tự)");
         }
         this.h(l2);
     }
@@ -992,21 +992,21 @@ extends fh {
             this.var_fW_a.f(var_long_W);
         }
         if (this.jt + this.ju > 0) {
-            this.B("\u0111\u00e3 g\u1eedi \u0111\u00e1nh " + this.jt + ", h\u00f4n " + this.ju + ", server x\u00e1c nh\u1eadn " + this.jv);
+            this.B("đã gửi đánh " + this.jt + ", hôn " + this.ju + ", server xác nhận " + this.jv);
         }
         if (this.cu) {
-            this.B("server b\u00e1o s\u1ee9c kh\u1ecfe d\u01b0\u1edbi 5% gi\u1eefa l\u00fac \u0111\u00e1nh/h\u00f4n: \u0111i \u0103n b\u00e1nh m\u1ef3, r\u1ed3i c\u1eadp nh\u1eadt l\u1ea1i nhi\u1ec7m v\u1ee5");
+            this.B("server báo sức khỏe dưới 5% giữa lúc đánh/hôn: đi ăn bánh mỳ, rồi cập nhật lại nhiệm vụ");
             String string = this.var_fW_a.s();
             if (string != null) {
                 this.S(string);
                 return;
             }
-            this.l(7, "\u0111\u00e3 \u0103n b\u00e1nh m\u1ef3");
+            this.l(7, "đã ăn bánh mỳ");
             return;
         }
         if (this.var_gb$b_a != null) {
             if (this.var_fW_a.w() != 110 && !this.var_fW_a.U()) {
-                this.T("kh\u00f4ng v\u00e0o \u0111\u01b0\u1ee3c nh\u00e0 \u0111\u00f4i \u0111\u1ec3 mua");
+                this.T("không vào được nhà đôi để mua");
                 return;
             }
             n2 = this.var_fW_a.K();
@@ -1014,7 +1014,7 @@ extends fh {
                 this.var_fW_a.af(this.var_gb$b_a.jD, this.var_gb$b_a.jE);
                 this.var_fW_a.f(X);
             }
-            this.B("\u0111\u00e3 mua trong nh\u00e0 \u0111\u00f4i (map " + this.var_fW_a.w() + ") " + this.var_gb$b_a.jF + " m\u00f3n " + this.var_gb$b_a.jD + " (lo\u1ea1i ti\u1ec1n " + this.var_gb$b_a.jE + "), xu " + n2 + " -> " + this.var_fW_a.K());
+            this.B("đã mua trong nhà đôi (map " + this.var_fW_a.w() + ") " + this.var_gb$b_a.jF + " món " + this.var_gb$b_a.jD + " (loại tiền " + this.var_gb$b_a.jE + "), xu " + n2 + " -> " + this.var_fW_a.K());
         }
         this.h(l2);
     }
@@ -1032,11 +1032,11 @@ extends fh {
 
     void n(long l2) {
         if (this.var_fW_a.x(this.ja)) {
-            this.l(12, "v\u1ee3 \u0111\u00e3 v\u00e0o nh\u00e0");
+            this.l(12, "vợ đã vào nhà");
             return;
         }
         if (l2 >= this.al || this.f(l2)) {
-            this.S("V\u1ee3 kh\u00f4ng ph\u1ea3n h\u1ed3i");
+            this.S("Vợ không phản hồi");
             return;
         }
         if (this.fv != null && l2 >= this.aj) {
@@ -1052,7 +1052,7 @@ extends fh {
                     this.jn += 1;
                     this.an = l2 + var_long_V;
                     this.ak = Math.max(this.ak, this.an);
-                    this.B("ch\u01b0a th\u1ea5y danh s\u00e1ch m\u1edbi sau khi nh\u1eadn qu\u00e0, b\u1ea5m C\u1eadp nh\u1eadt l\u1ea1i");
+                    this.B("chưa thấy danh sách mới sau khi nhận quà, bấm Cập nhật lại");
                     this.var_fW_a.d(12, 0, 0, 1);
                     return;
                 }
@@ -1062,7 +1062,7 @@ extends fh {
         } else {
             if (this.cU == 1) {
                 this.var_gb$a_a = null;
-                this.B("b\u1ecf danh s\u00e1ch v\u00ec \u0111ang ch\u1edd gi\u1edd");
+                this.B("bỏ danh sách vì đang chờ giờ");
                 return;
             }
             this.var_gb$a_a = null;
@@ -1071,8 +1071,8 @@ extends fh {
             if (n2 >= 0) {
                 int n3 = fX.a("SLNV", this.ft, this.fs) + 1;
                 fX.a("SLNV", this.ft, this.fs, n3);
-                this.B("nh\u1eadn qu\u00e0 d\u00f2ng " + n2 + ": " + a2.j(n2) + " (NV " + n3 + ")");
-                this.var_fW_a.d(a2.fq, a2.jC, n2, a2.b("Nh\u1eadn Th\u01b0\u1edfng", 0));
+                this.B("nhận quà dòng " + n2 + ": " + a2.j(n2) + " (NV " + n3 + ")");
+                this.var_fW_a.d(a2.fq, a2.jC, n2, a2.b("Nhận Thưởng", 0));
                 this.jn = 0;
                 this.an = l2 + var_long_V;
                 this.ak = Math.max(this.ak, this.an);
@@ -1082,14 +1082,14 @@ extends fh {
                 int n4 = fX.a("RESET", this.ft, this.fs);
                 if (n4 < ga.jz) {
                     fX.a("RESET", this.ft, this.fs, ++n4);
-                    int n5 = this.jm >= 0 ? this.jm : this.var_fW_a.j("ch\u1ee7 h\u00f4n");
-                    this.B("\u0111\u00e3 nh\u1eadn h\u1ebft qu\u00e0, l\u00e0m m\u1edbi l\u1ea7n " + n4 + "/" + ga.jz + " (ch\u1ee7 h\u00f4n " + n5 + ")");
+                    int n5 = this.jm >= 0 ? this.jm : this.var_fW_a.j("chủ hôn");
+                    this.B("đã nhận hết quà, làm mới lần " + n4 + "/" + ga.jz + " (chủ hôn " + n5 + ")");
                     if (n5 >= 0) {
                         this.var_fW_a.n(n5, 2, 0);
                     }
                     return;
                 }
-                this.S("\u0110\u00e3 nh\u1eadn h\u1ebft qu\u00e0, h\u1ebft l\u01b0\u1ee3t l\u00e0m m\u1edbi");
+                this.S("Đã nhận hết quà, hết lượt làm mới");
             }
         }
     }
@@ -1102,7 +1102,7 @@ extends fh {
     }
 
     void l(int n2, String string) {
-        this.B("b\u01b0\u1edbc " + fV.i(this.cU) + " -> " + fV.i(n2) + (string.length() > 0 ? " (" + string + ")" : ""));
+        this.B("bước " + fV.i(this.cU) + " -> " + fV.i(n2) + (string.length() > 0 ? " (" + string + ")" : ""));
         this.cU = n2;
     }
 
@@ -1115,7 +1115,7 @@ extends fh {
         long l2;
         long l3 = l2 = this.var_fW_a.c();
         this.Q = l3 + ga.a(l3, ga.jy, bl2);
-        this.B("h\u1eb9n b\u1eaft \u0111\u1ea7u sau " + (this.Q - l2) / 1000L + " s (" + ga.jy + " gi\u1edd)");
+        this.B("hẹn bắt đầu sau " + (this.Q - l2) / 1000L + " s (" + ga.jy + " giờ)");
     }
 
     void l(long l2) {
@@ -1128,21 +1128,21 @@ extends fh {
             fV2.a(fV2.aQ);
             this.var_gb$c_a = gb.a(this.b(this.aQ));
             if (this.var_gb$c_a.aS.size() == 0 && this.fy.length() > 0) {
-                this.S("\u0110\u00e3 l\u00e0m h\u1ebft vi\u1ec7c l\u00e0m \u0111\u01b0\u1ee3c h\u00f4m nay; b\u1ecf: " + this.fy);
+                this.S("Đã làm hết việc làm được hôm nay; bỏ: " + this.fy);
                 return;
             }
             StringBuffer stringBuffer = new StringBuffer();
             for (int i2 = 0; i2 < this.var_gb$c_a.aS.size(); ++i2) {
                 stringBuffer.append(this.var_gb$c_a.v(i2)).append(32);
             }
-            this.B("nhi\u1ec7m v\u1ee5 " + this.aQ.size() + " d\u00f2ng, h\u00e0ng \u0111\u1ee3i: " + stringBuffer + (this.var_gb$c_a.jI > 0 ? ", " + this.var_gb$c_a.jI + " d\u00f2ng kh\u00f4ng r\u00f5 lo\u1ea1i" : ""));
+            this.B("nhiệm vụ " + this.aQ.size() + " dòng, hàng đợi: " + stringBuffer + (this.var_gb$c_a.jI > 0 ? ", " + this.var_gb$c_a.jI + " dòng không rõ loại" : ""));
             if (this.var_gb$c_a.aS.size() == 0) {
                 if ((this.jk += 1) >= 3) {
                     fV fV3 = this;
-                    fV3.T(fV3.aQ.size() == 0 ? "l\u1eddi ch\u1ee7 h\u00f4n kh\u00f4ng c\u00f3 d\u00f2ng \"V\u1ee3 ch\u1ed3ng\"" : "kh\u00f4ng c\u00f3 vi\u1ec7c n\u00e0o l\u00e0m \u0111\u01b0\u1ee3c");
+                    fV3.T(fV3.aQ.size() == 0 ? "lời chủ hôn không có dòng \"Vợ chồng\"" : "không có việc nào làm được");
                     return;
                 }
-                this.l(7, "kh\u00f4ng c\u00f3 vi\u1ec7c, c\u1eadp nh\u1eadt l\u1ea1i");
+                this.l(7, "không có việc, cập nhật lại");
                 return;
             }
             this.jk = 0;
@@ -1152,10 +1152,10 @@ extends fh {
         }
         if (l2 >= this.ak) {
             if ((this.ji += 1) >= 3) {
-                this.T("ch\u1ee7 h\u00f4n kh\u00f4ng tr\u1ea3 danh s\u00e1ch nhi\u1ec7m v\u1ee5");
+                this.T("chủ hôn không trả danh sách nhiệm vụ");
                 return;
             }
-            this.l(4, "ch\u01b0a c\u00f3 danh s\u00e1ch, h\u1ecfi l\u1ea1i");
+            this.l(4, "chưa có danh sách, hỏi lại");
         }
     }
 
@@ -1170,7 +1170,7 @@ extends fh {
             if (fV2 != null) {
                 fV2.m(n2, string2.substring(7).trim());
             } else {
-                fr.B("[UPNHAN] b\u1ecf tin c\u1ee7a " + string + " v\u00ec ch\u01b0a b\u1eadt: " + string2);
+                fr.B("[UPNHAN] bỏ tin của " + string + " vì chưa bật: " + string2);
             }
             return true;
         }
@@ -1181,17 +1181,17 @@ extends fh {
         if (!this.j[n2]) {
             this.j[n2] = true;
             this.fy = this.fy + (this.fy.length() > 0 ? "; " : "") + string;
-            this.B("b\u1ecf vi\u1ec7c h\u00f4m nay: ".concat(String.valueOf(string)));
-            this.var_fW_a.J("B\u1ecf qua: ".concat(String.valueOf(string)));
+            this.B("bỏ việc hôm nay: ".concat(String.valueOf(string)));
+            this.var_fW_a.J("Bỏ qua: ".concat(String.valueOf(string)));
         }
     }
 
     void k(long l2) {
         int n2;
-        if ((n2 = this.var_fW_a.j("ch\u1ee7 h\u00f4n")) < 0) {
-            this.B("kh\u00f4ng th\u1ea5y ch\u1ee7 h\u00f4n, NPC trong map: " + this.var_fW_a.r());
+        if ((n2 = this.var_fW_a.j("chủ hôn")) < 0) {
+            this.B("không thấy chủ hôn, NPC trong map: " + this.var_fW_a.r());
             if ((this.jj += 1) > 3) {
-                this.T("kh\u00f4ng th\u1ea5y NPC ch\u1ee7 h\u00f4n \u1edf Khu c\u01b0\u1edbi");
+                this.T("không thấy NPC chủ hôn ở Khu cưới");
                 return;
             }
             this.var_fW_a.r(10, 1 + c.nextInt(10));
@@ -1203,23 +1203,23 @@ extends fh {
         this.fx = null;
         this.var_fW_a.k(n2, 1, 0);
         this.ak = l2 + Z;
-        this.l(5, "\u0111\u00e3 h\u1ecfi ch\u1ee7 h\u00f4n ".concat(String.valueOf(n2)));
+        this.l(5, "đã hỏi chủ hôn ".concat(String.valueOf(n2)));
     }
 
     public static int int_a(Graphics graphics, int n2) {
         fV fV2;
         if ((fV2 = fV.fV_a()) != null && fV2.ja > 0) {
             long l2 = fV2.var_fW_a.c();
-            fz.a(graphics, (fV2.cs ? "V\u1ee3: " : "Ch\u1ed3ng: ") + fV2.fs + " " + (fV2.f(l2) ? "Offline" : "Online"), n2);
+            fz.a(graphics, (fV2.cs ? "Vợ: " : "Chồng: ") + fV2.fs + " " + (fV2.f(l2) ? "Offline" : "Online"), n2);
             n2 += 14;
             if (fV2.cs) {
                 if (fV2.cU == 1) {
                     long l3 = (fV2.Q - l2) / 1000L;
-                    fz.a(graphics, "H\u1eb9n gi\u1edd: " + fQ.h(l3 > 0L ? (int)l3 : 0), n2);
+                    fz.a(graphics, "Hẹn giờ: " + fQ.h(l3 > 0L ? (int)l3 : 0), n2);
                     n2 += 14;
                 }
                 int n3 = fX.a("DONE", fV2.ft, fV2.fs);
-                fz.a(graphics, "L\u00e0m m\u1edbi: " + fX.a("RESET", fV2.ft, fV2.fs) + "/" + ga.jz + " NV: " + fX.a("SLNV", fV2.ft, fV2.fs) + "/" + ga.jA + (n3 == 1 ? " (Xong)" : ""), n2);
+                fz.a(graphics, "Làm mới: " + fX.a("RESET", fV2.ft, fV2.fs) + "/" + ga.jz + " NV: " + fX.a("SLNV", fV2.ft, fV2.fs) + "/" + ga.jA + (n3 == 1 ? " (Xong)" : ""), n2);
                 n2 += 14;
                 Vector vector = fV2.aQ;
                 for (int i2 = 0; i2 < vector.size(); ++i2) {
@@ -1228,11 +1228,11 @@ extends fh {
                     n2 += 14;
                 }
                 if (fV2.cU == 9) {
-                    fz.a(graphics, "C\u00e1: " + (fV2.jo + fV2.jq) + "/" + fV2.jp + " (v\u1ee3 " + fV2.jq + ")", n2);
+                    fz.a(graphics, "Cá: " + (fV2.jo + fV2.jq) + "/" + fV2.jp + " (vợ " + fV2.jq + ")", n2);
                     n2 += 14;
                 }
             }
-            fz.a(graphics, "B\u01b0\u1edbc: " + fV.i(fV2.cU), n2);
+            fz.a(graphics, "Bước: " + fV.i(fV2.cU), n2);
             n2 += 14;
         }
         return n2;
@@ -1248,14 +1248,14 @@ extends fh {
 
     void fV() {
         int n2 = ga.jB;
-        this.B("l\u00e0m xong nhi\u1ec7m v\u1ee5: " + ga.Y[n2] + (fV.S() ? ", v\u1ec1 farm sau " + Math.max(0L, this.ap - this.var_fW_a.c()) / 1000L + " s" : ""));
+        this.B("làm xong nhiệm vụ: " + ga.Y[n2] + (fV.S() ? ", về farm sau " + Math.max(0L, this.ap - this.var_fW_a.c()) / 1000L + " s" : ""));
         this.jb = 1;
         int n3 = ga.t(n2);
         if (n3 > 0) {
             if (this.var_fW_a.z(n3)) {
                 return;
             }
-            this.B("kh\u00f4ng b\u1eadt \u0111\u01b0\u1ee3c " + ga.Y[n2] + ", chuy\u1ec3n sang c\u00e2u c\u00e1");
+            this.B("không bật được " + ga.Y[n2] + ", chuyển sang câu cá");
             n2 = 0;
         }
         fh fh2 = n2 == 0 ? this.var_fW_a.b(false) : (n2 == 1 ? this.var_fW_a.fh_d() : this.var_fW_a.f());
@@ -1266,7 +1266,7 @@ extends fh {
     void p(long l2) {
         if (!this.var_fW_a.u(17) || this.var_fW_a.w() != 17) {
             if ((this.jl += 1) > 3) {
-                this.T("kh\u00f4ng t\u1edbi \u0111\u01b0\u1ee3c Khu ngo\u1ea1i \u00f4");
+                this.T("không tới được Khu ngoại ô");
                 return;
             }
             this.var_fW_a.f(R);
@@ -1275,12 +1275,12 @@ extends fh {
         fV fV2 = this;
         fV2.O(fV2.p());
         this.al = l2 + aa;
-        this.l(15, "ch\u1edd v\u1ee3 t\u1edbi khu " + this.var_fW_a.B());
+        this.l(15, "chờ vợ tới khu " + this.var_fW_a.B());
     }
 
     void P(String string) {
         this.fw = "r " + this.jf + " " + this.jg + " " + string;
-        this.B("tr\u1ea3 ch\u1ed3ng: " + this.fw);
+        this.B("trả chồng: " + this.fw);
         fV fV2 = this;
         fV2.N(fV2.fw);
     }

@@ -68,7 +68,7 @@ extends fh {
         stringArray2[4] = "X6";
         stringArray2[5] = "X7";
         stringArray2[6] = "X8";
-        stringArray2[7] = "X9 tr\u1edf l\u00ean";
+        stringArray2[7] = "X9 trở lên";
         ak = stringArray2;
         bY = (byte)2;
         dw = true;
@@ -97,12 +97,12 @@ extends fh {
     @Override
     protected void void_a(Graphics graphics, int n2) {
         int n3 = (int)((this.ap - System.currentTimeMillis()) / 1000L);
-        fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin ch\u1edd..."), n2);
+        fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin chờ..."), n2);
     }
 
     @Override
     public String toString() {
-        return "Auto \u0111ua pet";
+        return "Auto đua pet";
     }
 
     private void j(fv fv2) {
@@ -151,12 +151,12 @@ extends fh {
 
     @Override
     protected void A(String string) {
-        if ((dy || dz) && string.startsWith("Ch\u00fac m\u1eebng b\u1ea1n nh\u1eadn \u0111\u01b0\u1ee3c") && (string.indexOf("th\u1ebb x5") != -1 || string.indexOf("th\u1ebb x2") != -1)) {
-            if (string.indexOf("quay s\u1ed1") != -1) {
+        if ((dy || dz) && string.startsWith("Chúc mừng bạn nhận được") && (string.indexOf("thẻ x5") != -1 || string.indexOf("thẻ x2") != -1)) {
+            if (string.indexOf("quay số") != -1) {
                 this.dC = true;
                 return;
             }
-            if (string.indexOf("n\u00e2ng c\u1ea5p") != -1) {
+            if (string.indexOf("nâng cấp") != -1) {
                 this.dD = true;
             }
         }

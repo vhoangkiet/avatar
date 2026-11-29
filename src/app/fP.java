@@ -22,8 +22,8 @@ public final class fP {
 
     static {
         String[] stringArray = new String[2];
-        stringArray[0] = "Ae c\u1ea7n thu\u00ea phi\u00ean b\u1ea3n cho IOS c\u00f3 th\u1ec3 li\u00ean h\u1ec7 zalo: 03 789 16676";
-        stringArray[1] = "Phi\u00ean b\u1ea3n IOS s\u1ebd \u1ea9n \u1ee9ng d\u1ee5ng v\u00e0 treo t\u1eaft m\u00e0n tho\u1ea3i m\u00e1i ch\u1ec9 v\u1edbi 50k / 1 th\u00e1ng";
+        stringArray[0] = "Ae cần thuê phiên bản cho IOS có thể liên hệ zalo: 03 789 16676";
+        stringArray[1] = "Phiên bản IOS sẽ ẩn ứng dụng và treo tắt màn thoải mái chỉ với 50k / 1 tháng";
         R = stringArray;
         a = new a(){
 
@@ -94,7 +94,7 @@ public final class fP {
 
     private static void aY(int n2) {
         cp = true;
-        fr.B("PROMO ch\u00e8n " + R.length + " tin v\u00e0o tab admin id " + n2);
+        fr.B("PROMO chèn " + R.length + " tin vào tab admin id " + n2);
         for (int i2 = 0; i2 < R.length; ++i2) {
             a.k(n2, R[i2]);
         }
@@ -104,13 +104,13 @@ public final class fP {
         if (M == 0L) {
             M = l2;
             N = l2 + 300000L;
-            fr.B("PROMO b\u1eaft \u0111\u1ea7u \u0111\u1ebfm, ch\u1eef ch\u1ea1y \u0111\u1ea7u ti\u00ean sau 300 s");
+            fr.B("PROMO bắt đầu đếm, chữ chạy đầu tiên sau 300 s");
         }
         if (l2 >= N) {
             N = l2 + 300000L;
-            fr.B("PROMO ph\u00e1t ch\u1eef ch\u1ea1y, isOngame=" + dI.aQ + ", h\u00e0ng ch\u1edd=" + fd.aH.size());
-            a.L("Ae c\u1ea7n thu\u00ea phi\u00ean b\u1ea3n cho IOS c\u00f3 th\u1ec3 nh\u1eafn zalo: 03 789 16676");
-            fr.B("PROMO sau khi ph\u00e1t, h\u00e0ng ch\u1edd=" + fd.aH.size() + ", ab=" + fd.var_byte_bP);
+            fr.B("PROMO phát chữ chạy, isOngame=" + dI.aQ + ", hàng chờ=" + fd.aH.size());
+            a.L("Ae cần thuê phiên bản cho IOS có thể nhắn zalo: 03 789 16676");
+            fr.B("PROMO sau khi phát, hàng chờ=" + fd.aH.size() + ", ab=" + fd.var_byte_bP);
         }
         if (!cp) {
             if (O > 0L) {
@@ -128,7 +128,7 @@ public final class fP {
         if (!cp && "admin".equals(string)) {
             iN = n2;
             O = l2;
-            fr.B("PROMO th\u1ea5y tin admin id ".concat(String.valueOf(n2)));
+            fr.B("PROMO thấy tin admin id ".concat(String.valueOf(n2)));
         }
     }
 

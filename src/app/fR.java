@@ -20,9 +20,9 @@ implements be,
 CommandListener {
     private final Command r;
     private List a;
-    private final Command q = new Command("Ch\u1ecdn", 4, 0);
+    private final Command q = new Command("Chọn", 4, 0);
     public fR() {
-        this.r = new Command("\u0110\u00f3ng", 7, 0);
+        this.r = new Command("Đóng", 7, 0);
     }
 
     static {
@@ -34,7 +34,7 @@ CommandListener {
         ff.dl();
         int n2 = ff.s();
         if (n2 == 0) {
-            fL.K("Hi\u1ec7n ch\u01b0a c\u00f3 t\u00e0i kho\u1ea3n n\u00e0o \u0111\u01b0\u1ee3c l\u01b0u!");
+            fL.K("Hiện chưa có tài khoản nào được lưu!");
             return;
         }
         Image image = null;
@@ -42,7 +42,7 @@ CommandListener {
             image = Image.createImage((String)(et.java_lang_String_d() + "/user_go.png"));
         }
         catch (Exception exception) {}
-        this.a = new List("Chuy\u1ec3n t\u00e0i kho\u1ea3n", 3);
+        this.a = new List("Chuyển tài khoản", 3);
         String string = dl.a().c.g().trim().toLowerCase();
         int n3 = 0;
         for (int i2 = 0; i2 < n2; ++i2) {

@@ -167,7 +167,7 @@ extends dF {
                 }
                 fd.var_w_a.u(dO);
                 eb2.dF();
-                fq.a("l\u00ean", dO, ca, ct, gg);
+                fq.a("lên", dO, ca, ct, gg);
             } else if (fd.k(8)) {
                 if (bh) {
                     bh = false;
@@ -180,7 +180,7 @@ extends dF {
                 }
                 fd.var_w_a.u(dO);
                 eb2.dF();
-                fq.a("xu\u1ed1ng", dO, ca, ct, gg);
+                fq.a("xuống", dO, ca, ct, gg);
             }
             if (fd.aj && (n5 = dM.a().k()) != 0) {
                 eb2.aE(n5);

@@ -30,32 +30,32 @@ implements CommandListener {
     private final Command s;
     private final TextField g;
     public fY() {
-        super("C\u00e0i \u0111\u1eb7t");
+        super("Cài đặt");
         ga.U(fW.b.q());
-        this.e = new TextField("- Th\u1eddi gian b\u1eaft \u0111\u1ea7u l\u00e0m nhi\u1ec7m v\u1ee5 m\u1ed7i ng\u00e0y (1-18 gi\u1edd)", String.valueOf(ga.jy), 2, 2);
+        this.e = new TextField("- Thời gian bắt đầu làm nhiệm vụ mỗi ngày (1-18 giờ)", String.valueOf(ga.jy), 2, 2);
         this.append((Item)this.e);
-        this.f = new TextField("- S\u1ed1 l\u1ea7n l\u00e0m m\u1edbi nhi\u1ec7m v\u1ee5 (0,1,2)", String.valueOf(ga.jz), 1, 2);
+        this.f = new TextField("- Số lần làm mới nhiệm vụ (0,1,2)", String.valueOf(ga.jz), 1, 2);
         this.append((Item)this.f);
-        this.g = new TextField("- S\u1ed1 nhi\u1ec7m v\u1ee5 l\u00e0m", String.valueOf(ga.jA), 2, 2);
+        this.g = new TextField("- Số nhiệm vụ làm", String.valueOf(ga.jA), 2, 2);
         this.append((Item)this.g);
-        this.b = new ChoiceGroup("- S\u1eed d\u1ee5ng l\u01b0\u1ee3ng l\u00e0m nhi\u1ec7m v\u1ee5", 2, X, null);
+        this.b = new ChoiceGroup("- Sử dụng lượng làm nhiệm vụ", 2, X, null);
         this.append((Item)this.b);
-        this.c = new ChoiceGroup("- L\u00e0m xong nhi\u1ec7m v\u1ee5", 1, ga.Y, null);
+        this.c = new ChoiceGroup("- Làm xong nhiệm vụ", 1, ga.Y, null);
         this.append((Item)this.c);
         this.b.setSelectedIndex(0, ga.cv);
         this.b.setSelectedIndex(1, ga.cw);
         this.c.setSelectedIndex(ga.jB, true);
-        this.s = new Command("L\u01b0u", 4, 1);
+        this.s = new Command("Lưu", 4, 1);
         this.addCommand(this.s);
-        this.addCommand(new Command("Tr\u1edf l\u1ea1i", 2, 2));
+        this.addCommand(new Command("Trở lại", 2, 2));
         fY fY2 = this;
         fY2.setCommandListener(fY2);
     }
 
     static {
         String[] stringArray = new String[2];
-        stringArray[0] = "\u0110\u01b0\u1ee3c d\u00f9ng l\u01b0\u1ee3ng kh\u00f3a";
-        stringArray[1] = "\u0110\u01b0\u1ee3c d\u00f9ng l\u01b0\u1ee3ng m\u1edf";
+        stringArray[0] = "Được dùng lượng khóa";
+        stringArray[1] = "Được dùng lượng mở";
         X = stringArray;
     }
 
@@ -68,7 +68,7 @@ implements CommandListener {
             String string = ga.c(this.e.getString(), this.f.getString(), this.g.getString());
             if (string != null) {
                 fM.fJ();
-                fL.K(string + ". Ch\u01b0a l\u01b0u c\u00e0i \u0111\u1eb7t.");
+                fL.K(string + ". Chưa lưu cài đặt.");
                 return;
             }
             ga.jy = ga.l(this.e.getString());

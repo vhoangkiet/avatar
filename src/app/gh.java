@@ -36,11 +36,11 @@ public final class gh {
 
     static {
         String[] stringArray = new String[5];
-        stringArray[0] = "Tr\u1ee9ng g\u00e0";
-        stringArray[1] = "Tr\u1ee9ng v\u1ecbt";
-        stringArray[2] = "S\u1eefa b\u00f2";
-        stringArray[3] = "S\u1eefa d\u00ea";
-        stringArray[4] = "L\u00f4ng c\u1eebu";
+        stringArray[0] = "Trứng gà";
+        stringArray[1] = "Trứng vịt";
+        stringArray[2] = "Sữa bò";
+        stringArray[3] = "Sữa dê";
+        stringArray[4] = "Lông cừu";
         ac = stringArray;
         String[] stringArray2 = new String[5];
         stringArray2[0] = "50:20,54:10";
@@ -64,7 +64,7 @@ public final class gh {
     }
 
     void b(gu gu2, ge ge2) {
-        fL.J("Ph\u00e2n b\u1ed5 c\u00e2y tr\u1ed3ng v\u00e0 mua h\u1ea1t gi\u1ed1ng");
+        fL.J("Phân bổ cây trồng và mua hạt giống");
         this.a = gu2.gv_arr_a();
         int n2 = this.a.length;
         this.aV.removeAllElements();
@@ -279,7 +279,7 @@ public final class gh {
                 break;
             }
             default: {
-                fL.J("Ch\u0103m xong!");
+                fL.J("Chăm xong!");
                 return true;
             }
         }
@@ -358,7 +358,7 @@ public final class gh {
     }
 
     void l(gu gu2) {
-        fL.J("Ch\u0103m s\u00f3c v\u1eadt nu\u00f4i");
+        fL.J("Chăm sóc vật nuôi");
         gt[] gtArray = gu2.gt_arr_a();
         for (int i2 = 0; i2 < gtArray.length; ++i2) {
             gt gt2 = gtArray[i2];
@@ -578,11 +578,11 @@ public final class gh {
                 }
             }
             if (vector.size() == 0 || n2 != 0) {
-                fL.J("C\u00e2y tr\u1ed3ng \u0111ang nh\u1eadp sai \u0111\u1ecbnh d\u1ea1ng");
+                fL.J("Cây trồng đang nhập sai định dạng");
             }
             return;
         }
-        fL.J("C\u00e2y tr\u1ed3ng tr\u1ed1ng, kh\u00f4ng tr\u1ed3ng c\u00e2y n\u00e0o.");
+        fL.J("Cây trồng trống, không trồng cây nào.");
     }
 
     public void h() {
@@ -638,14 +638,14 @@ public final class gh {
             int n3 = gw.r.H();
             gu2.bq(gy2.fq);
             if (!gw.r.b(n3, au)) {
-                fr.B("SK b\u00e1n " + gy2.fq + ": kh\u00f4ng th\u1ea5y h\u1ed9p nh\u1eadp s\u1ed1 l\u01b0\u1ee3ng, b\u1ecf qua");
+                fr.B("SK bán " + gy2.fq + ": không thấy hộp nhập số lượng, bỏ qua");
                 return;
             }
             gd.t(aw);
             int n4 = gw.o.H();
             gu2.b(28, (byte)0, String.valueOf(n2));
             boolean bl2 = gw.o.b(n4, av);
-            fr.B("SK b\u00e1n " + gy2.fq + ": c\u00f3 " + gy2.l + ", b\u00e1n " + n2 + (bl2 ? "" : ", ch\u01b0a th\u1ea5y b\u00e1o \u0111\u00e3 b\u00e1n"));
+            fr.B("SK bán " + gy2.fq + ": có " + gy2.l + ", bán " + n2 + (bl2 ? "" : ", chưa thấy báo đã bán"));
             gd.t(aw);
             return;
         }

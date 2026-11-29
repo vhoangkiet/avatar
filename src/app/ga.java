@@ -15,14 +15,14 @@ public final class ga {
     public static int jA;
     static {
         String[] stringArray = new String[8];
-        stringArray[0] = "C\u00e2u c\u00e1 - N\u00f4ng tr\u1ea1i";
-        stringArray[1] = "Kim c\u01b0\u01a1ng - N\u00f4ng tr\u1ea1i";
-        stringArray[2] = "\u0110\u1ee3i \u1edf khu nh\u00e0 \u1edf";
-        stringArray[3] = "Auto Nhi\u1ec7m v\u1ee5 th\u00e1ng";
-        stringArray[4] = "Auto Nhi\u1ec7m v\u1ee5 nh\u00e0 n\u00f4ng";
-        stringArray[5] = "Auto NV Th\u00e1ng - Nh\u00e0 n\u00f4ng";
-        stringArray[6] = "Auto Nhi\u1ec7m v\u1ee5 th\u1ee7y t\u1ed5";
-        stringArray[7] = "Auto Nhi\u1ec7m v\u1ee5 c\u00e1 nh\u00e2n";
+        stringArray[0] = "Câu cá - Nông trại";
+        stringArray[1] = "Kim cương - Nông trại";
+        stringArray[2] = "Đợi ở khu nhà ở";
+        stringArray[3] = "Auto Nhiệm vụ tháng";
+        stringArray[4] = "Auto Nhiệm vụ nhà nông";
+        stringArray[5] = "Auto NV Tháng - Nhà nông";
+        stringArray[6] = "Auto Nhiệm vụ thủy tổ";
+        stringArray[7] = "Auto Nhiệm vụ cá nhân";
         Y = stringArray;
         jy = 6;
         jz = 0;
@@ -35,13 +35,13 @@ public final class ga {
         int n3 = ga.l(string2);
         int n4 = ga.l(string3);
         if (n2 <= 0 || n2 > 18) {
-            return "Gi\u1edd b\u1eaft \u0111\u1ea7u ph\u1ea3i t\u1eeb 1 \u0111\u1ebfn 18";
+            return "Giờ bắt đầu phải từ 1 đến 18";
         }
         if (n3 < 0 || n3 > 2) {
-            return "S\u1ed1 l\u1ea7n l\u00e0m m\u1edbi ph\u1ea3i l\u00e0 0, 1 ho\u1eb7c 2";
+            return "Số lần làm mới phải là 0, 1 hoặc 2";
         }
         if (n4 <= 0) {
-            return "S\u1ed1 nhi\u1ec7m v\u1ee5 l\u00e0m ph\u1ea3i l\u1edbn h\u01a1n 0";
+            return "Số nhiệm vụ làm phải lớn hơn 0";
         }
         return null;
     }

@@ -26,16 +26,16 @@ public final class hX {
         nArray[10] = 61;
         at = nArray;
         String[] stringArray = new String[11];
-        stringArray[0] = "tr\u1ee9ng g\u00e0";
-        stringArray[1] = "s\u1eefa b\u00f2";
+        stringArray[0] = "trứng gà";
+        stringArray[1] = "sữa bò";
         stringArray[2] = null;
         stringArray[3] = null;
         stringArray[4] = null;
-        stringArray[5] = "l\u00f4ng c\u1eebu";
-        stringArray[6] = "tr\u1ee9ng v\u1ecbt";
+        stringArray[5] = "lông cừu";
+        stringArray[6] = "trứng vịt";
         stringArray[7] = null;
         stringArray[8] = null;
-        stringArray[9] = "s\u1eefa d\u00ea";
+        stringArray[9] = "sữa dê";
         stringArray[10] = null;
         ax = stringArray;
         int[] nArray2 = new int[5];
@@ -53,38 +53,38 @@ public final class hX {
         nArray3[4] = 10;
         av = nArray3;
         String[] stringArray2 = new String[3];
-        stringArray2[0] = "b\u1ecbch ph\u00e2n b\u00f3n trung c\u1ea5p";
-        stringArray2[1] = "b\u1ecbch ph\u00e2n b\u00f3n si\u00eau c\u1ea5p";
-        stringArray2[2] = "vi\u00ean thu\u1ed1c b\u1ed5";
+        stringArray2[0] = "bịch phân bón trung cấp";
+        stringArray2[1] = "bịch phân bón siêu cấp";
+        stringArray2[2] = "viên thuốc bổ";
         ay = stringArray2;
         a[] aArray = new a[27];
-        aArray[0] = new a("Thu ho\u1ea1ch", 0, true);
-        aArray[1] = new a("Tr\u1ea3 l\u1eddi c\u00f4 gi\u00e1o ti\u1ebfng anh", 6, true);
-        aArray[2] = new a("Tr\u1ea3 l\u1eddi c\u00f4 gi\u00e1o ti\u1ebfng vi\u1ec7t", 8, false);
-        aArray[3] = new a("C\u00e2u con c\u00e1", 2, true);
-        aArray[4] = new a("Gi\u00fap \u0111\u1ee1 n\u00f4ng tr\u1ea1i b\u1ea1n b\u00e8", 9, true);
-        aArray[5] = new a("Mua t\u1edd v\u00e9 s\u1ed1", 4, true);
-        aArray[6] = new a("H\u00f4n ng\u01b0\u1eddi", 12, true);
-        aArray[7] = new a("C\u00e2u c\u00e1", 2, false);
-        aArray[8] = new a("Quay s\u1ed1", 3, false);
-        aArray[9] = new a("Mua v\u1eadt ph\u1ea9m", 4, false);
-        aArray[10] = new a("Cho ti\u1ec1n \u0103n xin", 5, true);
-        aArray[11] = new a("Cho \u0103n xin", 5, false);
-        aArray[12] = new a("Tr\u1ea3 l\u1eddi Ti\u1ebfng Anh", 6, false);
-        aArray[13] = new a("Tr\u1ea3 l\u1eddi Ti\u1ebfng Vi\u1ec7t", 8, false);
-        aArray[14] = new a("Gi\u00fap b\u1ea1n b\u00e8", 9, false);
-        aArray[15] = new a("Di\u1ec7t s\u00e2u c\u1ecf", 11, false);
-        aArray[16] = new a("\u0110\u01b0\u1ee3c ng\u01b0\u1eddi kh\u00e1c h\u00f4n", 15, true);
-        aArray[17] = new a("H\u00f4n ng\u01b0\u1eddi kh\u00e1c", 12, false);
-        aArray[18] = new a("\u0110\u00e1nh ng\u01b0\u1eddi kh\u00e1c", 14, false);
-        aArray[19] = new a("\u0110\u00e1nh ng\u01b0\u1eddi", 14, true);
-        aArray[20] = new a("K\u1ebft b\u1ea1n", 17, false);
-        aArray[21] = new a("K\u1ebft th\u00eam ng\u01b0\u1eddi b\u1ea1n", 17, true);
-        aArray[22] = new a("T\u1eb7ng qu\u00e0", 24, false);
-        aArray[23] = new a("X\u1ebfp kim c\u01b0\u01a1ng", 21, false);
-        aArray[24] = new a("Tr\u1ed3ng c\u00e2y", 18, false);
-        aArray[25] = new a("B\u00e1n n\u00f4ng s\u1ea3n", 19, false);
-        aArray[26] = new a("N\u1ea5u \u0103n", 25, false);
+        aArray[0] = new a("Thu hoạch", 0, true);
+        aArray[1] = new a("Trả lời cô giáo tiếng anh", 6, true);
+        aArray[2] = new a("Trả lời cô giáo tiếng việt", 8, false);
+        aArray[3] = new a("Câu con cá", 2, true);
+        aArray[4] = new a("Giúp đỡ nông trại bạn bè", 9, true);
+        aArray[5] = new a("Mua tờ vé số", 4, true);
+        aArray[6] = new a("Hôn người", 12, true);
+        aArray[7] = new a("Câu cá", 2, false);
+        aArray[8] = new a("Quay số", 3, false);
+        aArray[9] = new a("Mua vật phẩm", 4, false);
+        aArray[10] = new a("Cho tiền ăn xin", 5, true);
+        aArray[11] = new a("Cho ăn xin", 5, false);
+        aArray[12] = new a("Trả lời Tiếng Anh", 6, false);
+        aArray[13] = new a("Trả lời Tiếng Việt", 8, false);
+        aArray[14] = new a("Giúp bạn bè", 9, false);
+        aArray[15] = new a("Diệt sâu cỏ", 11, false);
+        aArray[16] = new a("Được người khác hôn", 15, true);
+        aArray[17] = new a("Hôn người khác", 12, false);
+        aArray[18] = new a("Đánh người khác", 14, false);
+        aArray[19] = new a("Đánh người", 14, true);
+        aArray[20] = new a("Kết bạn", 17, false);
+        aArray[21] = new a("Kết thêm người bạn", 17, true);
+        aArray[22] = new a("Tặng quà", 24, false);
+        aArray[23] = new a("Xếp kim cương", 21, false);
+        aArray[24] = new a("Trồng cây", 18, false);
+        aArray[25] = new a("Bán nông sản", 19, false);
+        aArray[26] = new a("Nấu ăn", 25, false);
         a = aArray;
         for (int i2 = 1; i2 < a.length; ++i2) {
             a a2 = a[i2];
@@ -107,16 +107,16 @@ public final class hX {
         nArray4[9] = 61;
         aw = nArray4;
         String[] stringArray3 = new String[10];
-        stringArray3[0] = "g\u00e0";
-        stringArray3[1] = "b\u00f2";
+        stringArray3[0] = "gà";
+        stringArray3[1] = "bò";
         stringArray3[2] = "heo";
-        stringArray3[3] = "c\u00e1";
-        stringArray3[4] = "c\u1eebu";
-        stringArray3[5] = "v\u1ecbt";
-        stringArray3[6] = "tr\u00e2u";
-        stringArray3[7] = "r\u00f9a";
-        stringArray3[8] = "d\u00ea";
-        stringArray3[9] = "th\u1ecf";
+        stringArray3[3] = "cá";
+        stringArray3[4] = "cừu";
+        stringArray3[5] = "vịt";
+        stringArray3[6] = "trâu";
+        stringArray3[7] = "rùa";
+        stringArray3[8] = "dê";
+        stringArray3[9] = "thỏ";
         az = stringArray3;
     }
 
@@ -164,8 +164,8 @@ public final class hX {
         if (hX.h(string2, "Hoa Tullip")) {
             return "Hoa Tulip";
         }
-        if (hX.h(string2, "H\u01b0\u1edbng d\u01b0\u01a1ng") && !hX.h(string2, "Hoa h\u01b0\u1edbng d\u01b0\u01a1ng")) {
-            return "Hoa h\u01b0\u1edbng d\u01b0\u01a1ng";
+        if (hX.h(string2, "Hướng dương") && !hX.h(string2, "Hoa hướng dương")) {
+            return "Hoa hướng dương";
         }
         return string2;
     }
@@ -359,7 +359,7 @@ public final class hX {
                     stringBuffer.append(32);
                 }
                 n2 = 0;
-                int n3 = "\u00e0\u00e1\u1ea1\u1ea3\u00e3\u00e2\u1ea7\u1ea5\u1ead\u1ea9\u1eab\u0103\u1eb1\u1eaf\u1eb7\u1eb3\u1eb5\u00e8\u00e9\u1eb9\u1ebb\u1ebd\u00ea\u1ec1\u1ebf\u1ec7\u1ec3\u1ec5\u00ec\u00ed\u1ecb\u1ec9\u0129\u00f2\u00f3\u1ecd\u1ecf\u00f5\u00f4\u1ed3\u1ed1\u1ed9\u1ed5\u1ed7\u01a1\u1edd\u1edb\u1ee3\u1edf\u1ee1\u00f9\u00fa\u1ee5\u1ee7\u0169\u01b0\u1eeb\u1ee9\u1ef1\u1eed\u1eef\u1ef3\u00fd\u1ef5\u1ef7\u1ef9\u0111".indexOf(c2);
+                int n3 = "àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ".indexOf(c2);
                 stringBuffer.append(n3 >= 0 ? "aaaaaaaaaaaaaaaaaeeeeeeeeeeeiiiiiooooooooooooooooouuuuuuuuuuuyyyyyd".charAt(n3) : c2);
                 continue;
             }

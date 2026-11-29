@@ -31,7 +31,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "\u0110\u1ee3i \u1edf khu nh\u00e0 \u1edf";
+        return "Đợi ở khu nhà ở";
     }
 
     @Override

@@ -36,7 +36,7 @@ extends fh {
         this.M = System.currentTimeMillis();
         this.dk = false;
         this.aG = 0L;
-        this.ab("v\u00e0o game " + fg.a.i() + ", " + aE / 1000L + " s sau ch\u0103m farm");
+        this.ab("vào game " + fg.a.i() + ", " + aE / 1000L + " s sau chăm farm");
     }
 
     int[] e() {
@@ -44,8 +44,8 @@ extends fh {
         String[] stringArray;
         int n2;
         if ((n2 = fg.a(stringArray = fg.b(), string = fg.a.i(), this.jR)) < 0) {
-            gA.B("d\u1eebng v\u00ec kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c t\u00e0i kho\u1ea3n k\u1ebf sau \"" + string + "\" trong " + stringArray.length + " t\u00e0i kho\u1ea3n");
-            fL.K("C\u1ea7n \u00edt nh\u1ea5t 2 t\u00e0i kho\u1ea3n \u0111\u1ec3 chuy\u1ec3n");
+            gA.B("dừng vì không tìm được tài khoản kế sau \"" + string + "\" trong " + stringArray.length + " tài khoản");
+            fL.K("Cần ít nhất 2 tài khoản để chuyển");
             var_gA_a = null;
             fi.eL();
             return null;
@@ -62,12 +62,12 @@ extends fh {
         ff.dl();
         int n2 = ff.s();
         if (n2 < 2) {
-            gA.B("kh\u00f4ng b\u1eadt v\u00ec danh s\u00e1ch t\u00e0i kho\u1ea3n ch\u1ec9 c\u00f3 ".concat(String.valueOf(n2)));
-            fL.K("Ch\u01b0a t\u1ea3i \u0111\u1ee7 danh s\u00e1ch t\u00e0i kho\u1ea3n");
+            gA.B("không bật vì danh sách tài khoản chỉ có ".concat(String.valueOf(n2)));
+            fL.K("Chưa tải đủ danh sách tài khoản");
             return null;
         }
         var_gA_a = gA2 = new gA();
-        gA.B("b\u1eadt, " + n2 + " t\u00e0i kho\u1ea3n, \u0111ang \u1edf " + fg.a.i());
+        gA.B("bật, " + n2 + " tài khoản, đang ở " + fg.a.i());
         fi.void_a(gA2);
         return gA2;
     }
@@ -81,7 +81,7 @@ extends fh {
         String string3 = fg.a.i();
         this.kV += 1;
         this.gc = "";
-        gA.B("chuy\u1ec3n " + string3 + " sang " + string2 + " (" + (nArray[0] + 1) + "/" + nArray[1] + ") v\u00ec " + string + ", \u0111\u0103ng nh\u1eadp sau 11 s");
+        gA.B("chuyển " + string3 + " sang " + string2 + " (" + (nArray[0] + 1) + "/" + nArray[1] + ") vì " + string + ", đăng nhập sau 11 s");
         fg.a.eA();
         fg.a.i(string2, ff.c(nArray[0]));
         fg.a.a(9000L);
@@ -106,36 +106,36 @@ extends fh {
         if (!this.dk) {
             if (l2 - this.M >= aE) {
                 this.dk = true;
-                this.ab("\u0111\u1ea9y Auto Farm cho " + fg.a.i());
+                this.ab("đẩy Auto Farm cho " + fg.a.i());
                 fi.b(var_gA$1_a.c());
                 return;
             }
         } else {
             if (this.aG == 0L) {
                 this.aG = l2;
-                this.ab("ch\u0103m xong " + fg.a.i());
-                fL.J("Ch\u0103m xong!");
+                this.ab("chăm xong " + fg.a.i());
+                fL.J("Chăm xong!");
             }
             if (l2 - this.aG >= aF) {
-                this.m("ch\u0103m xong");
+                this.m("chăm xong");
             }
         }
     }
 
     @Override
     public String toString() {
-        return "N\u00f4ng tr\u1ea1i chuy\u1ec3n acc";
+        return "Nông trại chuyển acc";
     }
 
     public static boolean n(String string) {
         gA gA2;
-        if ((gA2 = gA.b()) != null && string != null && (fQ.bT || fQ.cq) && string.toLowerCase().indexOf("m\u1eadt kh\u1ea9u kh\u00f4ng ch\u00ednh x\u00e1c") >= 0) {
+        if ((gA2 = gA.b()) != null && string != null && (fQ.bT || fQ.cq) && string.toLowerCase().indexOf("mật khẩu không chính xác") >= 0) {
             String string2 = fg.a.i();
             int[] nArray = gA2.e();
             if (nArray != null) {
                 String string3 = ff.b(nArray[0]);
                 gA2.kV += 1;
-                gA.B("sai m\u1eadt kh\u1ea9u " + string2 + ", th\u1eed " + string3 + " (" + (nArray[0] + 1) + "/" + nArray[1] + ")");
+                gA.B("sai mật khẩu " + string2 + ", thử " + string3 + " (" + (nArray[0] + 1) + "/" + nArray[1] + ")");
                 fg.a.i(string3, ff.c(nArray[0]));
                 fg.a.b(0L);
             }
@@ -156,7 +156,7 @@ extends fh {
         if ((gA2 = gA.b()) != null) {
             int n3 = ff.s();
             int n4 = ff.d(fg.a.i());
-            fz.a(graphics, "Chuy\u1ec3n acc: TK " + (n4 + 1) + "/" + n3 + " - \u0111\u00e3 chuy\u1ec3n " + gA2.kV + " l\u1ea7n", n2);
+            fz.a(graphics, "Chuyển acc: TK " + (n4 + 1) + "/" + n3 + " - đã chuyển " + gA2.kV + " lần", n2);
             n2 += 14;
         }
         return n2;

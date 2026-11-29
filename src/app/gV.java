@@ -29,23 +29,23 @@ implements CommandListener {
     private final ChoiceGroup t;
     private final ChoiceGroup v;
     private final ChoiceGroup u;
-    private final ChoiceGroup s = new ChoiceGroup("Xu \u0111\u1eb7t c\u01b0\u1ee3c", 1, gP.aj, null);
+    private final ChoiceGroup s = new ChoiceGroup("Xu đặt cược", 1, gP.aj, null);
     public gV() {
-        super("C\u00e0i \u0111\u1eb7t \u0111ua pet");
-        this.t = new ChoiceGroup("Ch\u1ecdn c\u1eeda \u0111\u1eb7t", 2, gP.ak, null);
+        super("Cài đặt đua pet");
+        this.t = new ChoiceGroup("Chọn cửa đặt", 2, gP.ak, null);
         String[] stringArray = new String[2];
-        stringArray[0] = "B\u1eadt";
-        stringArray[1] = "T\u1eaft";
-        this.u = new ChoiceGroup("T\u1ef1 v\u1ec1 ch\u0103m Farm", 1, stringArray, null);
-        this.H = new TextField("T.gian v\u1ec1 farm (ph\u00fat):", String.valueOf(gP.lm), 4, 2);
+        stringArray[0] = "Bật";
+        stringArray[1] = "Tắt";
+        this.u = new ChoiceGroup("Tự về chăm Farm", 1, stringArray, null);
+        this.H = new TextField("T.gian về farm (phút):", String.valueOf(gP.lm), 4, 2);
         String[] stringArray2 = new String[1];
-        stringArray2[0] = "Thu ho\u1ea1ch \u0111\u00fang gi\u1edd";
-        this.v = new ChoiceGroup("Farm th\u00f4ng minh", 2, stringArray2, null);
+        stringArray2[0] = "Thu hoạch đúng giờ";
+        this.v = new ChoiceGroup("Farm thông minh", 2, stringArray2, null);
         String[] stringArray3 = new String[2];
-        stringArray3[0] = "B\u1ecf X2/X5 quay s\u1ed1";
-        stringArray3[1] = "B\u1ecf X2/X5 n\u00e2ng c\u1ea5p";
-        this.w = new ChoiceGroup("B\u1ecf v\u1eadt ph\u1ea9m", 2, stringArray3, null);
-        this.y = new Command("L\u01b0u", 4, 0);
+        stringArray3[0] = "Bỏ X2/X5 quay số";
+        stringArray3[1] = "Bỏ X2/X5 nâng cấp";
+        this.w = new ChoiceGroup("Bỏ vật phẩm", 2, stringArray3, null);
+        this.y = new Command("Lưu", 4, 0);
         gV gV2 = this;
         gV2.append((Item)gV2.s);
         gV gV3 = this;
@@ -60,7 +60,7 @@ implements CommandListener {
         gV7.append((Item)gV7.w);
         gV gV8 = this;
         gV8.addCommand(gV8.y);
-        this.addCommand(new Command("H\u1ee7y", 7, 0));
+        this.addCommand(new Command("Hủy", 7, 0));
         gV gV9 = this;
         gV9.setCommandListener(gV9);
         this.s.setSelectedIndex((int)gP.bY, true);
@@ -94,7 +94,7 @@ implements CommandListener {
                 gP.m[i2] = this.t.isSelected(i2);
             }
             gP.ex();
-            fL.K("\u0110\u00e3 l\u01b0u c\u00e0i \u0111\u1eb7t!");
+            fL.K("Đã lưu cài đặt!");
         }
         fM.fJ();
     }

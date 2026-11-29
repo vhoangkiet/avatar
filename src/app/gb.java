@@ -10,9 +10,9 @@ public final class gb {
     private static String[] Z;
     static {
         String[] stringArray = new String[4];
-        stringArray[0] = "con c\u00e1";
-        stringArray[1] = "l\u1ea7n";
-        stringArray[2] = "l\u01b0\u1ee3ng";
+        stringArray[0] = "con cá";
+        stringArray[1] = "lần";
+        stringArray[2] = "lượng";
         stringArray[3] = "xu";
         Z = stringArray;
     }
@@ -42,7 +42,7 @@ public final class gb {
             int n7 = (n2 - n6 * 95000 + 10000 - 1) / 10000;
             int n8 = n6 * 95000 + n7 * 10000;
             if (n3 < n8) {
-                return b.a("Kh\u00f4ng \u0111\u1ee7 xu \u0111\u1ec3 th\u1ef1c hi\u1ec7n nhi\u1ec7m v\u1ee5 n\u00e0y");
+                return b.a("Không đủ xu để thực hiện nhiệm vụ này");
             }
             if (n6 == 0) {
                 return new b(93, 1, n7, null);
@@ -52,21 +52,21 @@ public final class gb {
             b2.jH = n7;
             return b2;
         }
-        if (!"l\u01b0\u1ee3ng".equals(string)) {
-            return b.a("Kh\u00f4ng r\u00f5 \u0111\u01a1n v\u1ecb t\u1eb7ng \"" + string + "\"");
+        if (!"lượng".equals(string)) {
+            return b.a("Không rõ đơn vị tặng \"" + string + "\"");
         }
         if (bl3) {
             if (n4 >= n2) {
                 return new b(660, 2, (n2 + 4) / 5, null);
             }
-            return b.a("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng m\u1edf \u0111\u1ec3 th\u1ef1c hi\u1ec7n nhi\u1ec7m v\u1ee5 n\u00e0y");
+            return b.a("Không đủ lượng mở để thực hiện nhiệm vụ này");
         }
-        return b.a("T\u1eb7ng qu\u00e0 b\u1eb1ng l\u01b0\u1ee3ng c\u1ea7n b\u1eadt \"\u0110\u01b0\u1ee3c d\u00f9ng l\u01b0\u1ee3ng m\u1edf\"");
+        return b.a("Tặng quà bằng lượng cần bật \"Được dùng lượng mở\"");
     }
 
     public static int int_a(a a2) {
         for (int i2 = 0; i2 < a2.aR.size(); ++i2) {
-            if (!gn.h(a2.j(i2), "C\u00f3 th\u1ec3 nh\u1eadn qu\u00e0")) continue;
+            if (!gn.h(a2.j(i2), "Có thể nhận quà")) continue;
             return i2;
         }
         return -1;
@@ -118,7 +118,7 @@ public final class gb {
         for (int i2 = 0; i2 < stringArray.length; ++i2) {
             try {
                 String string2 = stringArray[i2].trim();
-                if (!string2.startsWith("V\u1ee3 ch\u1ed3ng ")) continue;
+                if (!string2.startsWith("Vợ chồng ")) continue;
                 int n2 = string2.indexOf(58);
                 int n3 = string2.indexOf(47);
                 if (n2 != -1 && n3 != -1 && n3 > n2) {
@@ -161,7 +161,7 @@ public final class gb {
     public static boolean i(String string) {
         if (string != null && string.length() >= 12 && string.length() <= 8192 && string.indexOf(47) >= 0 && string.indexOf(58) >= 0) {
             String string2 = string.toLowerCase();
-            if (string2.indexOf("v\u1ee3 ch\u1ed3ng") >= 0 || string2.indexOf("vo chong") >= 0 || string2.indexOf("v? ch?ng") >= 0) {
+            if (string2.indexOf("vợ chồng") >= 0 || string2.indexOf("vo chong") >= 0 || string2.indexOf("v? ch?ng") >= 0) {
                 return true;
             }
             return false;
@@ -198,7 +198,7 @@ public final class gb {
             return false;
         }
         for (int i2 = 0; i2 < a2.aR.size(); ++i2) {
-            if (gn.h(a2.j(i2), "\u0110\u00e3 nh\u1eadn qu\u00e0")) continue;
+            if (gn.h(a2.j(i2), "Đã nhận quà")) continue;
             return false;
         }
         return true;
@@ -207,30 +207,30 @@ public final class gb {
     public static b a(int n2, String string, int n3, int n4, int n5, boolean bl2, boolean bl3) {
         if ("xu".equals(string)) {
             if (n3 < n2) {
-                return b.a("Kh\u00f4ng \u0111\u1ee7 xu \u0111\u1ec3 th\u1ef1c hi\u1ec7n nhi\u1ec7m v\u1ee5 n\u00e0y");
+                return b.a("Không đủ xu để thực hiện nhiệm vụ này");
             }
             return new b(9, 1, (n2 + 49999) / 50000, null);
         }
-        if (!"l\u01b0\u1ee3ng".equals(string)) {
-            return b.a("Kh\u00f4ng r\u00f5 \u0111\u01a1n v\u1ecb mua \"" + string + "\"");
+        if (!"lượng".equals(string)) {
+            return b.a("Không rõ đơn vị mua \"" + string + "\"");
         }
         if (!bl2 && !bl3) {
-            return b.a("Kh\u00f4ng d\u00f9ng l\u01b0\u1ee3ng");
+            return b.a("Không dùng lượng");
         }
         if (n5 + n4 < n2) {
-            return b.a("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng");
+            return b.a("Không đủ lượng");
         }
         int n6 = (n2 + 4) / 5;
         if (bl2) {
             if (n5 >= n2) {
                 return new b(15, 2, n6, null);
             }
-            return b.a("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng kh\u00f3a \u0111\u1ec3 th\u1ef1c hi\u1ec7n nhi\u1ec7m v\u1ee5 n\u00e0y");
+            return b.a("Không đủ lượng khóa để thực hiện nhiệm vụ này");
         }
         if (n4 >= n2) {
             return new b(15, 2, n6, null);
         }
-        return b.a("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng m\u1edf \u0111\u1ec3 th\u1ef1c hi\u1ec7n nhi\u1ec7m v\u1ee5 n\u00e0y");
+        return b.a("Không đủ lượng mở để thực hiện nhiệm vụ này");
     }
 
     public static int int_m(String string) {
@@ -240,29 +240,29 @@ public final class gb {
         String string2 = string.toLowerCase().trim();
         if (string2.length() >= 3 && string2.length() <= 180) {
             String[] stringArray = new String[2];
-            stringArray[0] = "c\u00e2u";
+            stringArray[0] = "câu";
             stringArray[1] = "cau ca";
             if (gb.a(string2, stringArray)) {
                 return 1;
             }
             String[] stringArray2 = new String[3];
-            stringArray2[0] = "\u0111\u00e1nh";
+            stringArray2[0] = "đánh";
             stringArray2[1] = "danh nhau";
             stringArray2[2] = "danh ";
             if (gb.a(string2, stringArray2)) {
                 return 2;
             }
             String[] stringArray3 = new String[3];
-            stringArray3[0] = "h\u00f4n";
+            stringArray3[0] = "hôn";
             stringArray3[1] = "hon nhau";
             stringArray3[2] = "hon ";
             if (gb.a(string2, stringArray3)) {
                 return 3;
             }
             String[] stringArray4 = new String[4];
-            stringArray4[0] = "ch\u0103m s\u00f3c";
+            stringArray4[0] = "chăm sóc";
             stringArray4[1] = "cham soc";
-            stringArray4[2] = "gi\u00fap b\u1ea1n";
+            stringArray4[2] = "giúp bạn";
             stringArray4[3] = "giup ban";
             if (gb.a(string2, stringArray4)) {
                 return 4;
@@ -273,17 +273,17 @@ public final class gb {
                 return 5;
             }
             String[] stringArray6 = new String[4];
-            stringArray6[0] = "t\u1eb7ng";
+            stringArray6[0] = "tặng";
             stringArray6[1] = "tang qua";
-            stringArray6[2] = "qu\u00e0 t\u1eb7ng";
+            stringArray6[2] = "quà tặng";
             stringArray6[3] = "qua tang";
             if (gb.a(string2, stringArray6)) {
                 return 6;
             }
             String[] stringArray7 = new String[5];
-            stringArray7[0] = "nh\u1eafn";
+            stringArray7[0] = "nhắn";
             stringArray7[1] = "nhan tin";
-            stringArray7[2] = "tr\u00f2 chuy\u1ec7n";
+            stringArray7[2] = "trò chuyện";
             stringArray7[3] = "tro chuyen";
             stringArray7[4] = "chat";
             if (gb.a(string2, stringArray7)) {
@@ -387,7 +387,7 @@ public final class gb {
         }
 
         public String t() {
-            return this.jF + " m\u00f3n " + this.jD + (this.jH > 0 ? " + " + this.jH + " m\u00f3n " + this.jG : "");
+            return this.jF + " món " + this.jD + (this.jH > 0 ? " + " + this.jH + " món " + this.jG : "");
         }
 
         static b a(String string) {

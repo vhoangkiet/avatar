@@ -95,11 +95,11 @@ public final class gI {
             int n8 = gu2.o(string);
             if (n7 != null && n7 > 0 && n8 != -1) {
                 int n9 = gI.j(n7, gu2.w(n8)) + 2;
-                fr.B("FARM chia " + string + " (c\u00e2y " + n8 + ", 1 \u00f4 ra " + gu2.w(n8) + ") c\u1ea7n " + n7 + " -> " + n9 + " \u00f4, \u0111\u00e3 chia " + vector2.size() + "/" + n4);
+                fr.B("FARM chia " + string + " (cây " + n8 + ", 1 ô ra " + gu2.w(n8) + ") cần " + n7 + " -> " + n9 + " ô, đã chia " + vector2.size() + "/" + n4);
                 gI.b(vector2, n8, n9, n4);
                 continue;
             }
-            fr.B("FARM chia b\u1ecf qua " + string + ": c\u00f2n " + n7 + ", id c\u00e2y " + n8 + (n8 == -1 ? " (KH\u00d4NG RA ID C\u00c2Y)" : ""));
+            fr.B("FARM chia bỏ qua " + string + ": còn " + n7 + ", id cây " + n8 + (n8 == -1 ? " (KHÔNG RA ID CÂY)" : ""));
         }
         n3 = vector2.size();
         while (vector2.size() < n4) {

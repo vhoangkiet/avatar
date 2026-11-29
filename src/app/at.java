@@ -63,19 +63,19 @@ extends aF {
 
     private void g(String string) {
         int n2;
-        if ((n2 = string.indexOf("\u0118")) != -1) {
+        if ((n2 = string.indexOf("Ę")) != -1) {
             String string2 = string.substring(0, n2);
             this.b(string2, "");
             string = string.substring(n2 + 1);
             n2 = string.indexOf("\n");
             if (n2 != -1) {
                 string2 = string.substring(0, n2);
-                this.b(string2, "\u0118");
+                this.b(string2, "Ę");
                 string = string.substring(n2 + 1);
                 this.g(string);
                 return;
             }
-            this.b(string, "\u0118");
+            this.b(string, "Ę");
             return;
         }
         this.b(string, "");
@@ -95,7 +95,7 @@ extends aF {
             int n3;
             object = (er)this.w.elementAt(n2);
             if (((dE)object).I <= aP - 10 || ((dE)object).I >= aP + this.aF) continue;
-            if (((er)object).O.length() > 2 && ((er)object).O.substring(0, 1).equals("\u00b6")) {
+            if (((er)object).O.length() > 2 && ((er)object).O.substring(0, 1).equals("¶")) {
                 n3 = Integer.parseInt(((er)object).O.substring(1, ((er)object).O.length()), 16);
                 dM.c(((dE)object).H, ((dE)object).I, fd.var_int_C - (((dE)object).H << 1), 1, n3, graphics);
                 continue;
@@ -106,7 +106,7 @@ extends aF {
             } else if (((er)object).he == 1) {
                 n3 += this.C - 30 + 10;
             }
-            if (((er)object).O.length() > 2 && ((er)object).O.substring(0, 1).equals("\u0118")) {
+            if (((er)object).O.length() > 2 && ((er)object).O.substring(0, 1).equals("Ę")) {
                 fd.d.a(graphics, ((er)object).O.substring(1, ((er)object).O.length()), n3, ((dE)object).I, ((er)object).he);
                 continue;
             }
@@ -255,7 +255,7 @@ extends aF {
         int n3 = 0;
         this.bM = 0;
         this.bN = -10;
-        block2: while ((n2 = string2.indexOf("\u00b5")) != -1) {
+        block2: while ((n2 = string2.indexOf("µ")) != -1) {
             String string3;
             String string4 = string2.substring(0, n2);
             string2 = string2.substring(n2 + 1, string2.length());
@@ -290,12 +290,12 @@ extends aF {
             }
             int n6 = n3 = n3 == 0 ? 1 : 0;
             while (true) {
-                if ((n2 = string4.indexOf("\u00b6")) != -1) {
+                if ((n2 = string4.indexOf("¶")) != -1) {
                     string3 = string4.substring(0, n2);
                     string4 = string4.substring(n2 + 1, string4.length());
                     try {
                         Integer.parseInt(string3, 16);
-                        this.g("\u00b6".concat(String.valueOf(string3)));
+                        this.g("¶".concat(String.valueOf(string3)));
                         this.bN -= bQ / 2;
                     }
                     catch (Exception exception) {
@@ -306,7 +306,7 @@ extends aF {
                 if (!string4.equals("")) {
                     this.g(string4.substring(0, string4.length() - 1));
                 }
-                if (string2.indexOf("\u00b5") != -1 || string2.indexOf("\u00b6") == -1) continue block2;
+                if (string2.indexOf("µ") != -1 || string2.indexOf("¶") == -1) continue block2;
                 string4 = string2;
                 string2 = "";
             }
@@ -390,7 +390,7 @@ extends aF {
 
     private void b(String string, String string2) {
         if (!string.equals("")) {
-            int n2 = string.indexOf("\u0119");
+            int n2 = string.indexOf("ę");
             if (n2 != -1) {
                 String string3 = string.substring(0, n2);
                 if (!string3.equals("")) {

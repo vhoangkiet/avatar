@@ -58,7 +58,7 @@ extends fh {
     }
 
     protected final String z() {
-        return "\u0110\u00e3 farm xong: " + this.aD + (this.gS > 0 ? " / " + this.gS : "") + " l\u1ea7n!";
+        return "Đã farm xong: " + this.aD + (this.gS > 0 ? " / " + this.gS : "") + " lần!";
     }
 
     protected final boolean as() {
@@ -166,7 +166,7 @@ extends fh {
                 }
                 if (this.y(b2.ag, n2)) {
                     this.eG();
-                    string = string + "No b\u1ee5ng";
+                    string = string + "No bụng";
                     this.aD += 1;
                     if (this.ar()) {
                         hg2.a(b2, string);
@@ -184,7 +184,7 @@ extends fh {
                     if (!string.equals("")) {
                         string = string + ", ";
                     }
-                    string = string + "kh\u1ecfi c\u00fam";
+                    string = string + "khỏi cúm";
                     this.aD += 1;
                     if (this.ar()) {
                         hg2.a(b2, string);
@@ -202,7 +202,7 @@ extends fh {
                     if (!string.equals("")) {
                         string = string + ", ";
                     }
-                    string = string + "kh\u1ecfi ti\u00eau ch\u1ea3y";
+                    string = string + "khỏi tiêu chảy";
                     this.aD += 1;
                     if (this.ar()) {
                         hg2.a(b2, string);
@@ -225,15 +225,15 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("B\u1ea1n ch\u1ec9 c\u00f3 th\u1ec3 mua t\u1ed1i \u0111a") || string.startsWith("B\u1ea1n \u0111\u00e3 mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng")) {
+        if (string.startsWith("Bạn chỉ có thể mua tối đa") || string.startsWith("Bạn đã mua vật phẩm thành công")) {
             hh.w.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 mua th\u00eam") || string.equals("H\u1ed3 c\u00e1 \u0111\u00e3 \u0111\u1ea7y")) {
+        if (string.startsWith("Bạn không thể mua thêm") || string.equals("Hồ cá đã đầy")) {
             hh.x.fR();
             return true;
         }
-        if (string.indexOf("\u0111i\u1ec3m chuy\u00ean c\u1ea7n") == -1 && !string.startsWith("B\u1ea1n \u0111\u00e3 nh\u1eadn qu\u00e0 b\u00e1o danh") && string.indexOf("ho\u00e0n th\u00e0nh") == -1) {
+        if (string.indexOf("điểm chuyên cần") == -1 && !string.startsWith("Bạn đã nhận quà báo danh") && string.indexOf("hoàn thành") == -1) {
             return super.boolean_b(string);
         }
         fH.f.fR();
@@ -273,7 +273,7 @@ extends fh {
     }
 
     protected final String y() {
-        return "S\u1ed1 l\u1ea7n farm: " + this.aD + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH");
+        return "Số lần farm: " + this.aD + " / " + (this.gS > 0 ? String.valueOf(this.gS) : "KGH");
     }
 
     final boolean x(int n2, int n3) {

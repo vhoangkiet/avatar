@@ -38,7 +38,7 @@ extends g {
         this.f_d = fd.var_dF_e;
         fd.var_dF_e = this;
         fd.var_fd_b.setFullScreenMode(true);
-        fr.B("M\u00c0N " + this.getClass().getName());
+        fr.B("MÀN " + this.getClass().getName());
         fH.a.fR();
     }
 

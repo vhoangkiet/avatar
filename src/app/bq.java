@@ -15,7 +15,7 @@ implements be {
     @Override
     public final void aT() {
         dl.av = false;
-        this.a.a = new G("\u0110\u00f3ng", new br(this.a));
+        this.a.a = new G("Đóng", new br(this.a));
         ((g)this.a).b = this.a.var_G_H;
     }
 

@@ -25,28 +25,28 @@ public final class gT {
         lE = 685;
         lF = 56;
         v = new fU();
-        gT.p(2382, "Kirby b\u00f4ng g\u00f2n");
-        gT.p(2415, "Kirby ph\u00f9 th\u1ee7y");
-        gT.p(2416, "Kirby b\u0103ng gi\u00e1");
-        gT.p(3468, "Kirby L\u1eeda");
-        gT.p(3469, "Kirby L\u1eeda Th\u1ea7n Th\u00e1nh");
-        gT.p(4203, "Kirby \u00f4ng m\u1eadt");
-        gT.p(4205, "Kirby v\u0169 tr\u1ee5");
+        gT.p(2382, "Kirby bông gòn");
+        gT.p(2415, "Kirby phù thủy");
+        gT.p(2416, "Kirby băng giá");
+        gT.p(3468, "Kirby Lửa");
+        gT.p(3469, "Kirby Lửa Thần Thánh");
+        gT.p(4203, "Kirby ông mật");
+        gT.p(4205, "Kirby vũ trụ");
         gT.p(4396, "Kirby Robot");
-        gT.p(4881, "Kirby Phi H\u00e0nh Gia");
-        gT.p(5874, "Kirby phi h\u00e0nh gia");
+        gT.p(4881, "Kirby Phi Hành Gia");
+        gT.p(5874, "Kirby phi hành gia");
         gT.p(6041, "Kirby Satan");
-        gT.p(6268, "Kriby m\u01b0a bu\u1ed3n");
-        gT.p(6418, "Kirby ph\u00f9 th\u1ee7y huy\u1ec1n di\u1ec7u");
-        gT.p(7463, "Kirby Th\u1ea7n T\u00ecnh Y\u00eau");
+        gT.p(6268, "Kriby mưa buồn");
+        gT.p(6418, "Kirby phù thủy huyền diệu");
+        gT.p(7463, "Kirby Thần Tình Yêu");
         String[] stringArray = new String[2];
-        stringArray[0] = "Kirby ph\u00f9 th\u1ee7y ng\u00f4i sao";
-        stringArray[1] = "Kirby m\u1eb7t tr\u0103ng";
+        stringArray[0] = "Kirby phù thủy ngôi sao";
+        stringArray[1] = "Kirby mặt trăng";
         al = stringArray;
     }
 
     public static String u(String string) {
-        if (string.endsWith("(30 ng\u00e0y)")) {
+        if (string.endsWith("(30 ngày)")) {
             return string.substring(0, string.length() - 9);
         }
         return string;
@@ -117,7 +117,7 @@ public final class gT {
         for (int i2 = 0; i2 < bd.size(); ++i2) {
             String string;
             c c2 = (c)bd.elementAt(i2);
-            if (c2.lH <= 0 || (string = hE.a.o(c2.lH)) == null || string.length() <= 0 || string.equals("tr\u00f2n") || c2.a.equals(string = gT.u(string))) continue;
+            if (c2.lH <= 0 || (string = hE.a.o(c2.lH)) == null || string.length() <= 0 || string.equals("tròn") || c2.a.equals(string = gT.u(string))) continue;
             c2.a = string;
         }
     }
@@ -141,14 +141,14 @@ public final class gT {
     }
 
     public static void hZ() {
-        gS.a.a("Qu\u00e3ng ngh\u1ec9 (ms):", new a(), String.valueOf(aF));
+        gS.a.a("Quãng nghỉ (ms):", new a(), String.valueOf(aF));
     }
 
     public static int a(String[] stringArray) {
         if (stringArray != null) {
             for (int i2 = 0; i2 < stringArray.length; ++i2) {
                 String string = stringArray[i2].toLowerCase().trim();
-                if (!string.equals("c\u00f3") && !string.equals("\u0111\u1ed3ng \u00fd") && !string.equals("ok")) continue;
+                if (!string.equals("có") && !string.equals("đồng ý") && !string.equals("ok")) continue;
                 return i2;
             }
         }
@@ -157,7 +157,7 @@ public final class gT {
 
     public static boolean a(int n2, int n3, String string, String[] stringArray) {
         if (dH && fi.a(gO.class)) {
-            a = new b("Bi\u1ebfn h\u00ecnh Kirby", n2, n3, gT.a(stringArray), true);
+            a = new b("Biến hình Kirby", n2, n3, gT.a(stringArray), true);
             dH = false;
             v.fR();
             return true;

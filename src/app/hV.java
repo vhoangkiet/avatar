@@ -32,7 +32,7 @@ public final class hV {
     public static boolean h(String string) {
         String string2 = hV.u();
         boolean bl2 = fK.e("QuestSettings_".concat(String.valueOf(string)), string2);
-        fr.B("CAIDAT l\u01b0u Auto nhi\u1ec7m v\u1ee5 c\u1ee7a \"" + string + "\" v\u00e0o kho " + fK.h("QuestSettings_".concat(String.valueOf(string))) + (bl2 ? ": xong " : ": L\u1ed6I ") + string2);
+        fr.B("CAIDAT lưu Auto nhiệm vụ của \"" + string + "\" vào kho " + fK.h("QuestSettings_".concat(String.valueOf(string))) + (bl2 ? ": xong " : ": LỖI ") + string2);
         return bl2;
     }
 
@@ -118,7 +118,7 @@ public final class hV {
     public static void U(String string) {
         hV.h();
         String string2 = fK.i("QuestSettings_".concat(String.valueOf(string)));
-        fr.B("CAIDAT n\u1ea1p Auto nhi\u1ec7m v\u1ee5 c\u1ee7a \"" + string + "\" t\u1eeb kho " + fK.h("QuestSettings_".concat(String.valueOf(string))) + (string2 == null ? ": ch\u01b0a c\u00f3, d\u00f9ng m\u1eb7c \u0111\u1ecbnh" : ": ".concat(String.valueOf(string2))));
+        fr.B("CAIDAT nạp Auto nhiệm vụ của \"" + string + "\" từ kho " + fK.h("QuestSettings_".concat(String.valueOf(string))) + (string2 == null ? ": chưa có, dùng mặc định" : ": ".concat(String.valueOf(string2))));
         hV.Z(string2);
     }
 

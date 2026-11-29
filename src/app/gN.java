@@ -40,35 +40,35 @@ ItemStateListener {
     private final TextField E;
     private final ChoiceGroup n;
     public gN() {
-        super("C\u00e0i \u0111\u1eb7t Auto Fish");
+        super("Cài đặt Auto Fish");
         String[] stringArray = new String[3];
-        stringArray[0] = "C\u00e1 r\u00f4, ch\u00e9p v\u00e0ng, l\u00f2ng tong";
-        stringArray[1] = "C\u00e1 l\u00f3c, c\u00e1 n\u00f3c, cua";
-        stringArray[2] = "C\u00e1 m\u1eadp, chim, \u0111u\u1ed1i, ng\u1ef1a";
-        this.n = new ChoiceGroup("Ch\u1ecdn map c\u00e2u c\u00e1", 1, stringArray, null);
+        stringArray[0] = "Cá rô, chép vàng, lòng tong";
+        stringArray[1] = "Cá lóc, cá nóc, cua";
+        stringArray[2] = "Cá mập, chim, đuối, ngựa";
+        this.n = new ChoiceGroup("Chọn map câu cá", 1, stringArray, null);
         String[] stringArray2 = new String[3];
-        stringArray2[0] = "T\u1ef1 mua v\u00e9 c\u00e2u";
-        stringArray2[1] = "V\u1ec1 ch\u0103m farm";
-        stringArray2[2] = "B\u00e1n kim c\u01b0\u01a1ng xanh";
-        this.o = new ChoiceGroup("T\u00f9y ch\u1ecdn", 2, stringArray2, null);
-        this.D = new TextField("T.gian v\u1ec1 farm (ph\u00fat):", String.valueOf(gK.lm), 4, 2);
+        stringArray2[0] = "Tự mua vé câu";
+        stringArray2[1] = "Về chăm farm";
+        stringArray2[2] = "Bán kim cương xanh";
+        this.o = new ChoiceGroup("Tùy chọn", 2, stringArray2, null);
+        this.D = new TextField("T.gian về farm (phút):", String.valueOf(gK.lm), 4, 2);
         String[] stringArray3 = new String[1];
-        stringArray3[0] = "Thu ho\u1ea1ch \u0111\u00fang gi\u1edd";
-        this.p = new ChoiceGroup("Farm th\u00f4ng minh", 2, stringArray3, null);
-        this.E = new TextField("B\u00e1n KCX khi \u0111\u1ea1t s\u1ed1 l\u01b0\u1ee3ng:", String.valueOf(gK.ln), 3, 2);
+        stringArray3[0] = "Thu hoạch đúng giờ";
+        this.p = new ChoiceGroup("Farm thông minh", 2, stringArray3, null);
+        this.E = new TextField("Bán KCX khi đạt số lượng:", String.valueOf(gK.ln), 3, 2);
         String[] stringArray4 = new String[4];
-        stringArray4[0] = "Kh\u00f4ng t\u1ef1 mua";
-        stringArray4[1] = "Mua c\u1ea7n VIP";
-        stringArray4[2] = "Mua c\u1ea7n S\u1eaft";
-        stringArray4[3] = "Mua c\u1ea7n Tre";
-        this.q = new ChoiceGroup("T\u1ef1 mua c\u1ea7n c\u00e2u?", 1, stringArray4, null);
-        this.F = new TextField("S\u1ed1 m\u1ed3i c\u00e2u mua 1 l\u1ea7n (100 = mua \u0111\u1ea7y r\u01b0\u01a1ng):", String.valueOf(gK.lo), 3, 2);
+        stringArray4[0] = "Không tự mua";
+        stringArray4[1] = "Mua cần VIP";
+        stringArray4[2] = "Mua cần Sắt";
+        stringArray4[3] = "Mua cần Tre";
+        this.q = new ChoiceGroup("Tự mua cần câu?", 1, stringArray4, null);
+        this.F = new TextField("Số mồi câu mua 1 lần (100 = mua đầy rương):", String.valueOf(gK.lo), 3, 2);
         String[] stringArray5 = new String[3];
-        stringArray5[0] = "B\u00e1n t\u1ea1i ch\u1ed7";
-        stringArray5[1] = "B\u00e1n khu sinh th\u00e1i";
-        stringArray5[2] = "B\u1ecf c\u00e1";
-        this.r = new ChoiceGroup("C\u00e0i \u0111\u1eb7t b\u00e1n c\u00e1", 1, stringArray5, null);
-        this.G = new TextField("Ngo\u1ea1i tr\u1eeb:", gK.gd, 1024, 0);
+        stringArray5[0] = "Bán tại chỗ";
+        stringArray5[1] = "Bán khu sinh thái";
+        stringArray5[2] = "Bỏ cá";
+        this.r = new ChoiceGroup("Cài đặt bán cá", 1, stringArray5, null);
+        this.G = new TextField("Ngoại trừ:", gK.gd, 1024, 0);
         this.n.setSelectedIndex((int)gK.bV, true);
         this.q.setSelectedIndex((int)gK.bX, true);
         this.r.setSelectedIndex((int)gK.bW, true);
@@ -110,10 +110,10 @@ ItemStateListener {
                 gK.gK_a().aH = (long)gK.lm * 60000L;
                 gK.gK_a().ap = 0L;
                 gK.am();
-                fL.K("L\u01b0u c\u00e0i \u0111\u1eb7t th\u00e0nh c\u00f4ng");
+                fL.K("Lưu cài đặt thành công");
             }
             catch (Exception exception) {
-                fM.a((Displayable)new Alert("L\u1ed7i", "C\u00f3 l\u1ed7i x\u1ea3y ra. H\u00e3y xem l\u1ea1i c\u00e0i \u0111\u1eb7t!", null, AlertType.ERROR));
+                fM.a((Displayable)new Alert("Lỗi", "Có lỗi xảy ra. Hãy xem lại cài đặt!", null, AlertType.ERROR));
                 return;
             }
         }
@@ -122,15 +122,15 @@ ItemStateListener {
 
     public static String[] a(boolean bl2, boolean bl3, boolean bl4) {
         String[] stringArray = new String[9];
-        stringArray[0] = "Ch\u1ecdn map c\u00e2u c\u00e1";
-        stringArray[1] = "T\u00f9y ch\u1ecdn";
-        stringArray[2] = "T.gian v\u1ec1 farm (ph\u00fat):";
-        stringArray[3] = "Farm th\u00f4ng minh";
-        stringArray[4] = "B\u00e1n KCX khi \u0111\u1ea1t s\u1ed1 l\u01b0\u1ee3ng:";
-        stringArray[5] = "T\u1ef1 mua c\u1ea7n c\u00e2u?";
-        stringArray[6] = "S\u1ed1 m\u1ed3i c\u00e2u mua 1 l\u1ea7n (100 = mua \u0111\u1ea7y r\u01b0\u01a1ng):";
-        stringArray[7] = "C\u00e0i \u0111\u1eb7t b\u00e1n c\u00e1";
-        stringArray[8] = "Ngo\u1ea1i tr\u1eeb:";
+        stringArray[0] = "Chọn map câu cá";
+        stringArray[1] = "Tùy chọn";
+        stringArray[2] = "T.gian về farm (phút):";
+        stringArray[3] = "Farm thông minh";
+        stringArray[4] = "Bán KCX khi đạt số lượng:";
+        stringArray[5] = "Tự mua cần câu?";
+        stringArray[6] = "Số mồi câu mua 1 lần (100 = mua đầy rương):";
+        stringArray[7] = "Cài đặt bán cá";
+        stringArray[8] = "Ngoại trừ:";
         String[] stringArray2 = stringArray;
         boolean[] blArray = new boolean[9];
         blArray[0] = true;
@@ -173,28 +173,28 @@ ItemStateListener {
     }
 
     private Item a(String string) {
-        if ("Ch\u1ecdn map c\u00e2u c\u00e1".equals(string)) {
+        if ("Chọn map câu cá".equals(string)) {
             return this.n;
         }
-        if ("T\u00f9y ch\u1ecdn".equals(string)) {
+        if ("Tùy chọn".equals(string)) {
             return this.o;
         }
-        if ("T.gian v\u1ec1 farm (ph\u00fat):".equals(string)) {
+        if ("T.gian về farm (phút):".equals(string)) {
             return this.D;
         }
-        if ("Farm th\u00f4ng minh".equals(string)) {
+        if ("Farm thông minh".equals(string)) {
             return this.p;
         }
-        if ("B\u00e1n KCX khi \u0111\u1ea1t s\u1ed1 l\u01b0\u1ee3ng:".equals(string)) {
+        if ("Bán KCX khi đạt số lượng:".equals(string)) {
             return this.E;
         }
-        if ("T\u1ef1 mua c\u1ea7n c\u00e2u?".equals(string)) {
+        if ("Tự mua cần câu?".equals(string)) {
             return this.q;
         }
-        if ("S\u1ed1 m\u1ed3i c\u00e2u mua 1 l\u1ea7n (100 = mua \u0111\u1ea7y r\u01b0\u01a1ng):".equals(string)) {
+        if ("Số mồi câu mua 1 lần (100 = mua đầy rương):".equals(string)) {
             return this.F;
         }
-        if ("C\u00e0i \u0111\u1eb7t b\u00e1n c\u00e1".equals(string)) {
+        if ("Cài đặt bán cá".equals(string)) {
             return this.r;
         }
         return this.G;

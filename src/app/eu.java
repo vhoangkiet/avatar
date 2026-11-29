@@ -88,13 +88,13 @@ public final class eu {
         String[] stringArray = new String[12];
         stringArray[0] = " 0";
         stringArray[1] = ".,@?!_1\"/$-():*+<=>;%&~#%^&*{}[];'/1";
-        stringArray[2] = "abc2\u00e2\u0103";
-        stringArray[3] = "def3\u0111\u00ea";
+        stringArray[2] = "abc2âă";
+        stringArray[3] = "def3đê";
         stringArray[4] = "ghi4";
         stringArray[5] = "jkl5";
-        stringArray[6] = "mno6\u00f4\u01a1";
+        stringArray[6] = "mno6ôơ";
         stringArray[7] = "pqrs7";
-        stringArray[8] = "tuv8\u01b0";
+        stringArray[8] = "tuv8ư";
         stringArray[9] = "wxyz9";
         stringArray[10] = "*";
         stringArray[11] = "#";
@@ -141,7 +141,7 @@ public final class eu {
         stringArray4[3] = "123";
         O = stringArray4;
         ht = 11;
-        fg = "a\u00e1\u00e0\u1ea3\u00e3\u1ea1\u00e2\u1ea5\u1ea7\u1ea9\u1eab\u1ead\u0103\u1eaf\u1eb1\u1eb3\u1eb5\u1eb7e\u00e9\u00e8\u1ebb\u1ebd\u1eb9\u00ea\u1ebf\u1ec1\u1ec3\u1ec5\u1ec7i\u00ed\u00ec\u1ec9\u0129\u1ecbo\u00f3\u00f2\u1ecf\u00f5\u1ecd\u00f4\u1ed1\u1ed3\u1ed5\u1ed7\u1ed9\u01a1\u1edb\u1edd\u1edf\u1ee1\u1ee3u\u00fa\u00f9\u1ee7\u0169\u1ee5\u01b0\u1ee9\u1eeb\u1eed\u1eef\u1ef1y\u00fd\u1ef3\u1ef7\u1ef9\u1ef5";
+        fg = "aáàảãạâấầẩẫậăắằẳẵặeéèẻẽẹêếềểễệiíìỉĩịoóòỏõọôốồổỗộơớờởỡợuúùủũụưứừửữựyýỳỷỹỵ";
         int[][] nArrayArray = new int[17][];
         int[] nArray2 = new int[2];
         nArray2[0] = 32;

@@ -43,7 +43,7 @@ implements Runnable {
         while (bT) {
             if (System.currentTimeMillis() - Q > P) {
                 cq = true;
-                fL.K("\u0110ang \u0111\u0103ng nh\u1eadp");
+                fL.K("Đang đăng nhập");
                 dl.a().cz();
                 long l2 = System.currentTimeMillis();
                 do {
@@ -101,7 +101,7 @@ implements Runnable {
     public static String o() {
         int n2;
         if (bT && Q > 0L && (n2 = (int)((P - (System.currentTimeMillis() - Q)) / 1000L)) > 0) {
-            return "\u0110\u0103ng nh\u1eadp l\u1ea1i sau: " + fQ.h(n2);
+            return "Đăng nhập lại sau: " + fQ.h(n2);
         }
         return null;
     }

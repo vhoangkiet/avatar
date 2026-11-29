@@ -43,50 +43,50 @@ implements CommandListener {
     private static String[] aw;
     private final TextField ae;
     public hQ(boolean bl2) {
-        super("C\u00e0i \u0111\u1eb7t Auto Nhi\u1ec7m v\u1ee5");
+        super("Cài đặt Auto Nhiệm vụ");
         int n2;
         hV.U(hO.a.q());
         this.fb = bl2;
-        this.K = new ChoiceGroup("- Ch\u1ee9c n\u0103ng", 2, ar, null);
+        this.K = new ChoiceGroup("- Chức năng", 2, ar, null);
         this.append((Item)this.K);
-        this.L = new ChoiceGroup("- T\u00f9y ch\u1ecdn", 2, bl2 ? at : as, null);
+        this.L = new ChoiceGroup("- Tùy chọn", 2, bl2 ? at : as, null);
         this.append((Item)this.L);
-        this.M = new ChoiceGroup("- Nhi\u1ec7m b\u00e1n n\u00f4ng s\u1ea3n", 1, au, null);
+        this.M = new ChoiceGroup("- Nhiệm bán nông sản", 1, au, null);
         this.append((Item)this.M);
         if (bl2) {
             this.ad = null;
         } else {
-            this.ad = new TextField("- C\u00e2y tr\u1ed3ng d\u1ef1 ph\u00f2ng (id ho\u1eb7c t\u00ean: 13,\u1edbt,...)", hV.fV, 200, 0);
+            this.ad = new TextField("- Cây trồng dự phòng (id hoặc tên: 13,ớt,...)", hV.fV, 200, 0);
             this.append((Item)this.ad);
         }
-        this.ae = new TextField("- DS V\u1eadt nu\u00f4i d\u1ef1 ph\u00f2ng (ID:SL)", hV.gz, 200, 0);
+        this.ae = new TextField("- DS Vật nuôi dự phòng (ID:SL)", hV.gz, 200, 0);
         this.append((Item)this.ae);
-        this.af = new TextField("- M\u00f3n \u0103n d\u1ef1 ph\u00f2ng (ID:SL,...) ho\u1eb7c (id1,id2,...)", hV.fU, 200, 0);
+        this.af = new TextField("- Món ăn dự phòng (ID:SL,...) hoặc (id1,id2,...)", hV.fU, 200, 0);
         this.append((Item)this.af);
         if (bl2) {
             this.ag = null;
             this.ah = null;
         } else {
-            this.ag = new TextField("- B\u00e1n NSDP khi s\u1ed1 l\u01b0\u1ee3ng (Nh\u1eadp 0 = kh\u00f4ng b\u00e1n) ", String.valueOf(hV.nw), 5, 2);
+            this.ag = new TextField("- Bán NSDP khi số lượng (Nhập 0 = không bán) ", String.valueOf(hV.nw), 5, 2);
             this.append((Item)this.ag);
-            this.ah = new TextField("- S\u1ed1 l\u01b0\u1ee3ng b\u00e1n (Nh\u1eadp 0 = b\u00e1n h\u1ebft)", String.valueOf(hV.kn), 5, 2);
+            this.ah = new TextField("- Số lượng bán (Nhập 0 = bán hết)", String.valueOf(hV.kn), 5, 2);
             this.append((Item)this.ah);
         }
-        this.N = new ChoiceGroup("- Th\u1eddi gian r\u1ea3nh", 1, av, null);
+        this.N = new ChoiceGroup("- Thời gian rảnh", 1, av, null);
         this.append((Item)this.N);
-        this.O = new ChoiceGroup("- Khu c\u00f4 gi\u00e1o", 1, aw, null);
+        this.O = new ChoiceGroup("- Khu cô giáo", 1, aw, null);
         this.append((Item)this.O);
         if (bl2) {
-            this.ai = new TextField("- S\u1ed1 l\u1ea7n l\u00e0m m\u1edbi nhi\u1ec7m v\u1ee5", String.valueOf(hV.jz), 3, 2);
+            this.ai = new TextField("- Số lần làm mới nhiệm vụ", String.valueOf(hV.jz), 3, 2);
             this.append((Item)this.ai);
         } else {
             this.ai = null;
         }
-        this.aj = new TextField("** H\u1eb9n gi\u1edd v\u1ec1 ch\u0103m n\u00f4ng tr\u1ea1i (ph\u00fat)", String.valueOf(hV.lm), 5, 2);
+        this.aj = new TextField("** Hẹn giờ về chăm nông trại (phút)", String.valueOf(hV.lm), 5, 2);
         this.append((Item)this.aj);
-        this.P = new Command("L\u01b0u", 4, 1);
+        this.P = new Command("Lưu", 4, 1);
         this.addCommand(this.P);
-        this.addCommand(new Command("Tr\u1edf l\u1ea1i", 2, 2));
+        this.addCommand(new Command("Trở lại", 2, 2));
         hQ hQ2 = this;
         hQ2.setCommandListener(hQ2);
         for (n2 = 0; n2 < ar.length; ++n2) {
@@ -103,35 +103,35 @@ implements CommandListener {
     static {
         String[] stringArray = new String[7];
         stringArray[0] = "Thu tim";
-        stringArray[1] = "Ch\u0103m em b\u00e9";
-        stringArray[2] = "N\u00e2ng c\u1ea5p em b\u00e9";
-        stringArray[3] = "\u1ea4p r\u1ed3ng";
-        stringArray[4] = "Luy\u1ec7n r\u1ed3ng";
-        stringArray[5] = "Giao \u0111\u01a1n h\u00e0ng";
-        stringArray[6] = "\u0110\u1ed1t l\u00f2 VQB\u0110";
+        stringArray[1] = "Chăm em bé";
+        stringArray[2] = "Nâng cấp em bé";
+        stringArray[3] = "Ấp rồng";
+        stringArray[4] = "Luyện rồng";
+        stringArray[5] = "Giao đơn hàng";
+        stringArray[6] = "Đốt lò VQBĐ";
         ar = stringArray;
         String[] stringArray2 = new String[3];
-        stringArray2[0] = "N\u1ea5u nhanh b\u1eb1ng l\u01b0\u1ee3ng";
-        stringArray2[1] = "B\u00e1n n\u00f4ng s\u1ea3n nhi\u1ec7m v\u1ee5 d\u01b0 (T\u1ed5ng s\u1ed1 n\u00f4ng s\u1ea3n >= 32000 s\u1ebd b\u00e1n t\u01b0\u01a1ng \u1ee9ng)";
-        stringArray2[2] = "Quay s\u1ed1 acc Level 1 (M\u1ea3nh c\u00fa)";
+        stringArray2[0] = "Nấu nhanh bằng lượng";
+        stringArray2[1] = "Bán nông sản nhiệm vụ dư (Tổng số nông sản >= 32000 sẽ bán tương ứng)";
+        stringArray2[2] = "Quay số acc Level 1 (Mảnh cú)";
         as = stringArray2;
         String[] stringArray3 = new String[2];
-        stringArray3[0] = "N\u1ea5u nhanh b\u1eb1ng l\u01b0\u1ee3ng";
-        stringArray3[1] = "B\u00e1n n\u00f4ng s\u1ea3n nhi\u1ec7m v\u1ee5 d\u01b0 (T\u1ed5ng s\u1ed1 n\u00f4ng s\u1ea3n >= 32000 s\u1ebd b\u00e1n t\u01b0\u01a1ng \u1ee9ng)";
+        stringArray3[0] = "Nấu nhanh bằng lượng";
+        stringArray3[1] = "Bán nông sản nhiệm vụ dư (Tổng số nông sản >= 32000 sẽ bán tương ứng)";
         at = stringArray3;
         String[] stringArray4 = new String[2];
-        stringArray4[0] = "Kh\u00f4ng l\u00e0m";
-        stringArray4[1] = "T\u1ef1 \u0111\u1ed9ng t\u00ednh to\u00e1n v\u00e0 b\u00e1n m\u00f3n \u0103n, n\u00f4ng s\u1ea3n c\u00e2y tr\u1ed3ng";
+        stringArray4[0] = "Không làm";
+        stringArray4[1] = "Tự động tính toán và bán món ăn, nông sản cây trồng";
         au = stringArray4;
         String[] stringArray5 = new String[4];
-        stringArray5[0] = "C\u00e2u c\u00e1";
-        stringArray5[1] = "Kim c\u01b0\u01a1ng";
-        stringArray5[2] = "\u0110\u1ee3i \u1edf khu nh\u00e0 \u1edf";
-        stringArray5[3] = "Th\u1ea7n T\u00e0i";
+        stringArray5[0] = "Câu cá";
+        stringArray5[1] = "Kim cương";
+        stringArray5[2] = "Đợi ở khu nhà ở";
+        stringArray5[3] = "Thần Tài";
         av = stringArray5;
         String[] stringArray6 = new String[2];
-        stringArray6[0] = "Khu tr\u1ed1ng \u0111\u1ea7u ti\u00ean";
-        stringArray6[1] = "Ng\u1eabu nhi\u00ean";
+        stringArray6[0] = "Khu trống đầu tiên";
+        stringArray6[1] = "Ngẫu nhiên";
         aw = stringArray6;
     }
 

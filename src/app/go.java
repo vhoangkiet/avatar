@@ -22,27 +22,27 @@ import javax.microedition.lcdui.TextField;
 public final class go
 extends Form
 implements CommandListener {
-    private final TextField p = new TextField("- Th\u1eddi gian (gi\u1edd) b\u1eaft \u0111\u1ea7u t\u00ecm (0 - 23) c\u00f3 th\u1ec3 nh\u1eadp nhi\u1ec1u gi\u1edd (6,11,19)", gp.fQ, 200, 0);
+    private final TextField p = new TextField("- Thời gian (giờ) bắt đầu tìm (0 - 23) có thể nhập nhiều giờ (6,11,19)", gp.fQ, 200, 0);
     private final TextField r;
     private final ChoiceGroup h;
-    private final TextField q = new TextField("- T\u00ean NPC (NPC 1/NPC 2)", gp.fR, 200, 0);
+    private final TextField q = new TextField("- Tên NPC (NPC 1/NPC 2)", gp.fR, 200, 0);
     private final TextField t;
     private final TextField var_javax_microedition_lcdui_TextField_u;
     private final Command var_javax_microedition_lcdui_Command_u;
     private final TextField v;
     private final TextField s;
     public go() {
-        super("C\u00e0i \u0111\u1eb7t Auto T\u00ecm NPC");
-        this.r = new TextField("- Danh s\u00e1ch Map ID", gp.fS, 200, 0);
-        this.s = new TextField("- T\u1eeb khu", String.valueOf(gp.jU), 10, 2);
-        this.t = new TextField("- \u0111\u1ebfn khu", String.valueOf(gp.jV), 10, 2);
+        super("Cài đặt Auto Tìm NPC");
+        this.r = new TextField("- Danh sách Map ID", gp.fS, 200, 0);
+        this.s = new TextField("- Từ khu", String.valueOf(gp.jU), 10, 2);
+        this.t = new TextField("- đến khu", String.valueOf(gp.jV), 10, 2);
         String[] stringArray = new String[2];
-        stringArray[0] = "Nh\u1eadn qu\u00e0";
-        stringArray[1] = "\u0110\u00e1nh";
-        this.h = new ChoiceGroup("- T\u01b0\u01a1ng t\u00e1c NPC", 2, stringArray, null);
-        this.var_javax_microedition_lcdui_TextField_u = new TextField("- L\u1ecdc th\u00f4ng b\u00e1o d\u1eebng t\u00ecm NPC (Kh\u00f4ng d\u1ea5u)", gp.fT, 300, 0);
-        this.v = new TextField("- S\u1ed1 l\u1ea7n \u0111\u00e1nh", String.valueOf(gp.kj), 10, 2);
-        this.var_javax_microedition_lcdui_Command_u = new Command("L\u01b0u", 4, 1);
+        stringArray[0] = "Nhận quà";
+        stringArray[1] = "Đánh";
+        this.h = new ChoiceGroup("- Tương tác NPC", 2, stringArray, null);
+        this.var_javax_microedition_lcdui_TextField_u = new TextField("- Lọc thông báo dừng tìm NPC (Không dấu)", gp.fT, 300, 0);
+        this.v = new TextField("- Số lần đánh", String.valueOf(gp.kj), 10, 2);
+        this.var_javax_microedition_lcdui_Command_u = new Command("Lưu", 4, 1);
         go go2 = this;
         go2.append((Item)go2.p);
         go go3 = this;
@@ -61,7 +61,7 @@ implements CommandListener {
         go9.append((Item)go9.v);
         go go10 = this;
         go10.addCommand(go10.var_javax_microedition_lcdui_Command_u);
-        this.addCommand(new Command("Tr\u1edf l\u1ea1i", 2, 2));
+        this.addCommand(new Command("Trở lại", 2, 2));
         go go11 = this;
         go11.setCommandListener(go11);
         this.h.setSelectedIndex(0, gp.l[0]);

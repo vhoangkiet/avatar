@@ -95,17 +95,17 @@ extends fh {
         mS = 5;
         A = new Hashtable();
         String[] stringArray = new String[5];
-        stringArray[0] = "Nhi\u1ec7m v\u1ee5 th\u00e1ng";
-        stringArray[1] = "Nhi\u1ec7m v\u1ee5 nh\u00e0 n\u00f4ng";
-        stringArray[2] = "NV Th\u00e1ng - Nh\u00e0 n\u00f4ng";
-        stringArray[3] = "Nhi\u1ec7m v\u1ee5 th\u1ee7y t\u1ed5";
-        stringArray[4] = "Nhi\u1ec7m v\u1ee5 c\u00e1 nh\u00e2n";
+        stringArray[0] = "Nhiệm vụ tháng";
+        stringArray[1] = "Nhiệm vụ nhà nông";
+        stringArray[2] = "NV Tháng - Nhà nông";
+        stringArray[3] = "Nhiệm vụ thủy tổ";
+        stringArray[4] = "Nhiệm vụ cá nhân";
         aq = stringArray;
     }
 
     public static void bT(int n2) {
         if (n2 == 15 && hO.a.aq() == 1 && hO.a.ar() == 0) {
-            fL.K("Level 1 + 0% kh\u00f4ng th\u1ec3 l\u00e0m nhi\u1ec7m v\u1ee5 n\u00e0y!");
+            fL.K("Level 1 + 0% không thể làm nhiệm vụ này!");
             return;
         }
         hN.T(n2);
@@ -120,13 +120,13 @@ extends fh {
             return n3 + 1;
         }
         if (this.var_hU_a.ag(n2) > this.na) {
-            fr.B("NV nh\u00f3m " + hU.s(n2) + " ch\u01b0a xong (" + this.var_hU_a.r(n2) + "), l\u01b0\u1ee3t v\u1eeba r\u1ed3i c\u00f3 ti\u1ebfn \u0111\u1ed9: l\u00e0m ti\u1ebfp nh\u00f3m n\u00e0y");
+            fr.B("NV nhóm " + hU.s(n2) + " chưa xong (" + this.var_hU_a.r(n2) + "), lượt vừa rồi có tiến độ: làm tiếp nhóm này");
             return n3;
         }
         if (!this.bo.contains(n2)) {
             this.bo.addElement(n2);
         }
-        fr.B("NV b\u1ecf qua nh\u00f3m " + hU.s(n2) + " t\u1edbi l\u1ea7n v\u1ec1 farm sau: l\u00e0m m\u1ed9t l\u01b0\u1ee3t m\u00e0 ti\u1ebfn \u0111\u1ed9 kh\u00f4ng t\u0103ng (" + this.var_hU_a.r(n2) + ")");
+        fr.B("NV bỏ qua nhóm " + hU.s(n2) + " tới lần về farm sau: làm một lượt mà tiến độ không tăng (" + this.var_hU_a.r(n2) + ")");
         return n3 + 1;
     }
 
@@ -186,7 +186,7 @@ extends fh {
     }
 
     static boolean x(String string) {
-        if (string != null && string.equalsIgnoreCase("Nhi\u1ec7m V\u1ee5 H\u1eb1ng Ng\u00e0y")) {
+        if (string != null && string.equalsIgnoreCase("Nhiệm Vụ Hằng Ngày")) {
             return true;
         }
         return false;
@@ -197,7 +197,7 @@ extends fh {
         if ((hN2 = hN.hN_a()) != null) {
             int n2 = 1;
             hN2.var_hU_a.ap[n2] = hN2.var_hU_a.ap[n2] + 1;
-            fr.B("NV c\u00e1 nhi\u1ec7m v\u1ee5 " + hN2.var_hU_a.ap[1] + "/" + hN2.var_hU_a.aq[1]);
+            fr.B("NV cá nhiệm vụ " + hN2.var_hU_a.ap[1] + "/" + hN2.var_hU_a.aq[1]);
         }
     }
 
@@ -212,7 +212,7 @@ extends fh {
         hN hN2;
         if ((hN2 = hN.hN_a()) != null) {
             hN2.ap = app.gr.a(1, (long)hV.lm * 60000L);
-            fr.B("NV farm xong, h\u1eb9n v\u1ec1 farm sau " + (hN2.ap - System.currentTimeMillis()) / 1000L + " s");
+            fr.B("NV farm xong, hẹn về farm sau " + (hN2.ap - System.currentTimeMillis()) / 1000L + " s");
         }
     }
 
@@ -293,7 +293,7 @@ extends fh {
     public static int b(Graphics graphics, int n2) {
         hN hN2;
         if ((hN2 = hN.hN_a()) != null && fi.b() != hN2) {
-            fz.a(graphics, hN2.toString() + " - Ti\u1ebfn \u0111\u1ed9: " + hN2.E(), n2);
+            fz.a(graphics, hN2.toString() + " - Tiến độ: " + hN2.E(), n2);
             n2 += 14;
             n2 = hN.a(graphics, hN2.var_hU_a, n2);
         }
@@ -325,16 +325,16 @@ extends fh {
         this.mZ = n2;
         this.eX = true;
         this.fa = false;
-        String string2 = string = n2 < 0 ? "t\u1eeb nh\u00f3m \u0111\u1ea7u" : "nh\u00f3m " + hU.s(n2);
+        String string2 = string = n2 < 0 ? "từ nhóm đầu" : "nhóm " + hU.s(n2);
         if (this.var_hU_a.ai(0) >= 0) {
-            fr.B("NV t\u1edbi gi\u1edd v\u1ec1 farm: ch\u0103m farm nhi\u1ec7m v\u1ee5 r\u1ed3i l\u00e0m ti\u1ebfp ".concat(String.valueOf(string)));
+            fr.B("NV tới giờ về farm: chăm farm nhiệm vụ rồi làm tiếp ".concat(String.valueOf(string)));
             this.var_hU_a.a(0, this);
         } else {
-            fr.B("NV t\u1edbi gi\u1edd v\u1ec1 farm: danh s\u00e1ch kh\u00f4ng c\u00f3 vi\u1ec7c n\u00f4ng tr\u1ea1i, ch\u0103m farm th\u01b0\u1eddng r\u1ed3i l\u00e0m ti\u1ebfp ".concat(String.valueOf(string)));
+            fr.B("NV tới giờ về farm: danh sách không có việc nông trại, chăm farm thường rồi làm tiếp ".concat(String.valueOf(string)));
             this.a(app.gr.a(false), 0, bH);
         }
         this.eV = false;
-        this.am("V\u1ec1 ch\u0103m farm, xong l\u00e0m ti\u1ebfp " + (n2 < 0 ? "nhi\u1ec7m v\u1ee5" : hU.s(n2)));
+        this.am("Về chăm farm, xong làm tiếp " + (n2 < 0 ? "nhiệm vụ" : hU.s(n2)));
     }
 
     public boolean aK() {
@@ -356,7 +356,7 @@ extends fh {
         } else if (fh3 != null && this.a(fh3, l2)) {
             if (!this.eZ) {
                 this.eZ = true;
-                fr.B("NV t\u1edbi gi\u1edd v\u1ec1 farm: ng\u1eaft " + fh3 + " (nh\u00f3m " + hU.s(this.mU) + "), ch\u0103m farm xong l\u00e0m ti\u1ebfp nh\u00f3m n\u00e0y");
+                fr.B("NV tới giờ về farm: ngắt " + fh3 + " (nhóm " + hU.s(this.mU) + "), chăm farm xong làm tiếp nhóm này");
             }
             fi.c(this);
         } else if (l2 >= this.bL) {
@@ -364,7 +364,7 @@ extends fh {
         } else if (fh3 != null && this.b(fh3, l2)) {
             if (!this.eZ) {
                 this.eZ = true;
-                fr.B("NV " + fh3 + " \u0111\u1ee9ng y\u00ean " + bG / 60000L + " ph\u00fat kh\u00f4ng ra ti\u1ebfn \u0111\u1ed9: l\u1ea5y l\u1ea1i quy\u1ec1n");
+                fr.B("NV " + fh3 + " đứng yên " + bG / 60000L + " phút không ra tiến độ: lấy lại quyền");
             }
             fi.c(this);
         }
@@ -395,7 +395,7 @@ extends fh {
             this.jR = 0;
             this.eW = false;
         }
-        fr.B("NV danh s\u00e1ch: " + this.var_hU_a.bt.size() + " nh\u00f3m, b\u1eaft \u0111\u1ea7u t\u1eeb nh\u00f3m " + this.jR + ", v\u00f2ng kh\u00f4ng \u0111\u1ed5i " + this.mW);
+        fr.B("NV danh sách: " + this.var_hU_a.bt.size() + " nhóm, bắt đầu từ nhóm " + this.jR + ", vòng không đổi " + this.mW);
         this.cU = 4;
     }
 
@@ -441,17 +441,17 @@ extends fh {
                     }
                     if (System.currentTimeMillis() <= this.ak) break;
                     if ((this.ji += 1) >= mS && this.boolean_w()) {
-                        this.am("H\u1ecfi NPC " + mS + " l\u1ea7n kh\u00f4ng ra danh s\u00e1ch nhi\u1ec7m v\u1ee5, \u0111i vi\u1ec7c l\u00fac r\u1ea3nh r\u1ed3i h\u1ecfi l\u1ea1i");
+                        this.am("Hỏi NPC " + mS + " lần không ra danh sách nhiệm vụ, đi việc lúc rảnh rồi hỏi lại");
                         this.ji = 0;
                         this.jv();
                         return;
                     }
                     if (this.ji >= mS) {
-                        this.am("H\u1ecfi NPC " + mS + " l\u1ea7n kh\u00f4ng ra danh s\u00e1ch nhi\u1ec7m v\u1ee5, t\u1eaft auto");
+                        this.am("Hỏi NPC " + mS + " lần không ra danh sách nhiệm vụ, tắt auto");
                         fi.eL();
                         return;
                     }
-                    this.am("Kh\u00f4ng nh\u1eadn \u0111\u01b0\u1ee3c danh s\u00e1ch nhi\u1ec7m v\u1ee5, h\u1ecfi l\u1ea1i NPC");
+                    this.am("Không nhận được danh sách nhiệm vụ, hỏi lại NPC");
                     this.cU = 1;
                     return;
                 }
@@ -511,7 +511,7 @@ extends fh {
         fh fh2 = this.e;
         if (hN.b(fh2)) {
             if (!this.eU && fh2 instanceof gr && this.var_hU_a.aT()) {
-                this.am("Nhi\u1ec7m v\u1ee5: N\u00f4ng tr\u1ea1i b\u1ea1n b\u00e8 (gi\u00fap " + this.var_hU_a.aj(7) + ", di\u1ec7t c\u1ecf " + this.var_hU_a.aj(8) + ", di\u1ec7t s\u00e2u " + this.var_hU_a.aj(9) + ")");
+                this.am("Nhiệm vụ: Nông trại bạn bè (giúp " + this.var_hU_a.aj(7) + ", diệt cỏ " + this.var_hU_a.aj(8) + ", diệt sâu " + this.var_hU_a.aj(9) + ")");
                 hN hN2 = this;
                 hN2.a(hN2.var_hU_a.a(), 0, 0x1FFFFFFFFFFFFFFFL);
                 this.eV = false;
@@ -519,13 +519,13 @@ extends fh {
             }
             if (this.ap <= l2) {
                 this.ap = l2 + (long)hV.lm * 60000L;
-                fr.B("NV farm tr\u1ea3 quy\u1ec1n m\u00e0 ch\u01b0a h\u1eb9n gi\u1edd c\u00e2y ch\u00edn (b\u1ecb ng\u1eaft ho\u1eb7c l\u1ed7i): h\u1eb9n v\u1ec1 farm sau " + hV.lm + " ph\u00fat");
+                fr.B("NV farm trả quyền mà chưa hẹn giờ cây chín (bị ngắt hoặc lỗi): hẹn về farm sau " + hV.lm + " phút");
             }
             this.bo.removeAllElements();
             if (this.eX) {
                 this.eX = false;
                 this.eY = true;
-                fr.B("NV ch\u0103m farm xong: h\u1ecfi l\u1ea1i NPC, l\u00e0m ti\u1ebfp nh\u00f3m " + hU.s(this.mZ));
+                fr.B("NV chăm farm xong: hỏi lại NPC, làm tiếp nhóm " + hU.s(this.mZ));
                 this.eU = false;
                 this.eT = false;
                 this.cU = 1;
@@ -538,7 +538,7 @@ extends fh {
         }
         int n2 = (this.eT = !this.eU ? true : false) ? 1 : 0;
         if (this.eU) {
-            fr.B("NV h\u1ebft th\u1eddi gian r\u1ea3nh: h\u1ecfi l\u1ea1i NPC, l\u00e0m l\u1ea1i t\u1eeb nh\u00f3m \u0111\u1ea7u");
+            fr.B("NV hết thời gian rảnh: hỏi lại NPC, làm lại từ nhóm đầu");
         }
         this.eU = false;
         this.cU = 1;
@@ -627,10 +627,10 @@ extends fh {
     public String toString() {
         switch (this.hr) {
             case 16: {
-                return "Auto Nhi\u1ec7m v\u1ee5 H\u1eb1ng Ng\u00e0y (L\u1ec5 h\u1ed9i)";
+                return "Auto Nhiệm vụ Hằng Ngày (Lễ hội)";
             }
             case 17: {
-                return "Auto Nhi\u1ec7m v\u1ee5 Hugo";
+                return "Auto Nhiệm vụ Hugo";
             }
         }
         return hN.q(this.hr);
@@ -644,7 +644,7 @@ extends fh {
     }
 
     static boolean y(String string) {
-        if (string != null && string.startsWith("Nhi\u1ec7m v\u1ee5 ng\u00e0y ")) {
+        if (string != null && string.startsWith("Nhiệm vụ ngày ")) {
             return true;
         }
         return false;
@@ -688,7 +688,7 @@ extends fh {
     public static void bU(int n2) {
         if (hN.hN_a() != null) {
             fi.eL();
-            fL.J("T\u1eaft Auto");
+            fL.J("Tắt Auto");
             return;
         }
         hN.bT(n2);
@@ -696,10 +696,10 @@ extends fh {
 
     public static String q(int n2) {
         if (n2 == 16) {
-            return "Nhi\u1ec7m v\u1ee5 h\u1eb1ng ng\u00e0y (L\u1ec5 h\u1ed9i)";
+            return "Nhiệm vụ hằng ngày (Lễ hội)";
         }
         if (n2 == 17) {
-            return "Nhi\u1ec7m v\u1ee5 Hugo";
+            return "Nhiệm vụ Hugo";
         }
         for (int i2 = 0; i2 < al.length; ++i2) {
             if (al[i2] != n2) continue;
@@ -729,10 +729,10 @@ extends fh {
             n2 = 1;
         }
         long l2 = this.h();
-        fr.B("NV th\u1eddi gian r\u1ea3nh t\u1edbi khi v\u1ec1 farm: " + (l2 - System.currentTimeMillis()) / 1000L + " s");
+        fr.B("NV thời gian rảnh tới khi về farm: " + (l2 - System.currentTimeMillis()) / 1000L + " s");
         switch (n2) {
             case 1: {
-                this.am("Th\u1eddi gian r\u1ea3nh: X\u1ebfp kim c\u01b0\u01a1ng");
+                this.am("Thời gian rảnh: Xếp kim cương");
                 hk hk2 = (hk)hk.j();
                 ((hk)hk.j()).be = l2;
                 this.a(hk2, 0, 0x1FFFFFFFFFFFFFFFL);
@@ -741,21 +741,21 @@ extends fh {
                 return;
             }
             case 2: {
-                this.am("Th\u1eddi gian r\u1ea3nh: \u0110\u1ee3i \u1edf khu nh\u00e0 \u1edf");
+                this.am("Thời gian rảnh: Đợi ở khu nhà ở");
                 this.U(21);
                 this.bL = l2;
                 this.cU = 6;
                 return;
             }
             case 3: {
-                this.am("Th\u1eddi gian r\u1ea3nh: Th\u1ea7n T\u00e0i");
+                this.am("Thời gian rảnh: Thần Tài");
                 this.U(5);
                 this.bL = l2;
                 this.cU = 6;
                 return;
             }
         }
-        this.am("Th\u1eddi gian r\u1ea3nh: C\u00e2u c\u00e1");
+        this.am("Thời gian rảnh: Câu cá");
         gK gK2 = gK.gK_a();
         gK2.h();
         gK2.ap = l2;
@@ -767,7 +767,7 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Ti\u1ebfn \u0111\u1ed9: " + this.E(), n2);
+        fz.a(graphics, "Tiến độ: " + this.E(), n2);
         n2 += 14;
         if (this.gs.length() > 0) {
             fz.a(graphics, this.gs, n2);
@@ -815,7 +815,7 @@ extends fh {
             if (n2 == 0 && !this.m(l2)) {
                 if (!this.fa) {
                     this.fa = true;
-                    fr.B("NV nh\u00f3m N\u00f4ng tr\u1ea1i ch\u01b0a t\u1edbi gi\u1edd v\u1ec1 farm (c\u00f2n " + (this.ap - l2) / 1000L + " s): l\u00e0m nh\u00f3m k\u1ebf");
+                    fr.B("NV nhóm Nông trại chưa tới giờ về farm (còn " + (this.ap - l2) / 1000L + " s): làm nhóm kế");
                 }
                 this.jR += 1;
                 return;
@@ -825,7 +825,7 @@ extends fh {
                 return;
             }
             if (n2 != 0 && this.V(n2)) {
-                fr.B("NV b\u1ecf qua nh\u00f3m " + hU.s(n2) + ": l\u01b0\u1ee3t tr\u01b0\u1edbc kh\u00f4ng ra ti\u1ebfn \u0111\u1ed9, ch\u1edd sau l\u1ea7n v\u1ec1 farm");
+                fr.B("NV bỏ qua nhóm " + hU.s(n2) + ": lượt trước không ra tiến độ, chờ sau lần về farm");
                 this.jR += 1;
                 return;
             }
@@ -896,7 +896,7 @@ extends fh {
                 this.b.fS();
                 return false;
             }
-            fr.B("NV h\u1ed9p \"" + string + "\" / " + string2);
+            fr.B("NV hộp \"" + string + "\" / " + string2);
             if (hN.b(this.b) == 16 && fi.b() == this.b && !this.b.aM() && (hN.x(string) || hN.y(string2))) {
                 hN.a(this.b, 2);
             }
@@ -909,15 +909,15 @@ extends fh {
         @Override
         public boolean g(String string) {
             if (hN.boolean_a(this.b) && string != null) {
-                if (hX.h(string, "ho\u00e0n th\u00e0nh h\u1ebft chu\u1ed7i nhi\u1ec7m v\u1ee5")) {
-                    this.b.am("\u0110\u00e3 h\u1ebft chu\u1ed7i nhi\u1ec7m v\u1ee5 h\u00f4m nay");
+                if (hX.h(string, "hoàn thành hết chuỗi nhiệm vụ")) {
+                    this.b.am("Đã hết chuỗi nhiệm vụ hôm nay");
                     hN.b(this.b, 3);
-                } else if (hX.h(string, "th\u1ebb quay s\u1ed1 mi\u1ec5n ph\u00ed")) {
+                } else if (hX.h(string, "thẻ quay số miễn phí")) {
                     hU.fg = false;
                     hU.fh = true;
-                } else if (hX.h(string, "\u00f4 tr\u1ed1ng trong r\u01b0\u01a1ng")) {
+                } else if (hX.h(string, "ô trống trong rương")) {
                     hU.fi = true;
-                } else if (hX.h(string, "R\u01b0\u01a1ng \u0111\u00e3 \u0111\u1ea7y") || hX.h(string, "R\u01b0\u01a1ng c\u1ee7a b\u1ea1n \u0111\u00e3 \u0111\u1ea7y")) {
+                } else if (hX.h(string, "Rương đã đầy") || hX.h(string, "Rương của bạn đã đầy")) {
                     hU.dF = true;
                     hU.fi = true;
                 }

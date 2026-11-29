@@ -33,7 +33,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Farm gi\u00fap b\u1ea1n";
+        return "Farm giúp bạn";
     }
 
     public static void gZ() {
@@ -60,7 +60,7 @@ extends fh {
                 this.bz(122);
             }
         }
-        this.ac(n2 > 0 ? "\u0110\u00e3 b\u01a1m thu\u1ed1c b\u1ed5 xong!" : "V\u1eadt nu\u00f4i kh\u00f4ng c\u1ea7n thu\u1ed1c b\u1ed5!");
+        this.ac(n2 > 0 ? "Đã bơm thuốc bổ xong!" : "Vật nuôi không cần thuốc bổ!");
     }
 
     private void hj() {
@@ -77,12 +77,12 @@ extends fh {
             ++n2;
             d2.f(500L);
         }
-        this.ac("\u0110\u00e3 di\u1ec7t " + n2 + " c\u1ecf!");
+        this.ac("Đã diệt " + n2 + " cỏ!");
     }
 
     void gV() {
         if (this.lf == -1) {
-            a.K("B\u1ea1n c\u1ea7n \u0111\u1ee9ng trong farm b\u1ea1n b\u00e8 \u0111\u1ec3 s\u1eed d\u1ee5ng ch\u1ee9c n\u0103ng n\u00e0y!");
+            a.K("Bạn cần đứng trong farm bạn bè để sử dụng chức năng này!");
             return;
         }
         fi.void_a(this);
@@ -108,7 +108,7 @@ extends fh {
             d2.e(vector);
             return;
         }
-        d2.d("Kho \u0111\u00e3 h\u1ebft gi\u1ed1ng!\nV\u00e0o c\u1eeda h\u00e0ng mua th\u00eam?", new c());
+        d2.d("Kho đã hết giống!\nVào cửa hàng mua thêm?", new c());
     }
 
     public static void gJ() {
@@ -168,7 +168,7 @@ extends fh {
         }
         if (n2 == -1) {
             d2.hp();
-            d2.K("C\u00f3 l\u1ed7i x\u1ea3y ra. Kh\u00f4ng t\u00ecm th\u1ea5y b\u1ea1n b\u00e8!");
+            d2.K("Có lỗi xảy ra. Không tìm thấy bạn bè!");
             fi.eL();
             return;
         }
@@ -210,10 +210,10 @@ extends fh {
                 this.bz(121);
             }
             if (!this.u(b2.ag, 121)) continue;
-            d2.a(b2, "Kh\u1ecfi ti\u00eau ch\u1ea3y");
+            d2.a(b2, "Khỏi tiêu chảy");
             d2.f(500L);
         }
-        this.ac(n2 > 0 ? "\u0110\u00e3 ch\u1eefa b\u1ec7nh ti\u00eau ch\u1ea3y xong!" : "V\u1eadt nu\u00f4i kh\u00f4ng b\u1ecb ti\u00eau ch\u1ea3y!");
+        this.ac(n2 > 0 ? "Đã chữa bệnh tiêu chảy xong!" : "Vật nuôi không bị tiêu chảy!");
     }
 
     public static void gN() {
@@ -235,7 +235,7 @@ extends fh {
                 d2.ao(i2, lc);
                 if (++n2 >= ld) break;
             }
-            this.ac(n2 > 0 ? "\u0110\u00e3 gieo h\u1ea1t xong!" : "C\u1ea7n ch\u1ee7 farm l\u00e0m \u0111\u1ea5t m\u1edbi c\u00f3 th\u1ec3 gieo h\u1ea1t!");
+            this.ac(n2 > 0 ? "Đã gieo hạt xong!" : "Cần chủ farm làm đất mới có thể gieo hạt!");
         }
     }
 
@@ -355,7 +355,7 @@ extends fh {
             ++n2;
             d2.f(500L);
         }
-        this.ac("\u0110\u00e3 di\u1ec7t " + n2 + " s\u00e2u!");
+        this.ac("Đã diệt " + n2 + " sâu!");
     }
 
     private static boolean a(C c2) {
@@ -367,7 +367,7 @@ extends fh {
 
     private void he() {
         d d2 = a;
-        d2.J("\u0110ang ch\u0103m s\u00f3c. Xin h\u00e3y ch\u1edd...");
+        d2.J("Đang chăm sóc. Xin hãy chờ...");
         C[] cArray = d2.C_arr_a();
         for (int i2 = 0; i2 < cArray.length && this.T(); ++i2) {
             C c2 = cArray[i2];
@@ -436,7 +436,7 @@ extends fh {
                     this.bz(n2);
                 }
                 if (this.u(b2.ag, n2)) {
-                    string = string + "No b\u1ee5ng";
+                    string = string + "No bụng";
                     d2.f(500L);
                 }
             }
@@ -448,7 +448,7 @@ extends fh {
                     if (!string.equals("")) {
                         string = string + ", ";
                     }
-                    string = string + "kh\u1ecfi c\u00fam";
+                    string = string + "khỏi cúm";
                     d2.f(500L);
                 }
             }
@@ -460,14 +460,14 @@ extends fh {
                     if (!string.equals("")) {
                         string = string + ", ";
                     }
-                    string = string + "kh\u1ecfi ti\u00eau ch\u1ea3y";
+                    string = string + "khỏi tiêu chảy";
                     d2.f(500L);
                 }
             }
             if (string.equals("")) continue;
             d2.a(b2, string);
         }
-        this.ac("\u0110\u00e3 ch\u0103m s\u00f3c xong!");
+        this.ac("Đã chăm sóc xong!");
     }
 
     private void hm() {
@@ -482,10 +482,10 @@ extends fh {
                 this.bz(120);
             }
             if (!this.u(b2.ag, 120)) continue;
-            d2.a(b2, "Kh\u1ecfi c\u00fam");
+            d2.a(b2, "Khỏi cúm");
             d2.f(500L);
         }
-        this.ac(n2 > 0 ? "\u0110\u00e3 ch\u1eefa b\u1ec7nh c\u00fam xong!" : "V\u1eadt nu\u00f4i kh\u00f4ng b\u1ecb c\u00fam!");
+        this.ac(n2 > 0 ? "Đã chữa bệnh cúm xong!" : "Vật nuôi không bị cúm!");
     }
 
     private boolean u(int n2, int n3) {
@@ -503,7 +503,7 @@ extends fh {
         C c2;
         int n2;
         d d2 = a;
-        d2.J("\u0110ang t\u01b0\u1edbi n\u01b0\u1edbc. Xin h\u00e3y ch\u1edd...");
+        d2.J("Đang tưới nước. Xin hãy chờ...");
         C[] cArray = d2.C_arr_a();
         for (n2 = 0; n2 < cArray.length; ++n2) {
             c2 = cArray[n2];
@@ -518,7 +518,7 @@ extends fh {
             if (!this.t(n2, 100)) continue;
             d2.f(500L);
         }
-        this.ac("\u0110\u00e3 t\u01b0\u1edbi n\u01b0\u1edbc xong!");
+        this.ac("Đã tưới nước xong!");
     }
 
     public static void gL() {
@@ -548,7 +548,7 @@ extends fh {
                 d2.f(500L);
             }
         }
-        this.ac(n2 > 0 ? "\u0110\u00e3 b\u00f3n ph\u00e2n xong!" : "C\u00e2y tr\u1ed3ng kh\u00f4ng c\u1ea7n ph\u00e2n b\u00f3n!");
+        this.ac(n2 > 0 ? "Đã bón phân xong!" : "Cây trồng không cần phân bón!");
     }
 
     public static void gX() {
@@ -557,11 +557,11 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("B\u1ea1n ch\u1ec9 c\u00f3 th\u1ec3 mua t\u1ed1i \u0111a") || string.startsWith("B\u1ea1n \u0111\u00e3 mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng")) {
+        if (string.startsWith("Bạn chỉ có thể mua tối đa") || string.startsWith("Bạn đã mua vật phẩm thành công")) {
             gw.m.fR();
             return true;
         }
-        if (!string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 mua th\u00eam") && !string.equals("H\u1ed3 c\u00e1 \u0111\u00e3 \u0111\u1ea7y")) {
+        if (!string.startsWith("Bạn không thể mua thêm") && !string.equals("Hồ cá đã đầy")) {
             return super.boolean_b(string);
         }
         gw.n.fR();
@@ -587,16 +587,16 @@ extends fh {
                         this.bz(n3);
                     }
                     if (!this.u(b2.ag, n3)) continue;
-                    d2.a(b2, "No b\u1ee5ng");
+                    d2.a(b2, "No bụng");
                     d2.f(500L);
                     continue;
                 }
-                d2.a(b2, "Ch\u01b0a h\u1ed7 tr\u1ee3");
+                d2.a(b2, "Chưa hỗ trợ");
                 continue;
             }
-            d2.a(b2, "Kh\u00f4ng \u0111\u00f3i");
+            d2.a(b2, "Không đói");
         }
-        this.ac(n2 > 0 ? "\u0110\u00e3 cho \u0103n xong!" : "V\u1eadt nu\u00f4i kh\u00f4ng \u0111\u00f3i!");
+        this.ac(n2 > 0 ? "Đã cho ăn xong!" : "Vật nuôi không đói!");
     }
 
     private void b(C c2) {
@@ -745,7 +745,7 @@ extends fh {
         public void aT() {
             lc = this.lg;
             ld = 0;
-            a.c("Nh\u1eadp s\u1ed1 l\u01b0\u1ee3ng:", new f());
+            a.c("Nhập số lượng:", new f());
         }
 
     }

@@ -25,7 +25,7 @@ implements be {
                 if (fV.fV_a() != null) {
                     fi.eL();
                     fV.fS();
-                    fL.J("T\u1eaft auto");
+                    fL.J("Tắt auto");
                     return;
                 }
                 fV.aD();
@@ -33,16 +33,16 @@ implements be {
             }
             case 2: {
                 int n2 = fX.k(fW.b.q());
-                fL.K("\u0110\u00e3 x\u00f3a d\u1eef li\u1ec7u cache h\u00f4m nay (" + n2 + " m\u1ee5c)");
+                fL.K("Đã xóa dữ liệu cache hôm nay (" + n2 + " mục)");
             }
         }
     }
 
     public static void eQ() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(new G("C\u00e0i \u0111\u1eb7t nhi\u1ec7m v\u1ee5", new fZ(0)));
-        vector.addElement(new G(fV.fV_a() != null ? "T\u1eaft Auto" : "B\u1eadt Auto", new fZ(1)));
-        vector.addElement(new G("X\u00f3a d\u1eef li\u1ec7u cache", new fZ(2)));
+        vector.addElement(new G("Cài đặt nhiệm vụ", new fZ(0)));
+        vector.addElement(new G(fV.fV_a() != null ? "Tắt Auto" : "Bật Auto", new fZ(1)));
+        vector.addElement(new G("Xóa dữ liệu cache", new fZ(2)));
         dr.a().a(vector, 0);
     }
 }

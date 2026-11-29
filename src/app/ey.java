@@ -34,7 +34,7 @@ extends av {
     public final void d(int n2) {
         switch (n2) {
             case 0: {
-                fd.a("B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n chuy\u1ec3n ti\u1ec1n kh\u00f4ng ?", new cD(this));
+                fd.a("Bạn có chắc muốn chuyển tiền không ?", new cD(this));
                 return;
             }
             case 1: {

@@ -21,17 +21,17 @@ public final class gz {
     public static Vector a(boolean bl2) {
         Vector<G> vector = new Vector<G>();
         if (bl2) {
-            vector.addElement(gz.a("T\u1eaft Auto", 9));
+            vector.addElement(gz.a("Tắt Auto", 9));
         } else {
             vector.addElement(gz.a("Smart Farm", 1));
-            vector.addElement(gz.a("C\u00e2y tr\u1ed3ng", 2));
-            vector.addElement(gz.a("V\u1eadt nu\u00f4i", 3));
+            vector.addElement(gz.a("Cây trồng", 2));
+            vector.addElement(gz.a("Vật nuôi", 3));
         }
-        vector.addElement(gz.a("Nh\u00e0 b\u1ebfp", 4));
-        vector.addElement(gz.a("C\u1eeda h\u00e0ng", 5));
-        vector.addElement(gz.a("Nh\u00e0 kho", 6));
-        vector.addElement(gz.a("C\u00e0i \u0111\u1eb7t Smart Farm", 7));
-        vector.addElement(gz.a("Ch\u0103m s\u00f3c th\u1ee7 c\u00f4ng", 8));
+        vector.addElement(gz.a("Nhà bếp", 4));
+        vector.addElement(gz.a("Cửa hàng", 5));
+        vector.addElement(gz.a("Nhà kho", 6));
+        vector.addElement(gz.a("Cài đặt Smart Farm", 7));
+        vector.addElement(gz.a("Chăm sóc thủ công", 8));
         vector.addElement(new G(et.ay, 20));
         return vector;
     }
@@ -42,12 +42,12 @@ public final class gz {
 
     public static Vector e() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(gz.b("T\u01b0\u1edbi n\u01b0\u1edbc", 20, 0));
-        vector.addElement(gz.b("L\u00e0m \u0111\u1ea5t", 21, 1));
-        vector.addElement(gz.a("gieohat.png", "Gieo h\u1ea1t", 22));
-        vector.addElement(gz.a("sauco.png", "Di\u1ec7t s\u00e2u c\u1ecf", 23));
-        vector.addElement(gz.a("bonphan.png", "B\u00f3n ph\u00e2n", 24));
-        vector.addElement(gz.a("thuhoach.png", "Thu ho\u1ea1ch", 25));
+        vector.addElement(gz.b("Tưới nước", 20, 0));
+        vector.addElement(gz.b("Làm đất", 21, 1));
+        vector.addElement(gz.a("gieohat.png", "Gieo hạt", 22));
+        vector.addElement(gz.a("sauco.png", "Diệt sâu cỏ", 23));
+        vector.addElement(gz.a("bonphan.png", "Bón phân", 24));
+        vector.addElement(gz.a("thuhoach.png", "Thu hoạch", 25));
         return vector;
     }
 
@@ -57,11 +57,11 @@ public final class gz {
 
     public static Vector g() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(gz.b("T\u01b0\u1edbi n\u01b0\u1edbc", 40, 0));
-        vector.addElement(gz.a("sau.png", "Di\u1ec7t s\u00e2u", 41));
-        vector.addElement(gz.a("co.png", "Di\u1ec7t c\u1ecf", 42));
-        vector.addElement(gz.a("bonphan.png", "B\u00f3n ph\u00e2n", 43));
-        vector.addElement(gz.a("gieohat.png", "Gieo h\u1ea1t", 44));
+        vector.addElement(gz.b("Tưới nước", 40, 0));
+        vector.addElement(gz.a("sau.png", "Diệt sâu", 41));
+        vector.addElement(gz.a("co.png", "Diệt cỏ", 42));
+        vector.addElement(gz.a("bonphan.png", "Bón phân", 43));
+        vector.addElement(gz.a("gieohat.png", "Gieo hạt", 44));
         return vector;
     }
 
@@ -116,7 +116,7 @@ public final class gz {
             }
             case 9: {
                 fi.eL();
-                fL.J("T\u1eaft auto");
+                fL.J("Tắt auto");
                 return;
             }
             case 10: {
@@ -223,10 +223,10 @@ public final class gz {
 
     public static Vector h() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(gz.a("choan.png", "Cho \u0103n", 50));
-        vector.addElement(gz.a("cum.png", "Thu\u1ed1c c\u00fam", 51));
-        vector.addElement(gz.a("tieuchay.png", "Thu\u1ed1c ti\u00eau ch\u1ea3y", 52));
-        vector.addElement(gz.a("thuocbo.png", "Thu\u1ed1c b\u1ed5", 53));
+        vector.addElement(gz.a("choan.png", "Cho ăn", 50));
+        vector.addElement(gz.a("cum.png", "Thuốc cúm", 51));
+        vector.addElement(gz.a("tieuchay.png", "Thuốc tiêu chảy", 52));
+        vector.addElement(gz.a("thuocbo.png", "Thuốc bổ", 53));
         return vector;
     }
 
@@ -253,26 +253,26 @@ public final class gz {
 
     public static Vector f() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(gz.a("choan.png", "Cho \u0103n", 30));
-        vector.addElement(gz.a("chuabenh.png", "Ch\u1eefa b\u1ec7nh", 31));
-        vector.addElement(gz.a("thuocbo.png", "Thu\u1ed1c b\u1ed5", 32));
-        vector.addElement(gz.a("thuhoach.png", "Thu ho\u1ea1ch", 33));
-        vector.addElement(gz.a("coin.png", "B\u00e1n v\u1eadt nu\u00f4i (xu)", 34));
-        vector.addElement(gz.a("gold.png", "B\u00e1n v\u1eadt nu\u00f4i (l\u01b0\u1ee3ng)", 35));
+        vector.addElement(gz.a("choan.png", "Cho ăn", 30));
+        vector.addElement(gz.a("chuabenh.png", "Chữa bệnh", 31));
+        vector.addElement(gz.a("thuocbo.png", "Thuốc bổ", 32));
+        vector.addElement(gz.a("thuhoach.png", "Thu hoạch", 33));
+        vector.addElement(gz.a("coin.png", "Bán vật nuôi (xu)", 34));
+        vector.addElement(gz.a("gold.png", "Bán vật nuôi (lượng)", 35));
         return vector;
     }
 
     public static Vector b(boolean bl2) {
         Vector<G> vector = new Vector<G>();
         if (bl2) {
-            vector.addElement(gz.a("T\u1eaft Auto", 9));
+            vector.addElement(gz.a("Tắt Auto", 9));
         } else {
-            vector.addElement(gz.a("Ch\u0103m s\u00f3c t\u1ea5t c\u1ea3", 10));
-            vector.addElement(gz.a("C\u00e2y tr\u1ed3ng", 11));
-            vector.addElement(gz.a("V\u1eadt nu\u00f4i", 12));
+            vector.addElement(gz.a("Chăm sóc tất cả", 10));
+            vector.addElement(gz.a("Cây trồng", 11));
+            vector.addElement(gz.a("Vật nuôi", 12));
         }
-        vector.addElement(gz.a("C\u1eeda h\u00e0ng", 5));
-        vector.addElement(gz.a("Ch\u0103m s\u00f3c th\u1ee7 c\u00f4ng", 8));
+        vector.addElement(gz.a("Cửa hàng", 5));
+        vector.addElement(gz.a("Chăm sóc thủ công", 8));
         vector.addElement(new G(et.ay, 20));
         return vector;
     }

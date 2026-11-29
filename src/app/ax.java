@@ -694,7 +694,7 @@ extends s {
             if (s.var_long_b != 0L && (s.c = System.currentTimeMillis()) > s.var_long_b) {
                 s.var_long_b = 0L;
                 if (this.aA == GameMidlet.l.ag && ((g)this).b == this.q) {
-                    fr.B("KC h\u1ebft gi\u1edd l\u01b0\u1ee3t: game t\u1ef1 b\u1ecf l\u01b0\u1ee3t (\u0111ang hi\u1ec7u \u1ee9ng=" + this.O + ", \u0111ang \u0111\u1ed5i \u00f4=" + this.N + ")");
+                    fr.B("KC hết giờ lượt: game tự bỏ lượt (đang hiệu ứng=" + this.O + ", đang đổi ô=" + this.N + ")");
                     this.aW();
                 }
             }

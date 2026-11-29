@@ -19,16 +19,16 @@ import javax.microedition.lcdui.TextField;
 
 public final class ft
 implements CommandListener {
-    private final Command e = new Command("H\u1ee7y", 7, 0);
+    private final Command e = new Command("Hủy", 7, 0);
     private final Command d;
     private final Form a;
     private final TextField b;
     private final boolean cb;
     public ft(boolean bl2) {
         this.cb = bl2;
-        this.a = new Form(bl2 ? "Xu\u1ea5t d\u1eef li\u1ec7u" : "Nh\u1eadp d\u1eef li\u1ec7u");
-        this.b = new TextField("\u0110\u01b0\u1eddng d\u1eabn: ", fu.j(), 1024, 0);
-        this.d = new Command(bl2 ? "Xu\u1ea5t" : "Nh\u1eadp", 4, 0);
+        this.a = new Form(bl2 ? "Xuất dữ liệu" : "Nhập dữ liệu");
+        this.b = new TextField("Đường dẫn: ", fu.j(), 1024, 0);
+        this.d = new Command(bl2 ? "Xuất" : "Nhập", 4, 0);
         this.a.append((Item)this.b);
         this.a.addCommand(this.d);
         this.a.addCommand(this.e);
@@ -44,20 +44,20 @@ implements CommandListener {
             String string = this.b.getString().trim();
             if (this.cb) {
                 if (fu.b(string, ff.h())) {
-                    fL.K("Xu\u1ea5t d\u1eef li\u1ec7u th\u00e0nh c\u00f4ng! File \u0111\u01b0\u1ee3c l\u01b0u t\u1ea1i: ".concat(String.valueOf(string)));
+                    fL.K("Xuất dữ liệu thành công! File được lưu tại: ".concat(String.valueOf(string)));
                     return;
                 }
-                fL.K("L\u1ed7i xu\u1ea5t file! \u0110\u01b0\u1eddng d\u1eabn l\u01b0u file kh\u00f4ng h\u1ee3p l\u1ec7 ho\u1eb7c thi\u1ebft b\u1ecb c\u1ee7a b\u1ea1n kh\u00f4ng h\u1ed7 tr\u1ee3.");
+                fL.K("Lỗi xuất file! Đường dẫn lưu file không hợp lệ hoặc thiết bị của bạn không hỗ trợ.");
                 return;
             }
             ff.dl();
             String string2 = fu.c(string);
             if (string2 != null) {
                 ff.e(string2);
-                fL.K("Nh\u1eadp d\u1eef li\u1ec7u th\u00e0nh c\u00f4ng! H\u00e3y x\u00f3a file d\u1eef li\u1ec7u TK \u0111\u1ec3 tr\u00e1nh b\u1ecb l\u1ed9");
+                fL.K("Nhập dữ liệu thành công! Hãy xóa file dữ liệu TK để tránh bị lộ");
                 return;
             }
-            fL.K("Nh\u1eadp d\u1eef li\u1ec7u th\u1ea5t b\u1ea1i! H\u00e3y ki\u1ec3m tra l\u1ea1i \u0111\u01b0\u1eddng d\u1eabn t\u1edbi file d\u1eef li\u1ec7u.");
+            fL.K("Nhập dữ liệu thất bại! Hãy kiểm tra lại đường dẫn tới file dữ liệu.");
         }
     }
 

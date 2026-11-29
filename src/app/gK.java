@@ -68,15 +68,15 @@ extends fh {
         nArray[8] = 456;
         ab = nArray;
         String[] stringArray = new String[9];
-        stringArray[0] = "c\u00e1 r\u00f4";
-        stringArray[1] = "c\u00e1 l\u00f2ng tong";
-        stringArray[2] = "c\u00e1 ch\u00e9p v\u00e0ng";
-        stringArray[3] = "c\u00e1 l\u00f3c";
-        stringArray[4] = "c\u00e1 n\u00f3c";
+        stringArray[0] = "cá rô";
+        stringArray[1] = "cá lòng tong";
+        stringArray[2] = "cá chép vàng";
+        stringArray[3] = "cá lóc";
+        stringArray[4] = "cá nóc";
         stringArray[5] = "con cua";
-        stringArray[6] = "c\u00e1 chim";
-        stringArray[7] = "c\u00e1 \u0111u\u1ed1i";
-        stringArray[8] = "c\u00e1 ng\u1ef1a";
+        stringArray[6] = "cá chim";
+        stringArray[7] = "cá đuối";
+        stringArray[8] = "cá ngựa";
         ai = stringArray;
         int[][] nArrayArray = new int[8][];
         int[] nArray2 = new int[2];
@@ -199,20 +199,20 @@ extends fh {
         lo = 50;
         String[][] stringArrayArray = new String[3][];
         String[] stringArray2 = new String[3];
-        stringArray2[0] = "c\u00e1 r\u00f4";
-        stringArray2[1] = "ch\u00e9p v\u00e0ng";
-        stringArray2[2] = "l\u00f2ng tong";
+        stringArray2[0] = "cá rô";
+        stringArray2[1] = "chép vàng";
+        stringArray2[2] = "lòng tong";
         stringArrayArray[0] = stringArray2;
         String[] stringArray3 = new String[3];
-        stringArray3[0] = "c\u00e1 l\u00f3c";
-        stringArray3[1] = "c\u00e1 n\u00f3c";
+        stringArray3[0] = "cá lóc";
+        stringArray3[1] = "cá nóc";
         stringArray3[2] = "cua";
         stringArrayArray[1] = stringArray3;
         String[] stringArray4 = new String[4];
-        stringArray4[0] = "c\u00e1 m\u1eadp";
-        stringArray4[1] = "c\u00e1 chim";
-        stringArray4[2] = "c\u00e1 \u0111u\u1ed1i";
-        stringArray4[3] = "c\u00e1 ng\u1ef1a";
+        stringArray4[0] = "cá mập";
+        stringArray4[1] = "cá chim";
+        stringArray4[2] = "cá đuối";
+        stringArray4[3] = "cá ngựa";
         stringArrayArray[2] = stringArray4;
         var_java_lang_String_arr_arr_r = stringArrayArray;
         gK.dl();
@@ -220,7 +220,7 @@ extends fh {
 
     @Override
     public final String toString() {
-        return "Auto c\u00e2u c\u00e1";
+        return "Auto câu cá";
     }
 
     void hJ() {
@@ -238,7 +238,7 @@ extends fh {
         this.var_fl_a = null;
         int n2 = fH.d.H();
         int n3 = fO.h("tho.cau");
-        fr.B("FISH b\u00e1n c\u00e1 " + (n3 >= 2000000000 ? "qua Th\u1ee3 c\u00e2u" : "b\u1eb1ng chat banca"));
+        fr.B("FISH bán cá " + (n3 >= 2000000000 ? "qua Thợ câu" : "bằng chat banca"));
         if (n3 >= 2000000000) {
             fv.a.k(n3, 0, 1);
         } else {
@@ -315,13 +315,13 @@ extends fh {
         }
         if (gJ.cfr_renamed_0) {
             if (!fv.a.E()) {
-                fv.a.F("\u0110ang t\u1ea3i d\u1eef li\u1ec7u...");
+                fv.a.F("Đang tải dữ liệu...");
                 return;
             }
         } else {
             if (!gJ.A()) {
                 fi.eL();
-                fL.K("Thi\u1ebfu d\u1eef li\u1ec7u m\u0169i t\u00ean trong jar!");
+                fL.K("Thiếu dữ liệu mũi tên trong jar!");
                 return;
             }
             if (this.lv >= 14 && this.lv <= 16) {
@@ -380,19 +380,19 @@ extends fh {
                 }
             } else {
                 fi.eL();
-                fL.K("L\u1ed7i ch\u1ecdn map c\u00e2u c\u00e1!");
+                fL.K("Lỗi chọn map câu cá!");
             }
         }
     }
 
     public static boolean d(String string, String string2) {
         gK gK2;
-        if ((gK2 = gK.b()) != null && "C\u00e1".equals(string)) {
+        if ((gK2 = gK.b()) != null && "Cá".equals(string)) {
             int n2;
             fS.be(1);
             lp += 1;
             String string3 = string2 == null ? "" : string2.toLowerCase();
-            if (string3.indexOf("c\u00e1 m\u1eadp") != -1) {
+            if (string3.indexOf("cá mập") != -1) {
                 fS.bf(1);
             }
             if (gK2.ge != null && gK2.ge.length() > 0) {
@@ -401,7 +401,7 @@ extends fh {
                     gK2.lq += 1;
                     hN.jo();
                 }
-                fr.B("FISH c\u00e2u \u0111\u01b0\u1ee3c: " + string2 + (n2 != 0 ? " (\u0111\u00fang c\u00e1 nhi\u1ec7m v\u1ee5, " + gK2.lq + " con l\u01b0\u1ee3t n\u00e0y)" : " (kh\u00f4ng ph\u1ea3i " + gK2.ge + ")"));
+                fr.B("FISH câu được: " + string2 + (n2 != 0 ? " (đúng cá nhiệm vụ, " + gK2.lq + " con lượt này)" : " (không phải " + gK2.ge + ")"));
             }
             if (bW == 0) {
                 fv.a.fl();
@@ -501,7 +501,7 @@ extends fh {
                 n3 = 1;
             }
             if (n3 <= 0) {
-                this.T("R\u01b0\u01a1ng \u0111\u1ed3 \u0111\u00e3 \u0111\u1ea7y. Kh\u00f4ng th\u1ec3 c\u00e2u c\u00e1!");
+                this.T("Rương đồ đã đầy. Không thể câu cá!");
                 return;
             }
             fv2.X(448, 1);
@@ -515,7 +515,7 @@ extends fh {
                         ++n3;
                     }
                     if (n3 < 2) {
-                        this.T("R\u01b0\u01a1ng \u0111\u1ed3 \u0111\u00e3 \u0111\u1ea7y. Kh\u00f4ng th\u1ec3 mua c\u1ea7n!");
+                        this.T("Rương đồ đã đầy. Không thể mua cần!");
                         return;
                     }
                     fU.f(50L);
@@ -526,7 +526,7 @@ extends fh {
             this.lt = 0;
             return;
         }
-        fL.J("L\u1ed7i t\u1ea3i d\u1eef li\u1ec7u t\u00fai \u0111\u1ed3!");
+        fL.J("Lỗi tải dữ liệu túi đồ!");
         fU.f(1000L);
     }
 
@@ -570,7 +570,7 @@ extends fh {
             gL2.ap(458, 1);
         } else if (this.lv == 15) {
             if (gL2.K() < 10000) {
-                this.T("Kh\u00f4ng \u0111\u1ee7 xu mua v\u00e9 c\u00e2u c\u00e1 l\u00f3c");
+                this.T("Không đủ xu mua vé câu cá lóc");
                 return;
             }
             gL2.ap(459, 1);
@@ -579,7 +579,7 @@ extends fh {
                 return;
             }
             if (gL2.T() < 2 && gL2.M() < 2) {
-                this.T("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng mua v\u00e9 c\u00e2u c\u00e1 m\u1eadp");
+                this.T("Không đủ lượng mua vé câu cá mập");
                 return;
             }
             gL2.ap(460, 2);
@@ -651,7 +651,7 @@ extends fh {
         }
         String string = System.currentTimeMillis() + "_" + n2 + "_phim" + n3 + "_diem" + stringBuffer.toString().replace((char)47, (char)45);
         fu.a(fu.k() + "arrow_shot/" + string + ".png", byArray);
-        fr.B("FISH m\u0169i t\u00ean " + n2 + " \u0111i\u1ec3m " + stringBuffer + " -> ph\u00edm " + n3);
+        fr.B("FISH mũi tên " + n2 + " điểm " + stringBuffer + " -> phím " + n3);
     }
 
     private int ae() {
@@ -665,7 +665,7 @@ extends fh {
     private void hH() {
         fh fh2;
         if ((fh2 = gM.e()) == null) {
-            fL.J("Ch\u01b0a g\u1eafn Auto Farm");
+            fL.J("Chưa gắn Auto Farm");
             return;
         }
         fi.b(fh2);
@@ -701,7 +701,7 @@ extends fh {
         gL gL2 = gL.a;
         int n2 = this.af();
         if (n2 == -1) {
-            fL.J("L\u1ed7i t\u1ea3i d\u1eef li\u1ec7u t\u00fai \u0111\u1ed3!");
+            fL.J("Lỗi tải dữ liệu túi đồ!");
             fU.f(1000L);
             return;
         }
@@ -713,7 +713,7 @@ extends fh {
             return;
         }
         if (bX == 0) {
-            this.T("B\u1ea1n kh\u00f4ng c\u00f3 c\u1ea7n c\u00e2u v\u00e0 kh\u00f4ng b\u1eadt auto mua c\u1ea7n c\u00e2u!");
+            this.T("Bạn không có cần câu và không bật auto mua cần câu!");
             return;
         }
         if (fv.a.w() != 13) {
@@ -723,23 +723,23 @@ extends fh {
         int n4 = fH.i.H();
         if (bX == 3) {
             if (gL2.K() < 10000) {
-                this.T("Kh\u00f4ng \u0111\u1ee7 xu mua c\u1ea7n c\u00e2u Tre");
+                this.T("Không đủ xu mua cần câu Tre");
                 return;
             }
             gL2.ap(442, 1);
         } else if (bX == 2) {
             if (gL2.T() < 25 && gL2.M() < 25) {
-                this.T("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng mua c\u1ea7n c\u00e2u S\u1eaft");
+                this.T("Không đủ lượng mua cần câu Sắt");
                 return;
             }
             gL2.ap(445, 2);
         } else {
             if (bX != 1) {
-                this.T("L\u1ed7i mua c\u1ea7n c\u00e2u!");
+                this.T("Lỗi mua cần câu!");
                 return;
             }
             if (gL2.T() < 100 && gL2.M() < 100) {
-                this.T("Kh\u00f4ng \u0111\u1ee7 l\u01b0\u1ee3ng mua c\u1ea7n c\u00e2u VIP");
+                this.T("Không đủ lượng mua cần câu VIP");
                 return;
             }
             gL2.ap(446, 2);
@@ -779,7 +779,7 @@ extends fh {
         gK gK2 = gK.gK_a();
         gK2.h();
         fi.void_a(gK2);
-        fL.J("B\u1eadt auto c\u00e2u c\u00e1");
+        fL.J("Bật auto câu cá");
     }
 
     private void hw() {
@@ -901,30 +901,30 @@ extends fh {
 
     @Override
     public boolean boolean_b(String string) {
-        if (!string.startsWith("B\u1ea1n v\u1eeba b\u00e1n") && !string.startsWith("B\u1ea1n kh\u00f4ng c\u00f2n c\u00e1 \u0111\u1ec3 b\u00e1n")) {
-            if (string.startsWith("M\u00e3 pin")) {
+        if (!string.startsWith("Bạn vừa bán") && !string.startsWith("Bạn không còn cá để bán")) {
+            if (string.startsWith("Mã pin")) {
                 fl.eV();
                 fH.d.fR();
                 return true;
             }
-            if (string.startsWith("B\u1ea1n \u0111\u00e3 mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng")) {
+            if (string.startsWith("Bạn đã mua vật phẩm thành công")) {
                 if (this.cU != 4 && this.cU != 5 && this.cU != 7) {
                     return false;
                 }
                 fH.i.fR();
                 return true;
             }
-            if (string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 ng\u1ed3i \u1edf \u0111\u00e2y")) {
+            if (string.startsWith("Bạn không thể ngồi ở đây")) {
                 this.cU = 2;
                 this.ls -= this.fg;
                 gL.a.ff();
                 fH.h.fR();
                 return true;
             }
-            if (string.indexOf("c\u1ea7n s\u1eed d\u1ee5ng c\u1ea7n c\u00e2u") == -1 && string.indexOf("ph\u1ea3i c\u00f3 c\u1ea7n") == -1) {
-                if (string.indexOf("c\u1ea7n v\u00e9 c\u00e2u") != -1 || string.indexOf("ph\u1ea3i c\u00f3 v\u00e9") != -1) {
+            if (string.indexOf("cần sử dụng cần câu") == -1 && string.indexOf("phải có cần") == -1) {
+                if (string.indexOf("cần vé câu") != -1 || string.indexOf("phải có vé") != -1) {
                     if (!dq) {
-                        this.T(string + "\nB\u1ea1n kh\u00f4ng b\u1eadt auto mua v\u00e9 c\u00e2u!");
+                        this.T(string + "\nBạn không bật auto mua vé câu!");
                     } else {
                         int n2 = this.cU;
                         this.cU = 5;
@@ -937,8 +937,8 @@ extends fh {
                     }
                     return true;
                 }
-                if (string.indexOf("c\u1ea7n s\u1eed d\u1ee5ng m\u1ed3i c\u00e2u") == -1 && string.indexOf("ph\u1ea3i c\u00f3 m\u1ed3i") == -1) {
-                    if (string.startsWith("R\u01b0\u01a1ng \u0111\u00e3 \u0111\u1ea7y")) {
+                if (string.indexOf("cần sử dụng mồi câu") == -1 && string.indexOf("phải có mồi") == -1) {
+                    if (string.startsWith("Rương đã đầy")) {
                         this.lt = this.cU;
                         this.cU = 6;
                         if (this.lt == 4 || this.lt == 5 || this.lt == 7) {
@@ -946,7 +946,7 @@ extends fh {
                         }
                         return true;
                     }
-                    if ((string.startsWith("B\u1ea1n c\u1ea7n \u00edt nh\u1ea5t") || string.startsWith("B\u1ea1n ph\u1ea3i c\u00f2n d\u01b0 \u00edt nh\u1ea5t")) && string.indexOf("trong r\u01b0\u01a1ng") != -1 && string.indexOf("c\u00e2u c\u00e1") != -1) {
+                    if ((string.startsWith("Bạn cần ít nhất") || string.startsWith("Bạn phải còn dư ít nhất")) && string.indexOf("trong rương") != -1 && string.indexOf("câu cá") != -1) {
                         this.lt = this.cU;
                         this.cU = 6;
                         gL.a.ff();
@@ -957,7 +957,7 @@ extends fh {
                 }
                 this.cU = 4;
                 gL.a.ff();
-                fL.J("Em \u0111i mua m\u1ed3i c\u00e2u");
+                fL.J("Em đi mua mồi câu");
                 fH.h.fR();
                 return true;
             }
@@ -991,12 +991,12 @@ extends fh {
     @Override
     protected void j(String string, String string2) {
         if ("admin".equals(string)) {
-            if (string2.startsWith("B\u1ea1n nh\u1eadn \u0111\u01b0\u1ee3c m\u1ed9t kim c\u01b0\u01a1ng xanh")) {
+            if (string2.startsWith("Bạn nhận được một kim cương xanh")) {
                 fS.bg(1);
                 this.lu += 1;
                 return;
             }
-        } else if (lp > 0 && ("Fish".equals(string) || "banca".equals(string)) && string2.startsWith("B\u1ea1n v\u1eeba b\u00e1n m\u1ed9t con c\u00e1")) {
+        } else if (lp > 0 && ("Fish".equals(string) || "banca".equals(string)) && string2.startsWith("Bạn vừa bán một con cá")) {
             lp = 0;
             fH.d.fR();
         }
@@ -1005,7 +1005,7 @@ extends fh {
     private void hG() {
         if (this.du) {
             this.du = false;
-            fr.B("FISH t\u1edbi h\u1eb9n v\u1ec1 farm c\u1ee7a Nhi\u1ec7m v\u1ee5: th\u00f4i c\u00e2u, tr\u1ea3 quy\u1ec1n cho Nhi\u1ec7m v\u1ee5");
+            fr.B("FISH tới hẹn về farm của Nhiệm vụ: thôi câu, trả quyền cho Nhiệm vụ");
             fi.eJ();
             return;
         }
@@ -1068,7 +1068,7 @@ extends fh {
                 gL2.bB(nArray[n2]);
             }
             if (fr.bX) {
-                fr.B("FISH b\u1ea5m xong " + byArray.length + " m\u0169i t\u00ean");
+                fr.B("FISH bấm xong " + byArray.length + " mũi tên");
                 for (n2 = 0; fr.bY && n2 < byArray.length; ++n2) {
                     gK.a(byArray[n2], nArrayArray[n2], n2, nArray[n2]);
                 }
@@ -1079,7 +1079,7 @@ extends fh {
     private void hI() {
         fh fh2;
         if ((fh2 = gM.h()) == null) {
-            fL.J("Ch\u01b0a g\u1eafn Auto B\u00e1n \u0110\u00e1");
+            fL.J("Chưa gắn Auto Bán Đá");
             return;
         }
         fi.b(fh2);
@@ -1242,7 +1242,7 @@ extends fh {
 
     private void T(String string) {
         if (this.boolean_w() && this.du && this.ge != null) {
-            fr.B("FISH d\u1eebng c\u00e2u, tr\u1ea3 quy\u1ec1n cho " + this.fh_a() + ": " + string);
+            fr.B("FISH dừng câu, trả quyền cho " + this.fh_a() + ": " + string);
             this.du = false;
             fL.J(string);
             fi.eJ();
@@ -1290,11 +1290,11 @@ extends fh {
     protected void void_a(Graphics graphics, int n2) {
         if (ds) {
             int n3 = (int)((this.ap - System.currentTimeMillis()) / 1000L);
-            fz.a(graphics, "Farming: " + (n3 > 0 ? gK.h(n3) : "xin ch\u1edd..."), n2);
+            fz.a(graphics, "Farming: " + (n3 > 0 ? gK.h(n3) : "xin chờ..."), n2);
             n2 += 20;
         }
-        fz.a(graphics, "C\u00e1 c\u00e2u \u0111\u01b0\u1ee3c: " + fS.iS, n2);
-        fz.a(graphics, "C\u00e1 m\u1eadp: " + fS.iT, n2 += 16);
+        fz.a(graphics, "Cá câu được: " + fS.iS, n2);
+        fz.a(graphics, "Cá mập: " + fS.iT, n2 += 16);
         if (dr) {
             fz.a(graphics, "KCX: +" + fS.iU, n2 += 16);
         }
@@ -1327,7 +1327,7 @@ extends fh {
         if (n2 > 0) {
             this.lv = n2;
         }
-        fr.B("FISH nhi\u1ec7m v\u1ee5 c\u1ea7n \"" + string + "\" -> map " + this.lv + (n2 > 0 ? "" : " (kh\u00f4ng tra \u0111\u01b0\u1ee3c map theo t\u00ean, gi\u1eef map c\u00e0i \u0111\u1eb7t)"));
+        fr.B("FISH nhiệm vụ cần \"" + string + "\" -> map " + this.lv + (n2 > 0 ? "" : " (không tra được map theo tên, giữ map cài đặt)"));
     }
 
     private boolean ah() {

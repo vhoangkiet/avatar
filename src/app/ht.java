@@ -49,17 +49,17 @@ implements Runnable {
     public void gn() {
         if (bT) {
             ht.iV();
-            this.J("T\u1eaft auto click");
+            this.J("Tắt auto click");
             return;
         }
         if (hE.a.aG()) {
             if (gh.equals("")) {
-                fL.K("AutoClick ch\u01b0a \u0111\u01b0\u1ee3c c\u00e0i \u0111\u1eb7t!");
+                fL.K("AutoClick chưa được cài đặt!");
                 return;
             }
             b[] bArray = ht.a(gh);
             if (bArray == null) {
-                fL.K("L\u1ed7i c\u00e0i \u0111\u1eb7t AutoClick. Vui l\u00f2ng ki\u1ec3m tra l\u1ea1i!");
+                fL.K("Lỗi cài đặt AutoClick. Vui lòng kiểm tra lại!");
                 return;
             }
             this.var_ht$b_arr_a = bArray;
@@ -68,14 +68,14 @@ implements Runnable {
             ht.iU();
             bT = true;
             new Thread(this).start();
-            this.J("B\u1eadt auto click");
+            this.J("Bật auto click");
         }
     }
 
     public static void eQ() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(new G(bT ? "T\u1eaft auto" : "B\u1eadt auto", new c()));
-        vector.addElement(new G("C\u00e0i \u0111\u1eb7t", new a()));
+        vector.addElement(new G(bT ? "Tắt auto" : "Bật auto", new c()));
+        vector.addElement(new G("Cài đặt", new a()));
         dr.a().a(vector, 0);
     }
 

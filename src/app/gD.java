@@ -13,11 +13,11 @@ public final class gD {
     static {
         String[][] stringArrayArray = new String[2][];
         String[] stringArray = new String[2];
-        stringArray[0] = "T\u1eeb \u00f4:";
+        stringArray[0] = "Từ ô:";
         stringArray[1] = "";
         stringArrayArray[0] = stringArray;
         String[] stringArray2 = new String[2];
-        stringArray2[0] = "\u0110\u1ebfn \u00f4:";
+        stringArray2[0] = "Đến ô:";
         stringArray2[1] = "";
         stringArrayArray[1] = stringArray2;
         q = stringArrayArray;
@@ -28,7 +28,7 @@ public final class gD {
     }
 
     static void gU() {
-        gD.a("C\u00f3", "C\u00f3 c\u00e2y \u0111\u00e3 \u0111\u1ebfn gi\u1edd thu ho\u1ea1ch!\nThu ho\u1ea1ch ngay kh\u00f4ng?", (be)new i(new gC(6)));
+        gD.a("Có", "Có cây đã đến giờ thu hoạch!\nThu hoạch ngay không?", (be)new i(new gC(6)));
     }
 
     public static void gR() {
@@ -45,7 +45,7 @@ public final class gD {
                 aJ.e(vector);
                 return;
             }
-            gD.a("C\u00f3", "Kho \u0111\u00e3 h\u1ebft ph\u00e2n b\u00f3n\nB\u1ea1n c\u00f3 mu\u1ed1n mua th\u00eam?", (be)new d());
+            gD.a("Có", "Kho đã hết phân bón\nBạn có muốn mua thêm?", (be)new d());
         }
     }
 
@@ -59,7 +59,7 @@ public final class gD {
     }
 
     static void gS() {
-        gD.a("\u0110\u1ed3ng \u00fd", "\u0110\u00e3 l\u00e0m \u0111\u1ea5t xong! Gieo h\u1ea1t lu\u00f4n?", (be)new c());
+        gD.a("Đồng ý", "Đã làm đất xong! Gieo hạt luôn?", (be)new c());
     }
 
     public static void gQ() {
@@ -75,7 +75,7 @@ public final class gD {
                 aJ.e(vector);
                 return;
             }
-            gD.a("C\u00f3", "Kho \u0111\u00e3 h\u1ebft gi\u1ed1ng!\nV\u00e0o c\u1eeda h\u00e0ng mua th\u00eam?", (be)new d());
+            gD.a("Có", "Kho đã hết giống!\nVào cửa hàng mua thêm?", (be)new d());
         }
     }
 
@@ -84,7 +84,7 @@ public final class gD {
     }
 
     static void a(String string, gC gC2) {
-        gD.a("C\u00f3", string, (be)new i(gC2));
+        gD.a("Có", string, (be)new i(gC2));
     }
 
     public static int u(String string) {
@@ -103,19 +103,19 @@ public final class gD {
         if (fi.b() == null) {
             Vector<G> vector = new Vector<G>();
             if (bl2) {
-                vector.addElement(gD.b("bo.png", "B\u00e1n b\u00f2", 51));
-                vector.addElement(gD.b("cuu.png", "B\u00e1n c\u1eebu", 55));
-                vector.addElement(gD.b("de.png", "B\u00e1n d\u00ea", 60));
-                vector.addElement(gD.b("ban.png", "B\u00e1n h\u1ebft", -2));
+                vector.addElement(gD.b("bo.png", "Bán bò", 51));
+                vector.addElement(gD.b("cuu.png", "Bán cừu", 55));
+                vector.addElement(gD.b("de.png", "Bán dê", 60));
+                vector.addElement(gD.b("ban.png", "Bán hết", -2));
             } else {
-                vector.addElement(gD.b("ga.png", "B\u00e1n g\u00e0", 50));
-                vector.addElement(gD.b("vit.png", "B\u00e1n v\u1ecbt", 56));
-                vector.addElement(gD.b("ca.png", "B\u00e1n c\u00e1", 54));
-                vector.addElement(gD.b("rua.png", "B\u00e1n r\u00f9a", 59));
-                vector.addElement(gD.b("heo.png", "B\u00e1n heo", 52));
-                vector.addElement(gD.b("trau.png", "B\u00e1n tr\u00e2u", 58));
-                vector.addElement(gD.b("tho.png", "B\u00e1n th\u1ecf", 61));
-                vector.addElement(gD.b("ban.png", "B\u00e1n h\u1ebft", -1));
+                vector.addElement(gD.b("ga.png", "Bán gà", 50));
+                vector.addElement(gD.b("vit.png", "Bán vịt", 56));
+                vector.addElement(gD.b("ca.png", "Bán cá", 54));
+                vector.addElement(gD.b("rua.png", "Bán rùa", 59));
+                vector.addElement(gD.b("heo.png", "Bán heo", 52));
+                vector.addElement(gD.b("trau.png", "Bán trâu", 58));
+                vector.addElement(gD.b("tho.png", "Bán thỏ", 61));
+                vector.addElement(gD.b("ban.png", "Bán hết", -1));
             }
             aJ.e(vector);
         }
@@ -148,10 +148,10 @@ public final class gD {
 
     public static String l(int n2) {
         if (n2 == -1) {
-            return "t\u1ea5t c\u1ea3 v\u1eadt nu\u00f4i xu";
+            return "tất cả vật nuôi xu";
         }
         if (n2 == -2) {
-            return "t\u1ea5t c\u1ea3 v\u1eadt nu\u00f4i l\u01b0\u1ee3ng";
+            return "tất cả vật nuôi lượng";
         }
         app.d d2 = aG.d_a(n2);
         if (d2 == null) {
@@ -168,24 +168,24 @@ public final class gD {
     }
 
     static void by(int n2) {
-        gD.b("B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n b\u00e1n " + gD.l(n2) + "?", new G("B\u00e1n \u0111\u00e3 l\u1edbn", new i(gC.a(n2, false))), new G("B\u00e1n h\u1ebft", new i(gC.a(n2, true))));
+        gD.b("Bạn có chắc muốn bán " + gD.l(n2) + "?", new G("Bán đã lớn", new i(gC.a(n2, false))), new G("Bán hết", new i(gC.a(n2, true))));
     }
 
     static void al(int n2, int n3) {
-        gD.a("\u0110\u1ed3ng \u00fd", "B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n " + gD.c(n2, n3) + "?\n(C\u00e2y c\u0169 s\u1ebd b\u1ecb ph\u00e1 n\u1ebfu c\u00f3)", (be)new i(new gC(2, n2, n3, -1)));
+        gD.a("Đồng ý", "Bạn có chắc muốn " + gD.c(n2, n3) + "?\n(Cây cũ sẽ bị phá nếu có)", (be)new i(new gC(2, n2, n3, -1)));
     }
 
     public static String c(int n2, int n3) {
         if (n2 == 0 && n3 == 0) {
-            return "cu\u1ed1c h\u1ebft \u0111\u1ea5t";
+            return "cuốc hết đất";
         }
         if (n2 > 0 && n3 == 0) {
-            return "l\u00e0m \u0111\u1ea5t t\u1eeb \u00f4 " + n2 + " \u0111\u1ebfn h\u1ebft";
+            return "làm đất từ ô " + n2 + " đến hết";
         }
         if (n2 == 0 && n3 > 0) {
-            return "l\u00e0m \u0111\u1ea5t t\u1eeb \u00f4 1 \u0111\u1ebfn \u00f4 ".concat(String.valueOf(n3));
+            return "làm đất từ ô 1 đến ô ".concat(String.valueOf(n3));
         }
-        return "l\u00e0m \u0111\u1ea5t t\u1eeb \u00f4 " + n2 + " \u0111\u1ebfn \u00f4 " + n3;
+        return "làm đất từ ô " + n2 + " đến ô " + n3;
     }
 
     public static void gO() {
@@ -193,7 +193,7 @@ public final class gD {
     }
 
     static void gT() {
-        gD.c("\u0110\u00e3 thu ho\u1ea1ch xong!\nGieo h\u1ea1t lu\u00f4n kh\u00f4ng?", new G("Gieo l\u1ea1i", new i(new gC(3, 0, 0, -1))), new G("Gieo m\u1edbi", new c()));
+        gD.c("Đã thu hoạch xong!\nGieo hạt luôn không?", new G("Gieo lại", new i(new gC(3, 0, 0, -1))), new G("Gieo mới", new c()));
     }
 
     static eu[] a() {
@@ -255,7 +255,7 @@ public final class gD {
                 gD.al(n2, n3 < n2 ? 0 : n3);
                 return;
             }
-            fL.K("Vui l\u00f2ng nh\u1eadp \u0111\u00fang ho\u1eb7c \u0111\u1ec3 tr\u1ed1ng \u0111\u1ec3 cu\u1ed1c h\u1ebft!");
+            fL.K("Vui lòng nhập đúng hoặc để trống để cuốc hết!");
         }
 
     }
@@ -405,7 +405,7 @@ public final class gD {
                 gC.a(new gC(3, n2, n3 < n2 ? 0 : n3, this.la));
                 return;
             }
-            fL.K("Vui l\u00f2ng nh\u1eadp \u0111\u00fang ho\u1eb7c \u0111\u1ec3 tr\u1ed1ng \u0111\u1ec3 gieo h\u1ea1t h\u1ebft \u00f4 \u0111\u1ea5t tr\u1ed1ng!");
+            fL.K("Vui lòng nhập đúng hoặc để trống để gieo hạt hết ô đất trống!");
         }
 
     }

@@ -88,7 +88,7 @@ public final class fn {
     public static void eX() {
         int n2;
         if ((n2 = Math.min(fn.v(), 50)) == 0) {
-            fL.K("Ch\u01b0a c\u00f3 m\u1eabu captcha n\u00e0o.");
+            fL.K("Chưa có mẫu captcha nào.");
             return;
         }
         String string = fu.k() + "captcha/";
@@ -99,7 +99,7 @@ public final class fn {
             if (byArray == null || string2 == null || !fu.a(string + i2 + "_" + string2 + ".png", byArray)) continue;
             ++n3;
         }
-        fL.K(n3 > 0 ? "\u0110\u00e3 xu\u1ea5t " + n3 + " m\u1eabu captcha v\u00e0o: " + string : "L\u1ed7i xu\u1ea5t file! \u0110\u01b0\u1eddng d\u1eabn l\u01b0u file kh\u00f4ng h\u1ee3p l\u1ec7 ho\u1eb7c thi\u1ebft b\u1ecb c\u1ee7a b\u1ea1n kh\u00f4ng h\u1ed7 tr\u1ee3.");
+        fL.K(n3 > 0 ? "Đã xuất " + n3 + " mẫu captcha vào: " + string : "Lỗi xuất file! Đường dẫn lưu file không hợp lệ hoặc thiết bị của bạn không hỗ trợ.");
     }
 }
 

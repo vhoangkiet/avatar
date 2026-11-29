@@ -1037,7 +1037,7 @@ implements cP {
                             if (stringArray != null && stringArray.length > 0) {
                                 object = stringArray[n5];
                             }
-                            string = "T\u1eb7ng";
+                            string = "Tặng";
                             if (dQ2.bk == 20) {
                                 vectorArray[0].addElement(new ah(this, string, new ci(this, dQ2, sArray != null ? sArray[n5] : -1, n2, (String)object, n3, nArray[0]), dQ2, sArray != null ? sArray[n5] : -1, nArray[0], n3, n2));
                                 n6 = nArray[0];
@@ -1084,12 +1084,12 @@ implements cP {
                             ++n5;
                         }
                         String[] stringArray2 = new String[6];
-                        stringArray2[0] = "\u00c1o";
-                        stringArray2[1] = "Qu\u1ea7n";
-                        stringArray2[2] = "Trang s\u1ee9c";
-                        stringArray2[3] = "N\u00f3n";
-                        stringArray2[4] = "C\u1ea7m tay";
-                        stringArray2[5] = "Kh\u00e1c";
+                        stringArray2[0] = "Áo";
+                        stringArray2[1] = "Quần";
+                        stringArray2[2] = "Trang sức";
+                        stringArray2[3] = "Nón";
+                        stringArray2[4] = "Cầm tay";
+                        stringArray2[5] = "Khác";
                         String[] stringArray3 = stringArray2;
                         byte[] byArray = new byte[6];
                         byArray[0] = 0;
@@ -1134,7 +1134,7 @@ implements cP {
                         if (stringArray != null && stringArray.length > 0) {
                             string2 = stringArray[n4];
                         }
-                        object = n2 == 100 ? et.dE : (n2 == 26 ? "T\u1eb7ng" : et.ba);
+                        object = n2 == 100 ? et.dE : (n2 == 26 ? "Tặng" : et.ba);
                         vector2.addElement(new ah(this, (String)object, new ci(this, dQ3, sArray != null ? sArray[n4] : -1, n2, string2, n3, n4), dQ3, sArray != null ? sArray[n4] : -1, n4, n3, n2));
                     }
                     if (vector2.size() > 0) {
@@ -1713,7 +1713,7 @@ implements cP {
                             break;
                         }
                         default: {
-                            this.o(i3.var_java_lang_String_a + " t\u1eb7ng qu\u00e0 " + i2.var_java_lang_String_a);
+                            this.o(i3.var_java_lang_String_a + " tặng quà " + i2.var_java_lang_String_a);
                             break;
                         }
                     }

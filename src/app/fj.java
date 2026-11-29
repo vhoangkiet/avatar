@@ -18,7 +18,7 @@ implements be {
 
     static void aR(int n2) {
         if (!fk.l(n2)) {
-            fL.K("Ch\u1ee9c n\u0103ng n\u00e0y ch\u01b0a l\u00e0m xong, ch\u01b0a d\u00f9ng \u0111\u01b0\u1ee3c.");
+            fL.K("Chức năng này chưa làm xong, chưa dùng được.");
         }
     }
 
@@ -45,30 +45,30 @@ implements be {
 
     public static void eQ() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(new G("Auto C\u00e2u C\u00e1", new a(1)));
-        vector.addElement(new G("Auto kim C\u01b0\u01a1ng", new a(3)));
+        vector.addElement(new G("Auto Câu Cá", new a(1)));
+        vector.addElement(new G("Auto kim Cương", new a(3)));
         vector.addElement(new G("Auto Farm", new a(5)));
-        vector.addElement(new G("N\u00f4ng tr\u1ea1i chuy\u1ec3n acc", new a(37)));
-        vector.addElement(new G("Auto Anh Vi\u1ec7t", new a(7)));
-        vector.addElement(new G("Auto T\u00ecm NPC", new a(10)));
-        vector.addElement(new G("Auto D\u00f9ng V\u1eadt Ph\u1ea9m", new a(12)));
-        vector.addElement(new G("Auto B\u00e1n \u0110\u00e1", new a(15)));
+        vector.addElement(new G("Nông trại chuyển acc", new a(37)));
+        vector.addElement(new G("Auto Anh Việt", new a(7)));
+        vector.addElement(new G("Auto Tìm NPC", new a(10)));
+        vector.addElement(new G("Auto Dùng Vật Phẩm", new a(12)));
+        vector.addElement(new G("Auto Bán Đá", new a(15)));
         if (fd.var_dF_e == dp.a()) {
-            vector.addElement(fj.a("Auto H\u00f4n", 17));
-            vector.addElement(fj.a("Auto \u0110\u00e1nh", 18));
+            vector.addElement(fj.a("Auto Hôn", 17));
+            vector.addElement(fj.a("Auto Đánh", 18));
         }
         vector.addElement(new G("Auto TX", new a(19)));
         vector.addElement(fj.a("Auto Click", 21));
-        vector.addElement(fj.a("Auto cho \u0103n xin", 22));
+        vector.addElement(fj.a("Auto cho ăn xin", 22));
         vector.addElement(new G("Treo nick vs farm", new a(23)));
-        vector.addElement(new G("Farm gi\u00fap b\u1ea1n b\u00e8", new a(25)));
+        vector.addElement(new G("Farm giúp bạn bè", new a(25)));
         if (GameMidlet.l.var_short_s != -1) {
-            vector.addElement(fj.a("Farm gi\u00fap " + (GameMidlet.l.var_byte_b == 1 ? "v\u1ee3" : "ch\u1ed3ng"), 27));
+            vector.addElement(fj.a("Farm giúp " + (GameMidlet.l.var_byte_b == 1 ? "vợ" : "chồng"), 27));
         }
-        vector.addElement(new G("Auto Ai C\u1eadp", new a(28)));
-        vector.addElement(fj.a("H\u00f4 phong ho\u00e1n v\u0169", 30));
-        vector.addElement(new G("Bi\u1ebfn h\u00ecnh Kirby", new a(31)));
-        vector.addElement(new G("Auto \u0111ua pet", new a(34)));
+        vector.addElement(new G("Auto Ai Cập", new a(28)));
+        vector.addElement(fj.a("Hô phong hoán vũ", 30));
+        vector.addElement(new G("Biến hình Kirby", new a(31)));
+        vector.addElement(new G("Auto đua pet", new a(34)));
         dr.a().a(vector, 0);
     }
 
@@ -78,8 +78,8 @@ implements be {
 
     static void U(int n2, int n3) {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(fj.a("B\u1eadt Auto", n2));
-        vector.addElement(fj.a("C\u00e0i \u0111\u1eb7t", n3));
+        vector.addElement(fj.a("Bật Auto", n2));
+        vector.addElement(fj.a("Cài đặt", n3));
         dr.a().a(vector, 0);
     }
 
@@ -98,25 +98,25 @@ implements be {
             switch (this.iq) {
                 case 7: {
                     Vector<G> vector = new Vector<G>();
-                    vector.addElement(fj.a("Ti\u1ebfng Anh", 7));
-                    vector.addElement(fj.a("Ti\u1ebfng Vi\u1ec7t", 8));
-                    vector.addElement(fj.a("Reset d\u1eef li\u1ec7u", 9));
+                    vector.addElement(fj.a("Tiếng Anh", 7));
+                    vector.addElement(fj.a("Tiếng Việt", 8));
+                    vector.addElement(fj.a("Reset dữ liệu", 9));
                     dr.a().a(vector, 0);
                     return;
                 }
                 case 12: {
                     Vector<G> vector = new Vector<G>();
-                    vector.addElement(fj.a("B\u1eadt auto", 12));
-                    vector.addElement(fj.a("D.s t\u1ef1 d\u00f9ng", 13));
-                    vector.addElement(fj.a("D.s t\u1ef1 b\u1ecf", 14));
+                    vector.addElement(fj.a("Bật auto", 12));
+                    vector.addElement(fj.a("D.s tự dùng", 13));
+                    vector.addElement(fj.a("D.s tự bỏ", 14));
                     dr.a().a(vector, 0);
                     return;
                 }
                 case 31: {
                     Vector<G> vector = new Vector<G>();
-                    vector.addElement(fj.a("L\u1ef1a ch\u1ecdn", 31));
-                    vector.addElement(fj.a("Xem tr\u01b0\u1edbc", 32));
-                    vector.addElement(fj.a("Qu\u00e3ng ngh\u1ec9: " + gT.aF, 33));
+                    vector.addElement(fj.a("Lựa chọn", 31));
+                    vector.addElement(fj.a("Xem trước", 32));
+                    vector.addElement(fj.a("Quãng nghỉ: " + gT.aF, 33));
                     dr.a().a(vector, 0);
                     return;
                 }

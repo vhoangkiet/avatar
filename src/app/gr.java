@@ -155,29 +155,29 @@ extends fh {
         q = new Hashtable();
         r = new Hashtable();
         String[] stringArray = new String[23];
-        stringArray[0] = "b\u1eaft \u0111\u1ea7u";
-        stringArray[1] = "nhi\u1ec7m v\u1ee5 NPC";
-        stringArray[2] = "\u0111i thu\u00ea l\u00e1i bu\u00f4n";
-        stringArray[3] = "l\u00e1i bu\u00f4n";
-        stringArray[4] = "v\u00e0o n\u00f4ng tr\u1ea1i";
-        stringArray[5] = "mua v\u1eadt ph\u1ea9m";
-        stringArray[6] = "mua h\u1ea1t";
-        stringArray[7] = "b\u00f3n ph\u00e2n";
-        stringArray[8] = "b\u1eaft s\u00e2u";
-        stringArray[9] = "thu ho\u1ea1ch";
-        stringArray[10] = "tr\u1ed3ng c\u00e2y";
-        stringArray[11] = "t\u01b0\u1edbi n\u01b0\u1edbc";
-        stringArray[12] = "thu\u1ed1c b\u1ed5";
-        stringArray[13] = "cho \u0103n";
-        stringArray[14] = "thu s\u1ea3n ph\u1ea9m v\u1eadt nu\u00f4i";
-        stringArray[15] = "s\u1ee9c ch\u1ee9a";
-        stringArray[16] = "n\u00e2ng kh\u1ebf";
-        stringArray[17] = "b\u00e1n n\u00f4ng s\u1ea3n";
-        stringArray[18] = "b\u00e1n v\u1eadt nu\u00f4i";
-        stringArray[19] = "b\u00f9 \u0111\u00e0n";
+        stringArray[0] = "bắt đầu";
+        stringArray[1] = "nhiệm vụ NPC";
+        stringArray[2] = "đi thuê lái buôn";
+        stringArray[3] = "lái buôn";
+        stringArray[4] = "vào nông trại";
+        stringArray[5] = "mua vật phẩm";
+        stringArray[6] = "mua hạt";
+        stringArray[7] = "bón phân";
+        stringArray[8] = "bắt sâu";
+        stringArray[9] = "thu hoạch";
+        stringArray[10] = "trồng cây";
+        stringArray[11] = "tưới nước";
+        stringArray[12] = "thuốc bổ";
+        stringArray[13] = "cho ăn";
+        stringArray[14] = "thu sản phẩm vật nuôi";
+        stringArray[15] = "sức chứa";
+        stringArray[16] = "nâng khế";
+        stringArray[17] = "bán nông sản";
+        stringArray[18] = "bán vật nuôi";
+        stringArray[19] = "bù đàn";
         stringArray[20] = "xong";
-        stringArray[21] = "s\u1eeda l\u00e1i bu\u00f4n";
-        stringArray[22] = "n\u1ea5u \u0103n + thu kh\u1ebf";
+        stringArray[21] = "sửa lái buôn";
+        stringArray[22] = "nấu ăn + thu khế";
         af = stringArray;
         int[] nArray = new int[3];
         nArray[0] = 2;
@@ -203,14 +203,14 @@ extends fh {
 
     void v(gu gu2) {
         if (cR && this.kI >= 0 && !gr.boolean_a(p, gu2.y())) {
-            fL.J("Giao \u0111\u01a1n h\u00e0ng");
+            fL.J("Giao đơn hàng");
             if (this.boolean_b(gu2)) {
-                int[] nArray = this.d("\u0110\u01a1n h\u00e0ng t\u1eeb th\u00e0nh ph\u1ed1");
+                int[] nArray = this.d("Đơn hàng từ thành phố");
                 gH.dR();
                 if (nArray != null) {
                     fU.f(100L);
                     if (this.d(nArray)) {
-                        nArray = this.d("Giao H\u00e0ng");
+                        nArray = this.d("Giao Hàng");
                         if (nArray == null) {
                             gH.dR();
                             gr.void_a(p, gu2.y());
@@ -253,17 +253,17 @@ extends fh {
         while (cQ && this.kI >= 0 && !gr.boolean_a(q, gu2.y()) && this.T()) {
             int n2 = bl2 ? 1 : 0;
             if (n2 != 0) {
-                fL.J("Nhi\u1ec7m v\u1ee5 luy\u1ec7n r\u1ed3ng");
+                fL.J("Nhiệm vụ luyện rồng");
             }
             if (!this.boolean_b(gu2)) {
                 return;
             }
-            int[] nArray = this.d("R\u1ed3ng Ng\u0169 H\u00e0nh");
+            int[] nArray = this.d("Rồng Ngũ Hành");
             if (nArray == null) {
                 return;
             }
             fU.f(100L);
-            if (!this.d(nArray) || (nArray = this.d("Ch\u1ee9c n\u0103ng luy\u1ec7n r\u1ed3ng")) == null) {
+            if (!this.d(nArray) || (nArray = this.d("Chức năng luyện rồng")) == null) {
                 return;
             }
             fU.f(100L);
@@ -272,20 +272,20 @@ extends fh {
             }
             String[] stringArray = this.e();
             int[] nArray2 = gH.b(0);
-            int[] nArray3 = this.d("Luy\u1ec7n r\u1ed3ng");
+            int[] nArray3 = this.d("Luyện rồng");
             gH.X = null;
             if (nArray3 != null && this.d(nArray3) && gH.X != null) {
                 this.cZ = false;
                 if (this.b(gH.X, 10000L) && this.cZ) {
                     gr.b(q, gu2.y());
-                    fL.J("Luy\u1ec7n r\u1ed3ng th\u00e0nh c\u00f4ng");
+                    fL.J("Luyện rồng thành công");
                     return;
                 }
             }
             if (nArray2 != null) {
                 gH.void_a(nArray2[0], (byte)nArray2[1], stringArray);
             }
-            int[] nArray4 = this.d("L\u00e0m nhi\u1ec7m v\u1ee5 luy\u1ec7n r\u1ed3ng");
+            int[] nArray4 = this.d("Làm nhiệm vụ luyện rồng");
             gH.dR();
             if (nArray4 == null) {
                 gr.void_a(q, gu2.y());
@@ -334,22 +334,22 @@ extends fh {
     @Override
     protected boolean boolean_b(String string) {
         int n2;
-        if (this.Q() == 0 && (string.startsWith("B\u1ea1n \u0111\u00e3 mua") || string.startsWith("Ch\u1ebf \u0111\u1ed9 ch\u0103m s\u00f3c n\u00f4ng tr\u1ea1i nhanh \u0111\u00e3 \u0111\u01b0\u1ee3c l\u00e1i bu\u00f4n k\u00edch ho\u1ea1t"))) {
+        if (this.Q() == 0 && (string.startsWith("Bạn đã mua") || string.startsWith("Chế độ chăm sóc nông trại nhanh đã được lái buôn kích hoạt"))) {
             gr.gt();
             return true;
         }
-        if (string.startsWith("N\u00f4ng tr\u1ea1i c\u1ee7a b\u1ea1n hi\u1ec7n t\u1ea1i \u0111ang c\u00f3 ")) {
+        if (string.startsWith("Nông trại của bạn hiện tại đang có ")) {
             String string2 = string.substring(35);
-            if (string.indexOf(" \u0111\u01a1n v\u1ecb c\u00e1") != -1) {
-                this.kt = gr.b(string2, " \u0111\u01a1n v\u1ecb c\u00e1");
-            } else if (string.indexOf(" \u0111\u01a1n v\u1ecb v\u1eadt nu\u00f4i") != -1) {
-                this.ku = gr.b(string2, " \u0111\u01a1n v\u1ecb v\u1eadt nu\u00f4i");
+            if (string.indexOf(" đơn vị cá") != -1) {
+                this.kt = gr.b(string2, " đơn vị cá");
+            } else if (string.indexOf(" đơn vị vật nuôi") != -1) {
+                this.ku = gr.b(string2, " đơn vị vật nuôi");
             }
             gr.gt();
             return true;
         }
-        if (string.startsWith("B\u1ea1n c\u00f3 mu\u1ed1n n\u00e2ng c\u1ea5p c\u00e2y kh\u1ebf")) {
-            int n3 = string.indexOf(" v\u1edbi ");
+        if (string.startsWith("Bạn có muốn nâng cấp cây khế")) {
+            int n3 = string.indexOf(" với ");
             int n4 = string.indexOf(" xu");
             this.kv = 0;
             if (n3 >= 0 && n4 > n3) {
@@ -361,51 +361,51 @@ extends fh {
             gw.s.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n ch\u1ec9 c\u00f3 th\u1ec3 mua t\u1ed1i \u0111a") || string.startsWith("B\u1ea1n \u0111\u00e3 mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng")) {
+        if (string.startsWith("Bạn chỉ có thể mua tối đa") || string.startsWith("Bạn đã mua vật phẩm thành công")) {
             gw.m.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 mua th\u00eam") || string.equals("H\u1ed3 c\u00e1 \u0111\u00e3 \u0111\u1ea7y")) {
+        if (string.startsWith("Bạn không thể mua thêm") || string.equals("Hồ cá đã đầy")) {
             gw.n.fR();
             return true;
         }
-        if (string.startsWith("Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 b\u00e1n") && string.indexOf("B\u1ea1n c\u00f2n l\u1ea1i") != -1) {
+        if (string.startsWith("Chúc mừng bạn đã bán") && string.indexOf("Bạn còn lại") != -1) {
             gw.o.fR();
             return true;
         }
         int n5 = n2 = gu.a.w() == 25 ? 1 : 0;
         if (cQ && n2 != 0) {
-            if (gH.dn && string.startsWith("B\u1ea1n c\u1ea7n c\u00f3 \u0111i\u1ec3m luy\u1ec7n r\u1ed3ng \u0111\u1ec3 luy\u1ec7n r\u1ed3ng")) {
+            if (gH.dn && string.startsWith("Bạn cần có điểm luyện rồng để luyện rồng")) {
                 gw.q.fR();
                 return true;
             }
-            if (string.equals("Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 ho\u00e0n th\u00e0nh nhi\u1ec7m v\u1ee5 n\u00e0y")) {
+            if (string.equals("Chúc mừng bạn đã hoàn thành nhiệm vụ này")) {
                 this.da = true;
                 gr.gt();
                 return true;
             }
-            if (string.startsWith("Luy\u1ec7n r\u1ed3ng th\u00e0nh c\u00f4ng") || string.startsWith("Luy\u1ec7n r\u1ed3ng th\u1ea5t b\u1ea1i")) {
-                this.cZ = string.startsWith("Luy\u1ec7n r\u1ed3ng th\u00e0nh c\u00f4ng");
+            if (string.startsWith("Luyện rồng thành công") || string.startsWith("Luyện rồng thất bại")) {
+                this.cZ = string.startsWith("Luyện rồng thành công");
                 gr.gt();
                 return true;
             }
         }
         if (cR && n2 != 0) {
-            if (gH.dn && string.startsWith("Ch\u1ee9c n\u0103ng ch\u1ec9 d\u00e0nh cho n\u00f4ng tr\u1ea1i \u0111\u00e3 \u0111\u1ee7")) {
+            if (gH.dn && string.startsWith("Chức năng chỉ dành cho nông trại đã đủ")) {
                 gw.q.fR();
                 return true;
             }
-            if (string.startsWith("Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 giao th\u00e0nh c\u00f4ng \u0111\u01a1n h\u00e0ng") || string.startsWith("\u0111\u01a1n h\u00e0ng n\u00e0y \u0111\u00e3 giao xong")) {
+            if (string.startsWith("Chúc mừng bạn đã giao thành công đơn hàng") || string.startsWith("đơn hàng này đã giao xong")) {
                 gr.gt();
                 return true;
             }
-            if (string.startsWith("B\u1ea1n kh\u00f4ng \u0111\u1ee7 nguy\u00ean li\u1ec7u")) {
+            if (string.startsWith("Bạn không đủ nguyên liệu")) {
                 this.db = true;
                 gr.gt();
                 return true;
             }
         }
-        if (string.indexOf("\u0111i\u1ec3m chuy\u00ean c\u1ea7n") == -1 && !string.startsWith("B\u1ea1n \u0111\u00e3 nh\u1eadn qu\u00e0 b\u00e1o danh") && string.indexOf("ho\u00e0n th\u00e0nh") == -1) {
+        if (string.indexOf("điểm chuyên cần") == -1 && !string.startsWith("Bạn đã nhận quà báo danh") && string.indexOf("hoàn thành") == -1) {
             return super.boolean_b(string);
         }
         gr.gt();
@@ -543,7 +543,7 @@ extends fh {
             if (gu2.F() && (l2 = System.currentTimeMillis() - this.F) < 2000L) {
                 fU.f(2000L - l2);
             }
-            fr.B("FARM \u0111i n\u00f4ng tr\u1ea1i t\u1eeb map ".concat(String.valueOf(n2)));
+            fr.B("FARM đi nông trại từ map ".concat(String.valueOf(n2)));
             if (gu2.Q()) {
                 fU.f(3000L);
             }
@@ -598,7 +598,7 @@ extends fh {
 
     @Override
     protected void A(String string) {
-        if (string.startsWith("N\u00f4ng tr\u1ea1i b\u1ea1n \u0111\u00e3 \u0111\u01b0\u1ee3c ch\u0103m s\u00f3c")) {
+        if (string.startsWith("Nông trại bạn đã được chăm sóc")) {
             gw.fA();
             if (this.Q() != 0 && !this.Z()) {
                 this.cY = true;
@@ -608,7 +608,7 @@ extends fh {
                     return;
                 }
                 fi.eL();
-                fM.a("B\u1ea1n c\u00e0i \u0111\u1eb7t ch\u1ebf \u0111\u1ed9 Farm th\u01b0\u1eddng nh\u01b0ng L\u00e1i bu\u00f4n \u0111ang \u0111\u01b0\u1ee3c k\u00edch ho\u1ea1t c\u1ea7n ph\u1ea3i \u0111\u0103ng xu\u1ea5t \u0111\u1ec3 \u00e1p d\u1ee5ng!", new G("\u0110\u0103ng xu\u1ea5t", new fC()), fd.ah);
+                fM.a("Bạn cài đặt chế độ Farm thường nhưng Lái buôn đang được kích hoạt cần phải đăng xuất để áp dụng!", new G("Đăng xuất", new fC()), fd.ah);
             }
         }
     }
@@ -621,7 +621,7 @@ extends fh {
         this.kx = 0;
         this.ky = 0;
         this.aC = 0L;
-        fr.B("FARM b\u01b0\u1edbc " + (n2 >= 0 && n2 < af.length ? af[n2] : String.valueOf(n2)) + " (map " + gu.a.w() + ")");
+        fr.B("FARM bước " + (n2 >= 0 && n2 < af.length ? af[n2] : String.valueOf(n2)) + " (map " + gu.a.w() + ")");
         this.var_int_cU = n2;
         this.jR = 0;
         this.jO = 0;
@@ -704,7 +704,7 @@ extends fh {
             }
             int n6 = gu2.w(n4);
             int n7 = n3 - n2 - (n6 > 0 ? n5 * n6 : 0);
-            fr.B("FARM nhi\u1ec7m v\u1ee5 " + string + ": NPC c\u00f2n " + n3 + ", v\u1eeba thu " + n2 + ", \u0111ang m\u1ecdc " + n5 + " \u00f4 x " + n6 + " -> c\u00f2n thi\u1ebfu " + n7);
+            fr.B("FARM nhiệm vụ " + string + ": NPC còn " + n3 + ", vừa thu " + n2 + ", đang mọc " + n5 + " ô x " + n6 + " -> còn thiếu " + n7);
             if (n7 <= 0) {
                 this.s.remove(string);
                 this.aZ.removeElementAt(i2);
@@ -745,7 +745,7 @@ extends fh {
             this.V[n3] = this.V[n3] - 1;
             int n4 = n2 + 50;
             int n5 = gh.D(n4);
-            fr.B("FARM nhi\u1ec7m v\u1ee5 v\u1eadt nu\u00f4i: mua lo\u00e0i " + n4 + " b\u1eb1ng " + (n5 == 2 ? "l\u01b0\u1ee3ng" : "xu") + ", c\u00f2n " + this.V[n2] + " con");
+            fr.B("FARM nhiệm vụ vật nuôi: mua loài " + n4 + " bằng " + (n5 == 2 ? "lượng" : "xu") + ", còn " + this.V[n2] + " con");
             fU.f(1000L);
             gu2.ak(n4, n5);
             this.a(gw.n, 5000L, 500L);
@@ -805,7 +805,7 @@ extends fh {
                 return;
             }
             if (this.kq >= 3) {
-                fL.J("L\u1ed7i l\u00e1i bu\u00f4n h\u1ed7 tr\u1ee3!");
+                fL.J("Lỗi lái buôn hỗ trợ!");
                 this.bn(14);
                 return;
             }
@@ -851,11 +851,11 @@ extends fh {
         while (true) {
             int n2;
             if ((n2 = gu2.s("lai.buon")) >= 0) {
-                fr.B("FARM l\u00e1i bu\u00f4n trong map " + gu2.w() + ": id " + n2 + " (id nh\u1edb theo t\u00ean: " + fO.h("lai.buon") + ")");
+                fr.B("FARM lái buôn trong map " + gu2.w() + ": id " + n2 + " (id nhớ theo tên: " + fO.h("lai.buon") + ")");
                 return n2;
             }
             if (System.currentTimeMillis() >= l2 || !this.T()) {
-                fr.B("FARM kh\u00f4ng th\u1ea5y l\u00e1i bu\u00f4n trong map " + gu2.w() + " sau " + aD / 1000L + " s, b\u1ecf vi\u1ec7c \u1edf l\u00e1i bu\u00f4n l\u01b0\u1ee3t n\u00e0y (id nh\u1edb theo t\u00ean: " + fO.h("lai.buon") + ")");
+                fr.B("FARM không thấy lái buôn trong map " + gu2.w() + " sau " + aD / 1000L + " s, bỏ việc ở lái buôn lượt này (id nhớ theo tên: " + fO.h("lai.buon") + ")");
                 return -1;
             }
             fU.f(200L);
@@ -891,7 +891,7 @@ extends fh {
             return false;
         }
         if (System.currentTimeMillis() >= this.ay) {
-            fr.B("FARM ch\u1edd g\u00f3i h\u1ebft gi\u1edd \u1edf b\u01b0\u1edbc " + this.var_int_cU + "/" + this.jO);
+            fr.B("FARM chờ gói hết giờ ở bước " + this.var_int_cU + "/" + this.jO);
             this.ky += 1;
             this.aC += System.currentTimeMillis() - this.aA;
             this.k = null;
@@ -987,7 +987,7 @@ extends fh {
                 if (!this.cX) {
                     this.void_b(gu2, this.kK);
                 } else {
-                    fL.J("L\u1ed7i ho\u00e0n th\u00e0nh m\u00f3n \u0103n!");
+                    fL.J("Lỗi hoàn thành món ăn!");
                 }
                 gu2.fi();
                 return;
@@ -1145,7 +1145,7 @@ extends fh {
         Integer n2;
         if (!this.aY.contains(n2 = Integer.valueOf(gt2.kQ))) {
             this.aY.addElement(n2);
-            fr.B("FARM nhi\u1ec7m v\u1ee5 v\u1eadt nu\u00f4i: b\u00e1n con " + gt2.kQ + " (lo\u00e0i " + gt2.kR + ") v\u00ec " + string);
+            fr.B("FARM nhiệm vụ vật nuôi: bán con " + gt2.kQ + " (loài " + gt2.kR + ") vì " + string);
         }
     }
 
@@ -1350,24 +1350,24 @@ extends fh {
         while (cP && this.kI >= 0 && !gr.boolean_a(r, gu2.y()) && this.T()) {
             int n2 = bl2 ? 1 : 0;
             if (n2 != 0) {
-                fL.J("Nhi\u1ec7m v\u1ee5 \u1ea5p tr\u1ee9ng r\u1ed3ng");
+                fL.J("Nhiệm vụ ấp trứng rồng");
             }
             if (!this.boolean_b(gu2)) {
                 return;
             }
-            int[] nArray = this.d("R\u1ed3ng Ng\u0169 H\u00e0nh");
+            int[] nArray = this.d("Rồng Ngũ Hành");
             if (nArray == null) {
                 return;
             }
             fU.f(100L);
-            if (!this.d(nArray) || (nArray = this.d("Ch\u1ee9c n\u0103ng \u1ea5p r\u1ed3ng")) == null) {
+            if (!this.d(nArray) || (nArray = this.d("Chức năng ấp rồng")) == null) {
                 return;
             }
             fU.f(100L);
             if (!this.d(nArray)) {
                 return;
             }
-            nArray = this.d("Nh\u1eadn \u0111i\u1ec3m \u1ea5p tr\u1ee9ng");
+            nArray = this.d("Nhận điểm ấp trứng");
             if (nArray != null) {
                 gH.dR();
                 if (this.a(nArray, 10000L)) {
@@ -1379,7 +1379,7 @@ extends fh {
                 gH.dR();
                 return;
             }
-            nArray = this.d("L\u00e0m nhi\u1ec7m v\u1ee5 \u1ea5p tr\u1ee9ng");
+            nArray = this.d("Làm nhiệm vụ ấp trứng");
             gH.dR();
             if (nArray == null) {
                 gr.void_a(r, gu2.y());
@@ -1433,7 +1433,7 @@ extends fh {
 
     static String a(int n2, long l2, int n3, long l3, int n4) {
         String string = n2 >= 0 && n2 < af.length ? af[n2] : String.valueOf(n2);
-        return "FARM \u0111o " + string + ": " + l2 + " ms, ch\u1edd g\u00f3i " + n3 + " l\u1ea7n + h\u1ebft gi\u1edd " + n4 + " l\u1ea7n = " + l3 + " ms";
+        return "FARM đo " + string + ": " + l2 + " ms, chờ gói " + n3 + " lần + hết giờ " + n4 + " lần = " + l3 + " ms";
     }
 
     public static gr a(boolean bl2) {
@@ -1467,7 +1467,7 @@ extends fh {
 
     int int_a(gu gu2) {
         int n2 = gr.a(gu2, this.fX, this.O);
-        String string = "FARM nhi\u1ec7m v\u1ee5 c\u00e2y d\u1ef1 ph\u00f2ng \"" + this.fX + "\" -> id " + n2 + (n2 >= 0 && n2 < this.O.length ? " (n\u00f4ng s\u1ea3n " + this.O[n2] + ")" : "");
+        String string = "FARM nhiệm vụ cây dự phòng \"" + this.fX + "\" -> id " + n2 + (n2 >= 0 && n2 < this.O.length ? " (nông sản " + this.O[n2] + ")" : "");
         if (!string.equals(this.fY)) {
             this.fY = string;
             fr.B(string);
@@ -1494,13 +1494,13 @@ extends fh {
     void void_a(gu gu2, int n2) {
         this.ba.removeAllElements();
         this.kz = 0;
-        fr.B("FARM nhi\u1ec7m v\u1ee5 b\u1ea3ng thu " + this.s + " th\u1ee9 t\u1ef1 " + this.aZ + " | b\u1ea3ng tr\u1ed3ng " + this.t + " | m\u00f3n " + this.u);
+        fr.B("FARM nhiệm vụ bảng thu " + this.s + " thứ tự " + this.aZ + " | bảng trồng " + this.t + " | món " + this.u);
         if (this.t.isEmpty()) {
             Hashtable hashtable = gI.java_util_Hashtable_a(gu2, this.u);
             if (!this.aZ.isEmpty() || !hashtable.isEmpty()) {
                 this.ba = gI.a(gu2, this.b, hashtable, this.aZ, this.s, this.int_a(gu2));
                 this.kz = gI.ll;
-                fr.B("FARM nhi\u1ec7m v\u1ee5 chia " + this.kz + " \u00f4 cho c\u00e2y nhi\u1ec7m v\u1ee5 / " + n2 + " \u00f4");
+                fr.B("FARM nhiệm vụ chia " + this.kz + " ô cho cây nhiệm vụ / " + n2 + " ô");
             }
             return;
         }
@@ -1509,7 +1509,7 @@ extends fh {
             String string = (String)enumeration.nextElement();
             int n3 = gu2.o(string);
             int n4 = (Integer)this.t.get(string);
-            fr.B("FARM nhi\u1ec7m v\u1ee5 tr\u1ed3ng " + string + " -> id " + n3 + " c\u00f2n " + n4);
+            fr.B("FARM nhiệm vụ trồng " + string + " -> id " + n3 + " còn " + n4);
             for (int i2 = 0; n3 != -1 && i2 < n4 && this.ba.size() < n2; ++i2) {
                 this.ba.addElement(n3);
             }
@@ -1634,7 +1634,7 @@ extends fh {
                     return;
                 }
                 if (this.a(180000L)) {
-                    fr.B("FARM 3 ph\u00fat kh\u00f4ng ti\u1ebfn tri\u1ec3n \u1edf b\u01b0\u1edbc " + this.var_int_cU);
+                    fr.B("FARM 3 phút không tiến triển ở bước " + this.var_int_cU);
                     gr.eH();
                     return;
                 }
@@ -1684,7 +1684,7 @@ extends fh {
 
     void r(gu gu2) {
         if (gu2.w() == 24) {
-            fL.J("H\u00e3y ch\u1edd \u0111\u1ebfn khi farm xong");
+            fL.J("Hãy chờ đến khi farm xong");
             this.bn(21);
             return;
         }
@@ -1708,7 +1708,7 @@ extends fh {
             if (!(gu2.S() != gu2.y() || this.v.isEmpty() && this.w.isEmpty())) {
                 int n2;
                 gt[] gtArray = gu2.gt_arr_a();
-                fr.B("FARM nhi\u1ec7m v\u1ee5 v\u1eadt nu\u00f4i: b\u1ea3ng mua " + this.v + " | b\u1ea3ng cho \u0103n " + this.w + " | \u0111ang nu\u00f4i " + gtArray.length + " con");
+                fr.B("FARM nhiệm vụ vật nuôi: bảng mua " + this.v + " | bảng cho ăn " + this.w + " | đang nuôi " + gtArray.length + " con");
                 if (!this.v.isEmpty()) {
                     int n3;
                     int n4;
@@ -1735,21 +1735,21 @@ extends fh {
                     }
                     int n8 = Math.max(0, n4 - n5);
                     n3 = Math.max(0, n6 - n2);
-                    fr.B("FARM nhi\u1ec7m v\u1ee5 v\u1eadt nu\u00f4i: chu\u1ed3ng tr\u1ed1ng " + n5 + " c\u1ea7n " + n4 + ", ao tr\u1ed1ng " + n2 + " c\u1ea7n " + n6);
+                    fr.B("FARM nhiệm vụ vật nuôi: chuồng trống " + n5 + " cần " + n4 + ", ao trống " + n2 + " cần " + n6);
                     gt[] gtArray2 = gr.a(gtArray);
                     for (int i2 = 0; i2 < gtArray2.length && (n8 > 0 || n3 > 0); ++i2) {
                         if (gu2.x(gtArray2[i2].kR) == 4) {
                             if (n3 <= 0) continue;
-                            this.a(gtArray2[i2], "ao thi\u1ebfu ch\u1ed7 cho v\u1eadt nu\u00f4i nhi\u1ec7m v\u1ee5");
+                            this.a(gtArray2[i2], "ao thiếu chỗ cho vật nuôi nhiệm vụ");
                             --n3;
                             continue;
                         }
                         if (n8 <= 0) continue;
-                        this.a(gtArray2[i2], "chu\u1ed3ng thi\u1ebfu ch\u1ed7 cho v\u1eadt nu\u00f4i nhi\u1ec7m v\u1ee5");
+                        this.a(gtArray2[i2], "chuồng thiếu chỗ cho vật nuôi nhiệm vụ");
                         n8 -= gr.G(gtArray2[i2].kR);
                     }
                     if (n8 > 0 || n3 > 0) {
-                        fr.B("FARM nhi\u1ec7m v\u1ee5 v\u1eadt nu\u00f4i: v\u1eabn thi\u1ebfu ch\u1ed7 (chu\u1ed3ng " + n8 + ", ao " + n3 + ") v\u00ec kh\u00f4ng b\u00e1n b\u00f2/d\u00ea, v\u1eabn th\u1eed mua");
+                        fr.B("FARM nhiệm vụ vật nuôi: vẫn thiếu chỗ (chuồng " + n8 + ", ao " + n3 + ") vì không bán bò/dê, vẫn thử mua");
                     }
                     gr gr2 = this;
                     gr2.void_a(gr2.v);
@@ -1758,7 +1758,7 @@ extends fh {
                     gt[] gtArray3 = gr.a(gtArray);
                     for (n2 = 0; n2 < gtArray3.length; ++n2) {
                         if (this.w.containsKey(new Integer(gtArray3[n2].kR))) continue;
-                        this.a(gtArray3[n2], "kh\u00e1c lo\u00e0i nhi\u1ec7m v\u1ee5 c\u1ea7n thu s\u1ea3n ph\u1ea9m");
+                        this.a(gtArray3[n2], "khác loài nhiệm vụ cần thu sản phẩm");
                     }
                     gr gr3 = this;
                     gr3.void_a(gr3.w);
@@ -1885,7 +1885,7 @@ extends fh {
                 int n2 = gr.E(gt2.kR);
                 if (gt2.b && n2 != -1) {
                     gu2.aj(gt2.kQ, n2);
-                    fL.J("No b\u1ee5ng");
+                    fL.J("No bụng");
                     this.a(gw.n, 5000L, 500L);
                     return;
                 }
@@ -1894,7 +1894,7 @@ extends fh {
                 this.jO = 2;
                 if (gt2.di) {
                     gu2.aj(gt2.kQ, 121);
-                    fL.J("kh\u1ecfi ti\u00eau ch\u1ea3y");
+                    fL.J("khỏi tiêu chảy");
                     this.a(gw.n, 15000L, 500L);
                     return;
                 }
@@ -1903,7 +1903,7 @@ extends fh {
                 this.jO = 3;
                 if (gt2.dj) {
                     gu2.aj(gt2.kQ, 120);
-                    fL.J("kh\u1ecfi c\u00fam");
+                    fL.J("khỏi cúm");
                     this.a(gw.n, 15000L, 500L);
                     return;
                 }
@@ -2096,7 +2096,7 @@ extends fh {
             Integer n3 = (Integer)this.s.get(string);
             if (n3 == null || n3 <= 0) continue;
             int n4 = gu2.o(string);
-            fr.B("FARM nhi\u1ec7m v\u1ee5 thu " + string + " -> id " + n4 + " c\u00f2n " + n3);
+            fr.B("FARM nhiệm vụ thu " + string + " -> id " + n4 + " còn " + n3);
             if (n4 == -1) continue;
             return n4;
         }
@@ -2152,7 +2152,7 @@ extends fh {
     }
 
     void M(gu gu2) {
-        fr.B("FARM k\u1ebft th\u00fac, connected=" + gu2.boolean_V() + " g\u1ecdi b\u1edfi auto kh\u00e1c=" + this.cT);
+        fr.B("FARM kết thúc, connected=" + gu2.boolean_V() + " gọi bởi auto khác=" + this.cT);
         if (gu2.boolean_V()) {
             gH.dn = false;
             if (gu2.S() == gu2.y()) {
@@ -2173,8 +2173,8 @@ extends fh {
                 return;
             }
             fi.eL();
-            fL.K("\u0110\u00e3 ch\u0103m s\u00f3c xong!");
-            fL.J("\u0110\u00e3 xong vi\u1ec7c");
+            fL.K("Đã chăm sóc xong!");
+            fL.J("Đã xong việc");
         }
     }
 
@@ -2298,7 +2298,7 @@ extends fh {
                 this.void_a(gu2, this.b.length);
                 int[] objArr = gI.a(this.b, this.ba, this.kz, hashtable);
                 for (n2 = 0; n2 < objArr.length; ++n2) {
-                    fr.B("FARM nhi\u1ec7m v\u1ee5 cu\u1ed1c \u00f4 " + (int)objArr[n2] + " (c\u00e2y " + this.b[objArr[n2]].bh + " kh\u00f4ng c\u1ea7n)");
+                    fr.B("FARM nhiệm vụ cuốc ô " + (int)objArr[n2] + " (cây " + this.b[objArr[n2]].bh + " không cần)");
                     gu2.br((int)objArr[n2]);
                     blArray[objArr[n2]] = true;
                 }
@@ -2331,7 +2331,7 @@ extends fh {
     void void_b(gu gu2, int n2) {
         int n3;
         if (this.Z() && (n3 = gI.int_a(gu2, this.u)) != -1) {
-            fr.B("FARM nhi\u1ec7m v\u1ee5 n\u1ea5u m\u00f3n ".concat(String.valueOf(n3)));
+            fr.B("FARM nhiệm vụ nấu món ".concat(String.valueOf(n3)));
             gu2.bo(n3);
             return;
         }
@@ -2352,21 +2352,21 @@ extends fh {
             gu2.bo(n2);
             return;
         }
-        fL.J("Thi\u1ebfu nguy\u00ean li\u1ec7u n\u1ea5u \u0103n!");
+        fL.J("Thiếu nguyên liệu nấu ăn!");
     }
 
     void w(gu gu2) {
         this.cV = true;
         if (this.boolean_b(gu2)) {
-            int[] nArray = this.d("Mua N\u00f4ng Ph\u1ea9m");
-            int[] nArray2 = this.d("L\u00e1i bu\u00f4n h\u1ed7 tr\u1ee3");
+            int[] nArray = this.d("Mua Nông Phẩm");
+            int[] nArray2 = this.d("Lái buôn hỗ trợ");
             if (nArray2 != null) {
                 fU.f(100L);
                 gH.Z = null;
                 this.d(nArray2);
                 int n2 = gw.s.H();
                 if (gH.Z != null) {
-                    fr.B("FARM \u0111\u1ed3ng \u00fd thu\u00ea l\u00e1i bu\u00f4n: h\u1ed9p " + gH.Z[0] + " n\u00fat " + gH.Z[2] + " (g\u00f3i -77)");
+                    fr.B("FARM đồng ý thuê lái buôn: hộp " + gH.Z[0] + " nút " + gH.Z[2] + " (gói -77)");
                     gH.f(gH.Z);
                 } else {
                     gu2.n(27, 0, 0);
@@ -2422,14 +2422,14 @@ extends fh {
     }
 
     void u(gu gu2) {
-        fr.B("FARM b\u00e1o danh: b\u1eadt=" + cJ + " \u0111\u00e3 ghi s\u1ed5 h\u00f4m nay=" + gr.boolean_a(o, gu2.y()) + " NPC l\u00e1i bu\u00f4n=" + this.kI);
+        fr.B("FARM báo danh: bật=" + cJ + " đã ghi sổ hôm nay=" + gr.boolean_a(o, gu2.y()) + " NPC lái buôn=" + this.kI);
         if (cJ && this.kI >= 0 && !gr.boolean_a(o, gu2.y())) {
             int[] nArray;
-            fL.J("B\u00e1o danh h\u00e0ng ng\u00e0y");
-            if (this.boolean_b(gu2) && (nArray = this.d("B\u00e1o danh h\u00e0ng ng\u00e0y")) != null) {
+            fL.J("Báo danh hàng ngày");
+            if (this.boolean_b(gu2) && (nArray = this.d("Báo danh hàng ngày")) != null) {
                 fU.f(100L);
                 if (this.d(nArray)) {
-                    nArray = this.d("B\u00e1o danh h\u00e0ng ng\u00e0y");
+                    nArray = this.d("Báo danh hàng ngày");
                     gH.dR();
                     if (nArray != null && this.a(nArray, 10000L)) {
                         gr.b(o, gu2.y());
@@ -2453,14 +2453,14 @@ extends fh {
     void x(gu gu2) {
         int n2;
         if ((n2 = gu2.w()) == 24 && gu2.ab() && gu2.S() == gu2.y()) {
-            fL.J("H\u00e3y ch\u1edd \u0111\u1ebfn khi farm xong");
+            fL.J("Hãy chờ đến khi farm xong");
             gr gr2 = this;
             gr2.bn(gr2.Q() == 0 ? 21 : 5);
             return;
         }
         if (n2 == 25) {
             if (gu2.ab() && gu2.S() == gu2.y()) {
-                fr.B("FARM m\u1edf l\u1ea1i n\u00f4ng tr\u1ea1i c\u1ee7a m\u00ecnh t\u1ea1i m\u00e1y");
+                fr.B("FARM mở lại nông trại của mình tại máy");
                 gu2.gD();
             } else {
                 gu2.gC();

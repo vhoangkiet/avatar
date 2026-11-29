@@ -24,21 +24,21 @@ extends Form
 implements CommandListener {
     private final Command A;
     private final ChoiceGroup x;
-    private final TextField L = new TextField("T.gian chuy\u1ec3n map (ms):", String.valueOf(gX.aN), 5, 2);
+    private final TextField L = new TextField("T.gian chuyển map (ms):", String.valueOf(gX.aN), 5, 2);
     public hb() {
-        super("C\u00e0i \u0111\u1eb7t Auto Ai C\u1eadp");
+        super("Cài đặt Auto Ai Cập");
         String[] stringArray = new String[2];
-        stringArray[0] = "Nh\u1eadn \u0111\u1ed3 Pharaoh";
-        stringArray[1] = "B\u1ecf \u0111\u1ed3 Pharaoh";
-        this.x = new ChoiceGroup("C\u00f3 nh\u1eadn qu\u00e0 kh\u00f4ng?", 1, stringArray, null);
-        this.A = new Command("L\u01b0u", 4, 0);
+        stringArray[0] = "Nhận đồ Pharaoh";
+        stringArray[1] = "Bỏ đồ Pharaoh";
+        this.x = new ChoiceGroup("Có nhận quà không?", 1, stringArray, null);
+        this.A = new Command("Lưu", 4, 0);
         hb hb2 = this;
         hb2.append((Item)hb2.L);
         hb hb3 = this;
         hb3.append((Item)hb3.x);
         hb hb4 = this;
         hb4.addCommand(hb4.A);
-        this.addCommand(new Command("H\u1ee7y", 7, 0));
+        this.addCommand(new Command("Hủy", 7, 0));
         hb hb5 = this;
         hb5.setCommandListener(hb5);
         this.x.setSelectedIndex(gX.dK ? 1 : 0, true);
@@ -55,7 +55,7 @@ implements CommandListener {
             }
             catch (NumberFormatException numberFormatException) {}
             gX.ex();
-            fL.K("\u0110\u00e3 l\u01b0u c\u00e0i \u0111\u1eb7t!");
+            fL.K("Đã lưu cài đặt!");
         }
         fM.fJ();
     }

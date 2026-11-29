@@ -35,7 +35,7 @@ public final class gm {
     public static void aa(String string) {
         String string2 = gm.u();
         boolean bl2 = fK.e("EventSettings_".concat(String.valueOf(string)), string2);
-        fr.B("CAIDAT l\u01b0u Auto s\u1ef1 ki\u1ec7n c\u1ee7a \"" + string + "\" v\u00e0o kho " + fK.h("EventSettings_".concat(String.valueOf(string))) + (bl2 ? ": xong " : ": L\u1ed6I ") + string2);
+        fr.B("CAIDAT lưu Auto sự kiện của \"" + string + "\" vào kho " + fK.h("EventSettings_".concat(String.valueOf(string))) + (bl2 ? ": xong " : ": LỖI ") + string2);
     }
 
     public static void h() {
@@ -132,7 +132,7 @@ public final class gm {
     public static void U(String string) {
         gm.h();
         String string2 = fK.i("EventSettings_".concat(String.valueOf(string)));
-        fr.B("CAIDAT n\u1ea1p Auto s\u1ef1 ki\u1ec7n c\u1ee7a \"" + string + "\" t\u1eeb kho " + fK.h("EventSettings_".concat(String.valueOf(string))) + (string2 == null ? ": ch\u01b0a c\u00f3, d\u00f9ng m\u1eb7c \u0111\u1ecbnh" : ": ".concat(String.valueOf(string2))));
+        fr.B("CAIDAT nạp Auto sự kiện của \"" + string + "\" từ kho " + fK.h("EventSettings_".concat(String.valueOf(string))) + (string2 == null ? ": chưa có, dùng mặc định" : ": ".concat(String.valueOf(string2))));
         gm.Z(string2);
     }
 

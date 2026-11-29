@@ -26,7 +26,7 @@ public abstract class fh {
     }
 
     protected static void eH() {
-        fr.B("RESTART: tho\u00e1t map, \u0111\u0103ng xu\u1ea5t, 16 s sau v\u00e0o l\u1ea1i (" + fi.b() + ")");
+        fr.B("RESTART: thoát map, đăng xuất, 16 s sau vào lại (" + fi.b() + ")");
         dp.a().cE();
         fJ.eA();
         fQ.d(16000L);
@@ -40,13 +40,13 @@ public abstract class fh {
     }
 
     protected boolean boolean_b(String string) {
-        if (!(string.startsWith("Khu v\u1ef1c \u0111\u00e3 \u0111\u1ea7y") || string.startsWith("\u0110i ch\u1ea7m ch\u1eadm th\u00f4i ch\u1ee9 b\u1ea1n") || string.startsWith("B\u1ea1n \u0111\u00e3 \u1edf khu v\u1ef1c n\u00e0y"))) {
-            if (!fQ.bT && !fQ.cq && !fJ.L() && string.startsWith("Th\u00e0nh ph\u1ed1 t\u1ea1m d\u1eebng \u0111\u1ec3 b\u1ea3o tr\u00ec")) {
+        if (!(string.startsWith("Khu vực đã đầy") || string.startsWith("Đi chầm chậm thôi chứ bạn") || string.startsWith("Bạn đã ở khu vực này"))) {
+            if (!fQ.bT && !fQ.cq && !fJ.L() && string.startsWith("Thành phố tạm dừng để bảo trì")) {
                 fJ.eA();
                 fQ.d(900000L);
                 return true;
             }
-            if (fQ.bT && string.startsWith("L\u1ed7i \u0111\u1ecdc d\u1eef li\u1ec7u")) {
+            if (fQ.bT && string.startsWith("Lỗi đọc dữ liệu")) {
                 fJ.eA();
                 fQ.cq = false;
             }
@@ -114,7 +114,7 @@ public abstract class fh {
     }
 
     protected static void eI() {
-        fr.B("RESTART: \u0111\u0103ng xu\u1ea5t, 16 s sau v\u00e0o l\u1ea1i (" + fi.b() + ")");
+        fr.B("RESTART: đăng xuất, 16 s sau vào lại (" + fi.b() + ")");
         fJ.eA();
         fQ.d(16000L);
     }

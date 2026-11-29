@@ -99,7 +99,7 @@ extends fh {
             return;
         }
         if (this.a(300000L)) {
-            fr.B("KC 5 ph\u00fat kh\u00f4ng c\u00f3 ti\u1ebfn tri\u1ec3n");
+            fr.B("KC 5 phút không có tiến triển");
             hk.eI();
             return;
         }
@@ -127,7 +127,7 @@ extends fh {
     protected void void_a(Graphics graphics, int n2) {
         if (ds) {
             int n3 = (int)((this.be - System.currentTimeMillis()) / 1000L);
-            fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin ch\u1edd..."), n2);
+            fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin chờ..."), n2);
         }
     }
 
@@ -146,7 +146,7 @@ extends fh {
             hk2.var_java_util_Vector_bf.addElement(hn.a(n2, n3));
             hk2.eo = false;
             hk2.iu = 3;
-            fr.B("KC game \u0111\u1ed5i ng\u01b0\u1ee3c n\u01b0\u1edbc " + n2 + "->" + n3 + " (kh\u00f4ng \u0103n), ch\u1ecdn n\u01b0\u1edbc kh\u00e1c");
+            fr.B("KC game đổi ngược nước " + n2 + "->" + n3 + " (không ăn), chọn nước khác");
         }
     }
 
@@ -158,7 +158,7 @@ extends fh {
     }
 
     private void it() {
-        fr.B("KC t\u1edbi h\u1eb9n gi\u1edd c\u1ee7a Nhi\u1ec7m v\u1ee5: r\u1eddi b\u00e0n, tho\u00e1t casino, v\u1ec1 h\u1ecfi l\u1ea1i NPC");
+        fr.B("KC tới hẹn giờ của Nhiệm vụ: rời bàn, thoát casino, về hỏi lại NPC");
         this.eq = false;
         fv fv2 = fv.a;
         if (fv2.w() != 23) {
@@ -199,7 +199,7 @@ extends fh {
         int n3 = fH.a.H();
         fH.a.b(n3, bj);
         if (n2 == 1 ? hp.a.az() : hp.a.aA()) {
-            fr.B("KC Ch\u01a1i ngay");
+            fr.B("KC Chơi ngay");
             hp.a.aJ();
         }
     }
@@ -238,7 +238,7 @@ extends fh {
             if (n2 % 10 > 7) {
                 return "";
             }
-            return "R\u01b0\u01a1ng \u0111\u1ed3 \u0111\u00e3 \u0111\u1ea7y!";
+            return "Rương đồ đã đầy!";
         }
         return "KCX: +" + lU + " NHB: +" + lV;
     }
@@ -246,7 +246,7 @@ extends fh {
     static void hH() {
         hq.b var0;
         if ((var0 = hq.var_fk$4_a) == null) {
-            fL.J("Ch\u01b0a n\u1ed1i Auto Farm, kh\u00f4ng th\u1ec3 t\u1ef1 v\u1ec1 ch\u0103m farm!");
+            fL.J("Chưa nối Auto Farm, không thể tự về chăm farm!");
             return;
         }
         fh fh2 = var0.a(false);
@@ -257,8 +257,8 @@ extends fh {
 
     public static void P(Graphics graphics) {
         if (!fz.cc) {
-            fd.var_fc_b.a(graphics, "Ph\u00f2ng: " + s.T, fd.var_int_C - 2, 16, 1);
-            fd.var_fc_b.a(graphics, "B\u00e0n: " + s.O, fd.var_int_C - 2, 30, 1);
+            fd.var_fc_b.a(graphics, "Phòng: " + s.T, fd.var_int_C - 2, 16, 1);
+            fd.var_fc_b.a(graphics, "Bàn: " + s.O, fd.var_int_C - 2, 30, 1);
         }
     }
 
@@ -278,7 +278,7 @@ extends fh {
     private void iw() {
         this.iy();
         if (ei && this.dF) {
-            fr.B("KC r\u01b0\u01a1ng \u0111\u1ea7y: r\u1eddi b\u00e0n \u0111i b\u00e1n");
+            fr.B("KC rương đầy: rời bàn đi bán");
             hk.iz();
             this.dF = false;
             this.iu = 0;
@@ -296,7 +296,7 @@ extends fh {
                 this.iu = 0;
                 this.eG();
                 if (this.l(0L)) break;
-                fr.B(n2 == 1 ? "KC b\u1ea5m B\u1eaft \u0111\u1ea7u" : "KC b\u1ea5m S\u1eb5n s\u00e0ng");
+                fr.B(n2 == 1 ? "KC bấm Bắt đầu" : "KC bấm Sẵn sàng");
                 if (n2 == 1) {
                     hp.a.iN();
                 } else {
@@ -309,7 +309,7 @@ extends fh {
             }
             case 3: {
                 if (!hp.a.y()) {
-                    fr.B("KC kh\u00f4ng c\u00f2n l\u01b0\u1ee3t c\u1ee7a m\u00ecnh, th\u00f4i ch\u1ecdn n\u01b0\u1edbc");
+                    fr.B("KC không còn lượt của mình, thôi chọn nước");
                     this.b = null;
                     this.lW = 0;
                     this.iu = 0;
@@ -318,7 +318,7 @@ extends fh {
                 if (!hp.a.aD()) {
                     if (!this.ep) {
                         this.ep = true;
-                        fr.B("KC t\u1edbi l\u01b0\u1ee3t nh\u01b0ng l\u01b0\u1edbi c\u00f2n ch\u1ea1y hi\u1ec7u \u1ee9ng: ch\u1edd \u0111\u1ee9ng y\u00ean r\u1ed3i m\u1edbi ch\u1ecdn n\u01b0\u1edbc");
+                        fr.B("KC tới lượt nhưng lưới còn chạy hiệu ứng: chờ đứng yên rồi mới chọn nước");
                     }
                     fU.f(bg);
                     return;
@@ -331,17 +331,17 @@ extends fh {
                 dZ[][] dZArray = this.b;
                 int[] nArray = this.b == null ? null : hn.a(hp.a.a(dZArray), (int)ca, this.var_java_util_Vector_bf);
                 if ((hn.e(nArray) && hp.a.A(nArray[0], nArray[1]) ? 1 : 0) != 0) {
-                    fr.B("KC \u0111i " + nArray[0] + "->" + nArray[1]);
+                    fr.B("KC đi " + nArray[0] + "->" + nArray[1]);
                     this.lW = 0;
                     this.iu = 0;
                 } else if (hn.e(nArray) && (this.lW += 1) <= 3) {
-                    fr.B("KC game ch\u01b0a nh\u1eadn n\u01b0\u1edbc " + nArray[0] + "->" + nArray[1] + ", th\u1eed l\u1ea1i " + this.lW);
+                    fr.B("KC game chưa nhận nước " + nArray[0] + "->" + nArray[1] + ", thử lại " + this.lW);
                     this.eo = true;
                 } else if (dZArray != null && (this.lW += 1) <= 3) {
                     this.eo = true;
-                    fr.B("KC ch\u01b0a th\u1ea5y n\u01b0\u1edbc, th\u1eed l\u1ea1i " + this.lW);
+                    fr.B("KC chưa thấy nước, thử lại " + this.lW);
                 } else {
-                    fr.B("KC b\u1ecf l\u01b0\u1ee3t: l\u01b0\u1edbi \u0111\u00e3 \u0111\u1ee9ng y\u00ean m\u00e0 kh\u00f4ng c\u00f3 n\u01b0\u1edbc \u0103n (demo2 Class_rs.Class_by c\u0169ng b\u1ecf)");
+                    fr.B("KC bỏ lượt: lưới đã đứng yên mà không có nước ăn (demo2 Class_rs.Class_by cũng bỏ)");
                     hp.a.iT();
                     this.b = null;
                     this.lW = 0;
@@ -353,7 +353,7 @@ extends fh {
             case 4: {
                 this.iu = 0;
                 this.eG();
-                fr.B("KC h\u1ebft v\u00e1n");
+                fr.B("KC hết ván");
                 hp.a.aE();
                 if (this.l(0L)) break;
                 this.bc = l2;
@@ -365,7 +365,7 @@ extends fh {
                 this.iu = 0;
                 this.bi = 0L;
                 this.eG();
-                fr.B("KC c\u00f3 ng\u01b0\u1eddi r\u1eddi b\u00e0n: r\u1eddi b\u00e0n");
+                fr.B("KC có người rời bàn: rời bàn");
                 hp.a.aN();
                 return;
             }
@@ -382,7 +382,7 @@ extends fh {
                 }
                 if (this.bi == 0L || l2 < this.bi) break;
                 this.bi = 0L;
-                fr.B("KC h\u1ebft v\u00e1n 12 gi\u00e2y ch\u01b0a c\u00f3 v\u00e1n m\u1edbi: r\u1eddi b\u00e0n");
+                fr.B("KC hết ván 12 giây chưa có ván mới: rời bàn");
                 this.ix();
             }
         }
@@ -412,7 +412,7 @@ extends fh {
             this.iu = 6;
             return true;
         }
-        if (string.equals("M\u00e3 pin kh\u00f4ng ch\u00ednh x\u00e1c")) {
+        if (string.equals("Mã pin không chính xác")) {
             fl.eV();
             fH.d.fR();
             return true;
@@ -452,7 +452,7 @@ extends fh {
         int n2;
         if ((n2 = this.eq && ds && System.currentTimeMillis() > this.be ? 1 : 0) != 0 && !this.er && hp.a.J()) {
             this.er = true;
-            fr.B("KC t\u1edbi h\u1eb9n c\u1ee7a Nhi\u1ec7m v\u1ee5, \u0111ang ng\u1ed3i b\u00e0n: ch\u1edd h\u1ebft v\u00e1n m\u1edbi r\u1eddi");
+            fr.B("KC tới hẹn của Nhiệm vụ, đang ngồi bàn: chờ hết ván mới rời");
         }
         return n2 != 0;
     }
@@ -468,7 +468,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto kim c\u01b0\u01a1ng";
+        return "Auto kim cương";
     }
 
     private static void iz() {
@@ -483,12 +483,12 @@ extends fh {
             fv fv2 = fv.a;
             int n2 = fv2.w();
             if (fv2.H()) {
-                fr.B("KC \u0111\u00f3ng m\u00e0n tin nh\u1eafn");
+                fr.B("KC đóng màn tin nhắn");
                 fv2.fj();
                 return;
             }
             if (fv2.G()) {
-                fr.B("KC \u0111\u00f3ng r\u01b0\u01a1ng \u0111\u1ed3 / c\u1eeda h\u00e0ng");
+                fr.B("KC đóng rương đồ / cửa hàng");
                 fv2.fi();
                 return;
             }
@@ -503,7 +503,7 @@ extends fh {
                         return;
                     }
                     if (hp.a.aC()) {
-                        fr.B("KC s\u1ea3nh casino: ch\u1ecdn kim c\u01b0\u01a1ng");
+                        fr.B("KC sảnh casino: chọn kim cương");
                         int n3 = fH.a.H();
                         hp.a.iR();
                         if (fH.a.b(n3, 15000L)) {
@@ -512,16 +512,16 @@ extends fh {
                         return;
                     }
                     if (n2 != -1 && !fE.boolean_n(n2)) {
-                        fr.B("KC m\u00e0n l\u1ea1 \u1edf map " + n2 + ": v\u1ec1 m\u00e0n ch\u1ecdn khu");
+                        fr.B("KC màn lạ ở map " + n2 + ": về màn chọn khu");
                         fv2.fc();
                         fU.f(1000L);
                         return;
                     }
-                    fr.B("KC m\u00e0n l\u1ea1 " + fd.var_dF_e + " map " + n2);
+                    fr.B("KC màn lạ " + fd.var_dF_e + " map " + n2);
                     hk.eH();
                     return;
                 }
-                fr.B("KC \u0111ang \u1edf farm/map " + n2 + ": v\u1ec1 m\u00e0n ch\u1ecdn khu");
+                fr.B("KC đang ở farm/map " + n2 + ": về màn chọn khu");
                 fv2.fc();
                 fU.f(1000L);
                 return;
@@ -532,7 +532,7 @@ extends fh {
             }
             if (ds && l3 > this.be) {
                 this.be = l3 + this.bd;
-                fr.B("KC t\u1edbi gi\u1edd v\u1ec1 farm");
+                fr.B("KC tới giờ về farm");
                 hk.hH();
                 return;
             }
@@ -543,7 +543,7 @@ extends fh {
             }
             this.var_fl_a = null;
             int n4 = fH.a.H();
-            fr.B("KC xin v\u00e0o khu kim c\u01b0\u01a1ng (map " + n2 + ")");
+            fr.B("KC xin vào khu kim cương (map " + n2 + ")");
             hp.a.iS();
             if (fH.a.b(n4, 90000L)) {
                 this.v();
@@ -602,12 +602,12 @@ extends fh {
     @Override
     protected void j(String string, String string2) {
         if ("admin".equals(string)) {
-            if (string2.startsWith("R\u01b0\u01a1ng c\u1ee7a b\u1ea1n \u0111\u00e3 \u0111\u1ea7y")) {
+            if (string2.startsWith("Rương của bạn đã đầy")) {
                 this.dF = true;
                 return;
             }
-            if (string2.startsWith("B\u1ea1n nh\u1eadn \u0111\u01b0\u1ee3c m\u1ed9t")) {
-                if (string2.indexOf("kim c\u01b0\u01a1ng xanh") != -1) {
+            if (string2.startsWith("Bạn nhận được một")) {
+                if (string2.indexOf("kim cương xanh") != -1) {
                     if (ej) {
                         fv.a.X(2135, 1);
                         return;
@@ -615,7 +615,7 @@ extends fh {
                     lU += 1;
                     return;
                 }
-                if (string2.indexOf("ng\u1ecdc huy\u1ec1n b\u00ed") != -1) {
+                if (string2.indexOf("ngọc huyền bí") != -1) {
                     if (ek) {
                         fv.a.X(2136, 1);
                         return;

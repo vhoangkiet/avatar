@@ -95,7 +95,7 @@ extends fh {
             if (!fv2.D() && fv2.w() == 5) {
                 if (gS.a.aj() <= 50000) {
                     fi.eL();
-                    fL.K("H\u1ebft xu r\u00f9i b\u1ea1n ey! Gi\u1eef l\u1ea1i ch\u00fat v\u1ed1n ch\u0103m farm :(");
+                    fL.K("Hết xu rùi bạn ey! Giữ lại chút vốn chăm farm :(");
                     return;
                 }
                 if (jm == -1) {
@@ -131,7 +131,7 @@ extends fh {
 
     public static void aD() {
         fi.void_a(new gQ());
-        fL.J("B\u1eadt auto t\u00e0i x\u1ec9u");
+        fL.J("Bật auto tài xỉu");
     }
 
     static void dl() {
@@ -152,7 +152,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto t\u00e0i x\u1ec9u";
+        return "Auto tài xỉu";
     }
 
     public static String a(float f2, float f3, int n2) {
@@ -167,7 +167,7 @@ extends fh {
         } else {
             n2 = 1;
         }
-        return "- Xu kh\u1edfi \u0111i\u1ec3m:  " + fd.a((int)f2) + "\n- T\u1ef7 l\u1ec7 nh\u00e2n:   x" + f3 + "\n- L\u1ea7n \u0111\u1eb7t th\u1ee9 " + n2 + ":  " + fd.a(n3) + "\n- T\u1ed5ng xu c\u01b0\u1ee3c:  " + fd.a(n4) + "\n- N\u1ebfu \u0111\u01b0\u1ee3c \u0103n:  " + fd.a((int)((double)n3 + (double)n3 * 0.95));
+        return "- Xu khởi điểm:  " + fd.a((int)f2) + "\n- Tỷ lệ nhân:   x" + f3 + "\n- Lần đặt thứ " + n2 + ":  " + fd.a(n3) + "\n- Tổng xu cược:  " + fd.a(n4) + "\n- Nếu được ăn:  " + fd.a((int)((double)n3 + (double)n3 * 0.95));
     }
 
     @Override
@@ -177,7 +177,7 @@ extends fh {
             jm = n2;
         }
         if (jN == 0) {
-            if (string.startsWith("V\u00e1n \u0111ang di\u1ec5n ra")) {
+            if (string.startsWith("Ván đang diễn ra")) {
                 jN = 2;
                 dE = false;
                 return;
@@ -186,11 +186,11 @@ extends fh {
                 jN = 1;
                 return;
             }
-        } else if (jN == 1 && string.startsWith("K\u1ebft qu\u1ea3")) {
+        } else if (jN == 1 && string.startsWith("Kết quả")) {
             dE = true;
             int n3 = string.lastIndexOf(58) + 2;
             String string2 = n3 > 0 && n3 <= string.length() ? string.substring(n3) : "";
-            if (string2.equalsIgnoreCase("X\u1ec9u")) {
+            if (string2.equalsIgnoreCase("Xỉu")) {
                 if (lx == 2) {
                     lw = 0;
                     c = a;
@@ -198,7 +198,7 @@ extends fh {
                     lw += 1;
                 }
                 lx = 2;
-            } else if (string2.equalsIgnoreCase("T\u00e0i")) {
+            } else if (string2.equalsIgnoreCase("Tài")) {
                 if (lx == 1) {
                     lw = 0;
                     c = a;

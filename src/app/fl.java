@@ -105,10 +105,10 @@ public final class fl {
         long l2 = System.currentTimeMillis();
         String string = fo.java_lang_String_a(this.A, this.ir, this.is);
         if (string == null) {
-            fl.B("kh\u00f4ng t\u1ef1 gi\u1ea3i \u0111\u01b0\u1ee3c \u1ea3nh " + this.ir + "x" + this.is);
+            fl.B("không tự giải được ảnh " + this.ir + "x" + this.is);
             return;
         }
-        fl.B("t\u1ef1 gi\u1ea3i " + string + " trong " + (System.currentTimeMillis() - l2) + " ms");
+        fl.B("tự giải " + string + " trong " + (System.currentTimeMillis() - l2) + " ms");
         long l3 = System.currentTimeMillis() - l2;
         if (l3 < 3000L) {
             fU.f(3000L - l3);
@@ -117,7 +117,7 @@ public final class fl {
         int n2 = fH.d.H();
         fv.a.b(this.fq, this.i, string);
         boolean bl2 = fH.d.b(n2, 5000L);
-        fl.B("\u0111\u00e3 g\u1eedi " + string + " sau " + (System.currentTimeMillis() - l2) + " ms, server " + (bl2 ? "c\u00f3 ph\u1ea3n h\u1ed3i" : "im 5 s"));
+        fl.B("đã gửi " + string + " sau " + (System.currentTimeMillis() - l2) + " ms, server " + (bl2 ? "có phản hồi" : "im 5 s"));
     }
 }
 

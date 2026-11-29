@@ -143,7 +143,7 @@ extends av {
 
     @Override
     public final void paint(Graphics graphics) {
-        fd.var_dq_a.a(graphics, (fd.var_int_C - this.C) / 2, (fd.id - this.aF) / 2 - (dM.bj + 3 * g.D), this.aF + dM.bj + 3 * g.D, this.C, 0, 0, dM.a().fQ, dM.a().bO, dM.bj, 1, 1, dM.a().w, dM.a().v, "L\u1ecbch s\u1eed");
+        fd.var_dq_a.a(graphics, (fd.var_int_C - this.C) / 2, (fd.id - this.aF) / 2 - (dM.bj + 3 * g.D), this.aF + dM.bj + 3 * g.D, this.C, 0, 0, dM.a().fQ, dM.a().bO, dM.bj, 1, 1, dM.a().w, dM.a().v, "Lịch sử");
         fd.N(graphics);
         graphics.translate((fd.var_int_C - this.C) / 2, (fd.id - this.aF) / 2);
         graphics.setClip(0, 5 * g.D, this.C, this.aF - 10 * g.D);

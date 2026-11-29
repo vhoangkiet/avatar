@@ -29,29 +29,29 @@ implements CommandListener {
     private final TextField ac;
     private final ChoiceGroup J;
     private final Command O;
-    private final TextField Z = new TextField("Danh s\u00e1ch c\u1ea7n t\u00ecm:", hJ.fR, 1024, 0);
+    private final TextField Z = new TextField("Danh sách cần tìm:", hJ.fR, 1024, 0);
     private final ChoiceGroup I;
     private final ChoiceGroup H;
-    private final TextField aa = new TextField("Khu b\u1eaft \u0111\u1ea7u:", String.valueOf(hJ.mo), 3, 2);
-    private final TextField ab = new TextField("Khu k\u1ebft th\u00fac:", String.valueOf(hJ.mF), 3, 2);
+    private final TextField aa = new TextField("Khu bắt đầu:", String.valueOf(hJ.mo), 3, 2);
+    private final TextField ab = new TextField("Khu kết thúc:", String.valueOf(hJ.mF), 3, 2);
     public hM() {
-        super("C\u00e0i \u0111\u1eb7t t\u00ecm IG");
+        super("Cài đặt tìm IG");
         String[] stringArray = new String[2];
-        stringArray[0] = "T\u1ea5t c\u1ea3 map TP";
-        stringArray[1] = "T\u1ef1 c\u00e0i \u0111\u1eb7t map";
-        this.H = new ChoiceGroup("C\u00e0i \u0111\u1eb7t chuy\u1ec3n map", 1, stringArray, null);
-        this.ac = new TextField("Danh s\u00e1ch ID map:", hJ.gl, 1024, 0);
+        stringArray[0] = "Tất cả map TP";
+        stringArray[1] = "Tự cài đặt map";
+        this.H = new ChoiceGroup("Cài đặt chuyển map", 1, stringArray, null);
+        this.ac = new TextField("Danh sách ID map:", hJ.gl, 1024, 0);
         String[] stringArray2 = new String[4];
-        stringArray2[0] = "B\u1ecf qua khu \u0111\u1ea7y";
-        stringArray2[1] = "T\u1ef1 \u0111i\u1ec3m danh \u1edf CV";
-        stringArray2[2] = "T\u1ef1 b\u1eadt Auto d\u00f9ng VP";
-        stringArray2[3] = "\u0110\u00e1nh NPC";
-        this.I = new ChoiceGroup("T\u00f9y ch\u1ecdn", 2, stringArray2, null);
+        stringArray2[0] = "Bỏ qua khu đầy";
+        stringArray2[1] = "Tự điểm danh ở CV";
+        stringArray2[2] = "Tự bật Auto dùng VP";
+        stringArray2[3] = "Đánh NPC";
+        this.I = new ChoiceGroup("Tùy chọn", 2, stringArray2, null);
         String[] stringArray3 = new String[3];
-        stringArray3[0] = "T\u1eaft Auto";
-        stringArray3[1] = "B\u1eadt Auto Fish";
-        stringArray3[2] = "B\u1eadt Auto KC";
-        this.J = new ChoiceGroup("Sau khi nh\u1eadn \u0111\u1ee7 qu\u00e0", 1, stringArray3, null);
+        stringArray3[0] = "Tắt Auto";
+        stringArray3[1] = "Bật Auto Fish";
+        stringArray3[2] = "Bật Auto KC";
+        this.J = new ChoiceGroup("Sau khi nhận đủ quà", 1, stringArray3, null);
         this.O = new Command("Save", 4, 0);
         hM hM2 = this;
         hM2.append((Item)hM2.Z);
@@ -67,7 +67,7 @@ implements CommandListener {
         hM7.append((Item)hM7.I);
         hM hM8 = this;
         hM8.append((Item)hM8.J);
-        this.append("- HD: M\u1ed7i nh\u00e2n v\u1eadt ho\u1eb7c map c\u00e1ch nhau d\u1ea5u ph\u1ea9y ,");
+        this.append("- HD: Mỗi nhân vật hoặc map cách nhau dấu phẩy ,");
         hM hM9 = this;
         hM9.addCommand(hM9.O);
         this.addCommand(new Command("Cancel", 7, 0));
@@ -106,11 +106,11 @@ implements CommandListener {
                 hJ.gl = fy.e(this.ac.getString().trim());
                 hJ.ex();
                 fM.fJ();
-                fL.K("L\u01b0u c\u00e0i \u0111\u1eb7t th\u00e0nh c\u00f4ng");
+                fL.K("Lưu cài đặt thành công");
                 return;
             }
             catch (NumberFormatException numberFormatException) {
-                fM.a((Displayable)new Alert("L\u1ed7i", "C\u00f3 l\u1ed7i x\u1ea3y ra. H\u00e3y xem l\u1ea1i c\u00e0i \u0111\u1eb7t!", null, AlertType.ERROR));
+                fM.a((Displayable)new Alert("Lỗi", "Có lỗi xảy ra. Hãy xem lại cài đặt!", null, AlertType.ERROR));
                 return;
             }
         }

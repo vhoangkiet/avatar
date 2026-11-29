@@ -24,9 +24,9 @@ public final class ge {
         if ((string = string.trim()).length() == 0) {
             return new a[0];
         }
-        int n2 = string.indexOf("b\u1eb1ng");
+        int n2 = string.indexOf("bằng");
         n2 = n2 >= 0 ? (n2 += 4) : 0;
-        int n3 = string.indexOf("kh\u00f4ng", n2);
+        int n3 = string.indexOf("không", n2);
         if (n3 < 0) {
             n3 = string.indexOf("(", n2);
         }

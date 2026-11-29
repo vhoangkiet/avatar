@@ -35,8 +35,8 @@ implements Runnable {
         gS = n2;
         bT = true;
         aD = 0;
-        hy.B("b\u1eadt: m\u00f3n " + gi + ", NPC " + jm + ", shop " + ms + ", \u00f4 " + mt + ", s\u1ed1 l\u1ea7n " + (n2 == 2147483647 ? "v\u00f4 h\u1ea1n" : String.valueOf(n2)));
-        c = new Thread((Runnable)new hy(), "Auto N\u00e2ng c\u1ea5p");
+        hy.B("bật: món " + gi + ", NPC " + jm + ", shop " + ms + ", ô " + mt + ", số lần " + (n2 == 2147483647 ? "vô hạn" : String.valueOf(n2)));
+        c = new Thread((Runnable)new hy(), "Auto Nâng cấp");
         c.start();
         return true;
     }
@@ -44,9 +44,9 @@ implements Runnable {
     public static void ah(String string) {
         int n2;
         if ((n2 = hy.y(string)) == 2147483647) {
-            fL.J("N\u00e2ng c\u1ea5p \u0111\u1ebfn khi th\u00e0nh c\u00f4ng " + gi);
+            fL.J("Nâng cấp đến khi thành công " + gi);
         } else {
-            fL.J("N\u00e2ng c\u1ea5p " + gi + " " + n2 + " l\u1ea7n");
+            fL.J("Nâng cấp " + gi + " " + n2 + " lần");
         }
         hy.S(n2);
     }
@@ -58,8 +58,8 @@ implements Runnable {
     public static void a(String string, int n2, int n3, int n4, String string2, be be2) {
         gi = string2;
         Vector<G> vector = new Vector<G>();
-        vector.addElement(new G("N\u00e2ng c\u1ea5p t\u1ef1 \u0111\u1ed9ng", new e(n2, n3, n4)));
-        vector.addElement(new G("N\u00e2ng c\u1ea5p th\u1ee7 c\u00f4ng", new c(string, be2)));
+        vector.addElement(new G("Nâng cấp tự động", new e(n2, n3, n4)));
+        vector.addElement(new G("Nâng cấp thủ công", new c(string, be2)));
         dr.a().a(vector, 0);
     }
 
@@ -77,10 +77,10 @@ implements Runnable {
         de de2 = de.a();
         String[][] stringArray = new String[1][];
         String[] stringArray2 = new String[2];
-        stringArray2[0] = "S\u1ed1";
-        stringArray2[1] = "l\u1ea7n";
+        stringArray2[0] = "Số";
+        stringArray2[1] = "lần";
         stringArray[0] = stringArray2;
-        de2.a(euArray2, "N\u00e2ng c\u1ea5p t\u1ef1 \u0111\u1ed9ng", stringArray, new G("N\u00e2ng c\u1ea5p", new b(euArray2[0])));
+        de2.a(euArray2, "Nâng cấp tự động", stringArray, new G("Nâng cấp", new b(euArray2[0])));
         ((g)de2).a = new G(et.ae, new a());
         fd.var_aF_a = de2;
     }
@@ -94,8 +94,8 @@ implements Runnable {
             int n2;
             for (n2 = 0; n2 < gS && bT && hy.aF(); ++n2) {
                 if (cr) {
-                    String string = "N\u00e2ng c\u1ea5p th\u00e0nh c\u00f4ng: " + gi + ". S\u1ed1 l\u1ea7n: " + aD;
-                    hy.B("d\u1eebng v\u00ec th\u00e0nh c\u00f4ng: ".concat(String.valueOf(string)));
+                    String string = "Nâng cấp thành công: " + gi + ". Số lần: " + aD;
+                    hy.B("dừng vì thành công: ".concat(String.valueOf(string)));
                     hE.a.al(string);
                     Class<hy> clazz = hy.class;
                     synchronized (hy.class) {
@@ -112,7 +112,7 @@ implements Runnable {
                     hE.a.jd();
                 }
                 if (aD % 10 == 0) {
-                    hy.B("\u0111\u00e3 g\u1eedi " + aD + " l\u1ea7n");
+                    hy.B("đã gửi " + aD + " lần");
                 }
                 try {
                     Thread.sleep(U);
@@ -123,7 +123,7 @@ implements Runnable {
                 }
             }
             if (n2 >= gS) {
-                hy.B("d\u1eebng v\u00ec \u0111\u1ee7 " + aD + " l\u1ea7n");
+                hy.B("dừng vì đủ " + aD + " lần");
             }
         }
         catch (Throwable throwable) {
@@ -169,7 +169,7 @@ implements Runnable {
 
     public static void iX() {
         if (bT) {
-            hy.B("d\u1eebng v\u00ec m\u1ea5t k\u1ebft n\u1ed1i");
+            hy.B("dừng vì mất kết nối");
         }
         hy.iV();
     }
@@ -179,14 +179,14 @@ implements Runnable {
             return false;
         }
         String string2 = hy.v(string);
-        if (string2.indexOf(hy.v("B\u1ea1n c\u00f3 mu\u1ed1n n\u00e2ng c\u1ea5p")) != -1 || string2.indexOf(hy.v("B\u1ea1n c\u00f3 mu\u1ed1n gh\u00e9p")) != -1) {
+        if (string2.indexOf(hy.v("Bạn có muốn nâng cấp")) != -1 || string2.indexOf(hy.v("Bạn có muốn ghép")) != -1) {
             return true;
         }
         return false;
     }
 
     public static boolean s(String string) {
-        if (bT && string != null && string.equalsIgnoreCase("Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 gh\u00e9p \u0111\u1ed3 th\u00e0nh c\u00f4ng")) {
+        if (bT && string != null && string.equalsIgnoreCase("Chúc mừng bạn đã ghép đồ thành công")) {
             cr = true;
             return true;
         }
@@ -209,7 +209,7 @@ implements Runnable {
 
         @Override
         public void aT() {
-            fd.w("B\u1ea1n c\u1ea7n b\u1eadt ch\u1ee9c n\u0103ng t\u1ef1 \u0111\u1ed9ng mua \u0111\u00e1 khi n\u00e2ng c\u1ea5p \u1edf Th\u1ee3 kim ho\u00e0n");
+            fd.w("Bạn cần bật chức năng tự động mua đá khi nâng cấp ở Thợ kim hoàn");
             jm = this.mu;
             ms = this.mv;
             mt = this.mw;
@@ -267,12 +267,12 @@ implements Runnable {
 
         @Override
         protected void void_a(Graphics graphics, int n2) {
-            fz.a(graphics, "L\u1ea7n N\u00e2ng c\u1ea5p: " + aD, n2);
+            fz.a(graphics, "Lần Nâng cấp: " + aD, n2);
         }
 
         @Override
         public String toString() {
-            return "Auto N\u00e2ng c\u1ea5p";
+            return "Auto Nâng cấp";
         }
 
         @Override

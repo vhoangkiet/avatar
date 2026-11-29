@@ -125,7 +125,7 @@ extends fh {
         bm.removeAllElements();
         bn.removeAllElements();
         z.clear();
-        fL.K("\u0110\u00e3 reset d\u1eef li\u1ec7u!");
+        fL.K("Đã reset dữ liệu!");
     }
 
     public static String a(int n2, String string) {
@@ -149,14 +149,14 @@ extends fh {
         }
         if (this.k().isEmpty()) {
             if (this.eR && this.boolean_w()) {
-                fr.B("QUIZ l\u1ed7i t\u1ea3i d\u1eef li\u1ec7u c\u00e2u h\u1ecfi, tr\u1ea3 quy\u1ec1n cho " + this.fh_a());
-                fL.J("L\u1ed7i t\u1ea3i d\u1eef li\u1ec7u!");
+                fr.B("QUIZ lỗi tải dữ liệu câu hỏi, trả quyền cho " + this.fh_a());
+                fL.J("Lỗi tải dữ liệu!");
                 fi.eJ();
                 return;
             }
             if (this.eR) {
                 fi.eL();
-                fL.K("L\u1ed7i t\u1ea3i d\u1eef li\u1ec7u!");
+                fL.K("Lỗi tải dữ liệu!");
                 return;
             }
             this.eR = true;
@@ -215,7 +215,7 @@ extends fh {
     protected void h(int n2, String string) {
         if (fv.a.w() == 6) {
             String string2 = string.toLowerCase();
-            if (this.bA == 0L && this.mM == -1 && string2.startsWith("ch\u00fang ta c\u00f9ng \u0111\u1ee3i c\u00e1c b\u1ea1n")) {
+            if (this.bA == 0L && this.mM == -1 && string2.startsWith("chúng ta cùng đợi các bạn")) {
                 this.bA = System.currentTimeMillis();
                 return;
             }
@@ -234,7 +234,7 @@ extends fh {
                 hK.r(this.mL, string2);
                 return;
             }
-            if (string2.startsWith("ch\u00fac m\u1eebng b\u1ea1n") && string2.indexOf(" " + hK.n().toLowerCase() + " ") != -1) {
+            if (string2.startsWith("chúc mừng bạn") && string2.indexOf(" " + hK.n().toLowerCase() + " ") != -1) {
                 this.mP += 1;
                 z.put(this.gn, this.mP);
             }
@@ -243,7 +243,7 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (!string.startsWith("Khu v\u1ef1c \u0111\u00e3 \u0111\u1ea7y") && !string.startsWith("B\u1ea1n \u0111\u00e3 \u1edf khu v\u1ef1c n\u00e0y")) {
+        if (!string.startsWith("Khu vực đã đầy") && !string.startsWith("Bạn đã ở khu vực này")) {
             return super.boolean_b(string);
         }
         this.jX += 1;
@@ -288,8 +288,8 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Tr\u1ea3 l\u1eddi win: " + this.mP, n2);
-        fz.a(graphics, "Khu hi\u1ec7n t\u1ea1i: " + fv.a.B(), n2 + 14);
+        fz.a(graphics, "Trả lời win: " + this.mP, n2);
+        fz.a(graphics, "Khu hiện tại: " + fv.a.B(), n2 + 14);
     }
 
     static int n(int n2, int n3) {
@@ -377,7 +377,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto Ti\u1ebfng " + (this.mL == 0 ? "Anh" : "Vi\u1ec7t");
+        return "Auto Tiếng " + (this.mL == 0 ? "Anh" : "Việt");
     }
 }
 

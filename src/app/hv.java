@@ -27,9 +27,9 @@ extends hw {
         Vector<G> vector = new Vector<G>();
         i i2 = hE.a.a();
         if (i2 != null && i2.ag < 2000000000) {
-            vector.addElement(new G("\u0110\u00e1nh " + i2.var_java_lang_String_a, new a(i2.ag)));
+            vector.addElement(new G("Đánh " + i2.var_java_lang_String_a, new a(i2.ag)));
         }
-        vector.addElement(new G("\u0110\u00e1nh t\u1ea5t c\u1ea3", new a(-1)));
+        vector.addElement(new G("Đánh tất cả", new a(-1)));
         dr.a().a(vector, 2);
     }
 
@@ -64,7 +64,7 @@ extends hw {
         }
         if (this.hr == 101) {
             br = System.currentTimeMillis();
-            fL.j(100, "\u0110i\u1ec3m g\u00e2y r\u1ed1i qu\u00e1 cao c\u1ea7n \u0111\u01b0\u1ee3c h\u00f4n!");
+            fL.j(100, "Điểm gây rối quá cao cần được hôn!");
             this.u(fv2);
             return;
         }
@@ -73,25 +73,25 @@ extends hw {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "\u0110\u00e3 \u0111\u00e1nh: " + this.aD + " l\u1ea7n", n2);
+        fz.a(graphics, "Đã đánh: " + this.aD + " lần", n2);
     }
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.indexOf("\u0111\u00e3 ch\u1eb7n t\u01b0\u01a1ng t\u00e1c") != -1) {
+        if (string.indexOf("đã chặn tương tác") != -1) {
             this.iY();
             return true;
         }
-        if (string.startsWith("B\u1ea1n \u0111\u00e3 \u0103n")) {
+        if (string.startsWith("Bạn đã ăn")) {
             fH.f.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 \u0111\u00e1nh nhau")) {
-            if (string.indexOf("s\u1ee9c kh\u1ecfe nh\u1ecf h\u01a1n") != -1) {
+        if (string.startsWith("Bạn không thể đánh nhau")) {
+            if (string.indexOf("sức khỏe nhỏ hơn") != -1) {
                 hE.a.bQ(0);
                 return true;
             }
-            if (string.indexOf("g\u00e2y r\u1ed1i l\u1edbn h\u01a1n") != -1) {
+            if (string.indexOf("gây rối lớn hơn") != -1) {
                 hE.a.bR(100);
                 return true;
             }
@@ -105,12 +105,12 @@ extends hw {
     private void r(fv fv2) {
         if (hE.a.aj() < 2000) {
             fi.eL();
-            fL.K("Kh\u00f4ng \u0111\u1ee7 xu mua b\u00e1nh m\u1ef3");
+            fL.K("Không đủ xu mua bánh mỳ");
             return;
         }
         if (hv.P(this.mn)) {
             fi.eL();
-            fL.K("S\u1ee9c kh\u1ecfe qu\u00e1 th\u1ea5p. H\u00e3y \u0103n b\u00e1nh m\u1ef3!");
+            fL.K("Sức khỏe quá thấp. Hãy ăn bánh mỳ!");
             return;
         }
         if (fv2.w() == 0) {
@@ -142,12 +142,12 @@ extends hw {
     static void bO(int n2) {
         hv hv2 = new hv(n2);
         if (!hv.R(hv2.mn)) {
-            fL.K("Kh\u00f4ng th\u1ec3 auto \u0111\u00e1nh nhau \u1edf map n\u00e0y!");
+            fL.K("Không thể auto đánh nhau ở map này!");
             return;
         }
         fi.void_a(hv2);
         if (hE.a.an() <= 80) {
-            fL.J("B\u1eadt auto \u0111\u00e1nh");
+            fL.J("Bật auto đánh");
         }
     }
 

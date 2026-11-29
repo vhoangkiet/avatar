@@ -25,28 +25,28 @@ public final class hB
 implements CommandListener {
     private Form c;
     private final TextField S;
-    private final Command F = new Command("H\u1ee7y", 3, 2);
+    private final Command F = new Command("Hủy", 3, 2);
     private final TextField T;
-    private final Command G = new Command("L\u01b0u", 4, 0);
+    private final Command G = new Command("Lưu", 4, 0);
     final Form d;
     final TextField V;
     private static hB a;
     final TextField W;
-    private final Command H = new Command("L\u1ea5y m\u00e3 ph\u00edm", 1, 1);
+    private final Command H = new Command("Lấy mã phím", 1, 1);
     final TextField U;
 
     private hB() {
-        this.c = new Form("C\u00e0i \u0111\u1eb7t Auto Click");
-        this.d = new Form("\u0110\u1eb7t m\u00e3 ph\u00edm");
-        this.S = new TextField("D\u1eef li\u1ec7u AutoClick:", "", 1024, 0);
-        this.T = new TextField("Ph\u00edm b\u1eadt/t\u1eaft auto:", "35", 4, 0);
-        this.U = new TextField("M\u00e3 ph\u00edm:", "", 4, 0);
-        this.V = new TextField("Nh\u1ea5n ph\u00edm n\u00e0y sau (s):", "0", 4, 2);
-        this.W = new TextField("Nh\u1ea5n gi\u1eef trong (ms):", "0", 5, 2);
+        this.c = new Form("Cài đặt Auto Click");
+        this.d = new Form("Đặt mã phím");
+        this.S = new TextField("Dữ liệu AutoClick:", "", 1024, 0);
+        this.T = new TextField("Phím bật/tắt auto:", "35", 4, 0);
+        this.U = new TextField("Mã phím:", "", 4, 0);
+        this.V = new TextField("Nhấn phím này sau (s):", "0", 4, 2);
+        this.W = new TextField("Nhấn giữ trong (ms):", "0", 5, 2);
         this.c.append((Item)this.S);
         this.c.append((Item)this.T);
-        this.c.append("- Nh\u1ea5n gi\u1eef ph\u00edm b\u1eadt/t\u1eaft auto s\u1ebd m\u1edf c\u00e0i \u0111\u1eb7t. Ph\u00edm b\u1eadt/t\u1eaft auto m\u1eb7c \u0111\u1ecbnh 35 l\u00e0 ph\u00edm #");
-        this.c.append("- N\u1ebfu b\u1ea1n kh\u00f4ng bi\u1ebft c\u00e0i \u0111\u1eb7t th\u1ebf n\u00e0o h\u00e3y nh\u1ea5n v\u00e0o menu \"L\u1ea5y m\u00e3 ph\u00edm\" \u0111\u1ec3 \u0111\u1eb7t ph\u00edm. L\u1eb7p l\u1ea1i thao t\u00e1c \u0111\u1ec3 \u0111\u1eb7t ph\u00edm ti\u1ebfp theo!");
+        this.c.append("- Nhấn giữ phím bật/tắt auto sẽ mở cài đặt. Phím bật/tắt auto mặc định 35 là phím #");
+        this.c.append("- Nếu bạn không biết cài đặt thế nào hãy nhấn vào menu \"Lấy mã phím\" để đặt phím. Lặp lại thao tác để đặt phím tiếp theo!");
         this.c.addCommand(this.G);
         this.c.addCommand(this.H);
         this.c.addCommand(this.F);
@@ -54,7 +54,7 @@ implements CommandListener {
         this.d.append((Item)this.U);
         this.d.append((Item)this.V);
         this.d.append((Item)this.W);
-        this.d.append("- C\u00e0i \u0111\u1eb7t nh\u1ea5n gi\u1eef gi\u00fap \u0111i\u1ec1u khi\u1ec3n nh\u00e2n v\u1eadt di chuy\u1ec3n. Th\u1eddi gian t\u00ednh b\u1eb1ng ms (1s = 1000ms)");
+        this.d.append("- Cài đặt nhấn giữ giúp điều khiển nhân vật di chuyển. Thời gian tính bằng ms (1s = 1000ms)");
         this.d.addCommand(this.G);
         this.d.addCommand(this.F);
         this.d.setCommandListener((CommandListener)this);
@@ -110,7 +110,7 @@ implements CommandListener {
                 String string = this.S.getString().trim();
                 ht.gh = string.equals("") ? "" : string.replace((char)59, (char)44);
                 ht.ex();
-                fL.K("\u0110\u00e3 l\u01b0u c\u00e0i \u0111\u1eb7t!");
+                fL.K("Đã lưu cài đặt!");
             }
             fM.fJ();
         }
@@ -146,7 +146,7 @@ implements CommandListener {
             graphics.setColor(16777215);
             graphics.fillRect(0, 0, this.getWidth(), this.getHeight());
             graphics.setColor(0);
-            graphics.drawString("Nh\u1ea5n ph\u00edm \u0111\u1ec3 l\u1ea5y m\u00e3...", this.getWidth() / 2, this.getHeight() / 2, 65);
+            graphics.drawString("Nhấn phím để lấy mã...", this.getWidth() / 2, this.getHeight() / 2, 65);
         }
 
         public void keyPressed(int n2) {

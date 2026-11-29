@@ -23,7 +23,7 @@ extends fh {
     protected synchronized void eB() {
         fv fv2 = fv.a;
         if (hC.bk.isEmpty() && hC.bl.isEmpty()) {
-            this.aj("Kh\u00f4ng c\u00f3 item n\u00e0o trong danh s\u00e1ch c\u00e0i \u0111\u1eb7t!");
+            this.aj("Không có item nào trong danh sách cài đặt!");
             return;
         }
         if (this.a(180000L)) {
@@ -70,7 +70,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto d\u00f9ng v\u1eadt ph\u1ea9m";
+        return "Auto dùng vật phẩm";
     }
 
     private void aj(String string) {
@@ -124,19 +124,19 @@ extends fh {
             fU.f(100L);
             return;
         }
-        this.aj("\u0110\u00e3 xong vi\u1ec7c!");
+        this.aj("Đã xong việc!");
     }
 
     @Override
     protected boolean boolean_b(String string) {
         String string2;
-        if ((string2 = string.trim().toLowerCase()).indexOf("nh\u1eadn \u0111\u01b0\u1ee3c") == -1 && string2.indexOf(". s\u1ed1 l\u01b0\u1ee3ng") == -1) {
-            if (string2.startsWith("kh\u00f4ng t\u00ecm th\u1ea5y v\u1eadt ph\u1ea9m")) {
+        if ((string2 = string.trim().toLowerCase()).indexOf("nhận được") == -1 && string2.indexOf(". số lượng") == -1) {
+            if (string2.startsWith("không tìm thấy vật phẩm")) {
                 this.bj = null;
                 fH.c.fR();
                 return true;
             }
-            if (!(string2.startsWith("kh\u00f4ng th\u1ec3 s\u1eed d\u1ee5ng") || string2.startsWith("s\u1ed1 l\u01b0\u1ee3ng") || string2.equals("tr\u00ean ng\u01b0\u1eddi v\u00e0 trong r\u01b0\u01a1ng b\u1ea1n \u0111\u00e3 c\u00f3 v\u1eadt ph\u1ea9m gi\u1ed1ng nhau"))) {
+            if (!(string2.startsWith("không thể sử dụng") || string2.startsWith("số lượng") || string2.equals("trên người và trong rương bạn đã có vật phẩm giống nhau"))) {
                 return super.boolean_b(string);
             }
             this.eD = true;

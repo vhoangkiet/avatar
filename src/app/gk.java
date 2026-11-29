@@ -41,7 +41,7 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "S\u0103n NPC: map " + fv.a.w() + " khu " + fv.a.B() + (this.cF ? " - " + this.f_fL : ""), n2);
+        fz.a(graphics, "Săn NPC: map " + fv.a.w() + " khu " + fv.a.B() + (this.cF ? " - " + this.f_fL : ""), n2);
     }
 
     public void gl() {
@@ -57,7 +57,7 @@ extends fh {
 
     public static void Y(String string) {
         gk gk2;
-        if ((gk2 = gk.gk_a()) != null && string != null && string.length() != 0 && !gn.h(string, "B\u1ea1n c\u1ea7n \u0111\u1ee7 level") && (gn.l(string) || gn.h(string, gp.fT) || gn.h(string, "ng\u00e0y mai"))) {
+        if ((gk2 = gk.gk_a()) != null && string != null && string.length() != 0 && !gn.h(string, "Bạn cần đủ level") && (gn.l(string) || gn.h(string, gp.fT) || gn.h(string, "ngày mai"))) {
             gk2.cG = true;
         }
     }
@@ -91,7 +91,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto S\u1ef1 ki\u1ec7n";
+        return "Auto Sự kiện";
     }
 
     @Override
@@ -113,7 +113,7 @@ extends fh {
                 return;
             }
             if (this.jV - this.jU <= 0) {
-                fL.K("Vui l\u00f2ng nh\u1eadp s\u1ed1 khu t\u00ecm h\u1ee3p l\u1ec7");
+                fL.K("Vui lòng nhập số khu tìm hợp lệ");
                 this.gl();
                 return;
             }
@@ -150,7 +150,7 @@ extends fh {
             this.cI = true;
             return;
         }
-        fL.J("Ch\u1edd nh\u1eadn qu\u00e0");
+        fL.J("Chờ nhận quà");
         this.jY += 1;
         this.eG();
         gd.t(3000L);
@@ -158,13 +158,13 @@ extends fh {
 
     void f(fv fv2) {
         if (this.jt >= gp.kj) {
-            fL.K("\u0110\u00e3 \u0111\u00e1nh xong " + gp.kj);
+            fL.K("Đã đánh xong " + gp.kj);
             gd.t(3000L);
             this.cF = false;
             this.gl();
             return;
         }
-        fL.J("\u0110\u00e1nh: " + this.jt);
+        fL.J("Đánh: " + this.jt);
         fv2.aU(this.jZ);
         this.jt += 1;
         this.ka += 1;
@@ -198,7 +198,7 @@ extends fh {
             this.jY = 0;
             fv2.Y(n2.H, ((dE)n2).I);
             fv2.c(n2.H, ((dE)n2).I, 2, 0);
-            fL.J((this.cE ? "\u0110\u00e1nh: " : "T\u00ecm th\u1ea5y: ") + this.f_fL);
+            fL.J((this.cE ? "Đánh: " : "Tìm thấy: ") + this.f_fL);
             return;
         }
     }

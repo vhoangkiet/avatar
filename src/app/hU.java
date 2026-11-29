@@ -129,12 +129,12 @@ public final class hU {
         int n2;
         int[] nArray;
         if ((nArray = hU.a(n2 = hU.A(string), bl2 = hO.a.J() != 1 ? true : false)).length == 0) {
-            hN2.am("Ch\u01b0a l\u00e0m \u0111\u01b0\u1ee3c: mua " + string + " (kh\u00f4ng c\u00f3 m\u00f3n \u0111\u00fang lo\u1ea1i)");
+            hN2.am("Chưa làm được: mua " + string + " (không có món đúng loại)");
             return;
         }
         if (hN2.U(23)) {
             int n3 = nArray[m.nextInt(nArray.length)];
-            hN2.am("Nhi\u1ec7m v\u1ee5: mua " + string + " (m\u00f3n " + n3 + ")");
+            hN2.am("Nhiệm vụ: mua " + string + " (món " + n3 + ")");
             hO hO2 = hO.a;
             fU.f(hN.aN);
             if (n2 == 2 || n2 == 3) {
@@ -149,7 +149,7 @@ public final class hU {
             if (dF) {
                 Vector vector = fs.a(5000L);
                 int n4 = vector == null ? 0 : fs.a(vector, 10, false);
-                hN2.am(n4 > 0 ? "R\u01b0\u01a1ng \u0111\u1ea7y: \u0111\u00e3 b\u1ecf " + n4 + " KCX/NHB, mua l\u1ea1i " + string : "R\u01b0\u01a1ng \u0111\u1ea7y m\u00e0 kh\u00f4ng c\u00f3 KCX/NHB \u0111\u1ec3 b\u1ecf, b\u1ecf qua mua ".concat(String.valueOf(string)));
+                hN2.am(n4 > 0 ? "Rương đầy: đã bỏ " + n4 + " KCX/NHB, mua lại " + string : "Rương đầy mà không có KCX/NHB để bỏ, bỏ qua mua ".concat(String.valueOf(string)));
                 if (n4 > 0) {
                     dF = false;
                     fU.f(hN.aN);
@@ -215,31 +215,31 @@ public final class hU {
     public static String s(int n2) {
         switch (n2) {
             case 0: {
-                return "N\u00f4ng tr\u1ea1i";
+                return "Nông trại";
             }
             case 1: {
-                return "C\u00e2u c\u00e1";
+                return "Câu cá";
             }
             case 2: {
-                return "Quay s\u1ed1";
+                return "Quay số";
             }
             case 3: {
-                return "Mua v\u1eadt ph\u1ea9m";
+                return "Mua vật phẩm";
             }
             case 4: {
-                return "Cho \u0103n xin";
+                return "Cho ăn xin";
             }
             case 5: {
-                return "Tr\u1ea3 l\u1eddi Ti\u1ebfng Anh";
+                return "Trả lời Tiếng Anh";
             }
             case 6: {
-                return "Tr\u1ea3 l\u1eddi Ti\u1ebfng Vi\u1ec7t";
+                return "Trả lời Tiếng Việt";
             }
             case 7: {
-                return "X\u00e3 h\u1ed9i";
+                return "Xã hội";
             }
         }
-        return "nh\u00f3m ".concat(String.valueOf(n2));
+        return "nhóm ".concat(String.valueOf(n2));
     }
 
     int int_a(hN hN2, int n2, int n3) {
@@ -254,7 +254,7 @@ public final class hU {
             ++n4;
             int n5 = 2;
             this.ap[n5] = this.ap[n5] + 1;
-            hN2.am("Ti\u1ebfn \u0111\u1ed9: " + this.ap[2] + "/" + this.aq[2]);
+            hN2.am("Tiến độ: " + this.ap[2] + "/" + this.aq[2]);
             fU.f(hN.bD);
         }
         return n4;
@@ -293,7 +293,7 @@ public final class hU {
         if (!hS.n(System.currentTimeMillis())) {
             return false;
         }
-        hN2.am("Nhi\u1ec7m v\u1ee5 gh\u00e9p \u0111\u00f4i: " + hS.i(n2));
+        hN2.am("Nhiệm vụ ghép đôi: " + hS.i(n2));
         hN2.a(new hS.b(n2, n3), 0, 0x1FFFFFFFFFFFFFFFL);
         return true;
     }
@@ -318,27 +318,27 @@ public final class hU {
                 return 0;
             }
             if (n2 == 0 && this.fl && this.aj(10) > 0) {
-                hN2.am("Nhi\u1ec7m v\u1ee5: H\u00f4n ng\u01b0\u1eddi kh\u00e1c");
+                hN2.am("Nhiệm vụ: Hôn người khác");
                 hN2.a(new hx(-1), this.aj(10), hN.bI);
                 return 0;
             }
             if (n2 == 1 && this.eC && this.aj(11) > 0) {
-                hN2.am("Nhi\u1ec7m v\u1ee5: \u0110\u00e1nh ng\u01b0\u1eddi kh\u00e1c");
+                hN2.am("Nhiệm vụ: Đánh người khác");
                 hN2.a(new hv(-1), this.aj(11), hN.bI);
                 return 0;
             }
             if (n2 == 2 && this.fn && this.aj(13) > 0) {
-                hN2.am("Nhi\u1ec7m v\u1ee5: K\u1ebft b\u1ea1n");
+                hN2.am("Nhiệm vụ: Kết bạn");
                 hN2.a(new hW(0, this.aj(13)), this.aj(13), 0x1FFFFFFFFFFFFFFFL);
                 return 0;
             }
             if (n2 == 3 && this.fo && this.aj(15) > 0) {
-                hN2.am("Nhi\u1ec7m v\u1ee5: T\u1eb7ng qu\u00e0");
+                hN2.am("Nhiệm vụ: Tặng quà");
                 hN2.a(new hW(1, this.aj(15)), this.aj(15), 0x1FFFFFFFFFFFFFFFL);
                 return 0;
             }
             if (n2 != 4 || !this.fm) continue;
-            hN2.am("B\u1ecf qua: \u0110\u01b0\u1ee3c ng\u01b0\u1eddi kh\u00e1c h\u00f4n (ch\u01b0a gh\u00e9p \u0111\u01b0\u1ee3c ng\u01b0\u1eddi, 10 ph\u00fat sau th\u1eed l\u1ea1i)");
+            hN2.am("Bỏ qua: Được người khác hôn (chưa ghép được người, 10 phút sau thử lại)");
         }
         return 1;
     }
@@ -381,23 +381,23 @@ public final class hU {
     }
 
     int d(hN hN2) {
-        hN2.am("Nhi\u1ec7m v\u1ee5: Quay s\u1ed1");
+        hN2.am("Nhiệm vụ: Quay số");
         int n2 = this.aj(2);
         if (n2 <= 0) {
             return 1;
         }
         hO hO2 = hO.a;
         if (hO2.aq() == 1 && hO2.ar() == 0 && !hV.k[2]) {
-            hN2.am("Level 1 + 0% kh\u00f4ng th\u1ec3 l\u00e0m nhi\u1ec7m v\u1ee5 n\u00e0y!");
+            hN2.am("Level 1 + 0% không thể làm nhiệm vụ này!");
             return 1;
         }
         if (!hN2.U(9)) {
             return 1;
         }
         fU.f(hN.aN);
-        int n3 = fO.h("quay s\u1ed1");
+        int n3 = fO.h("quay số");
         if (n3 == -1) {
-            hN2.am("Ch\u01b0a th\u1ea5y NPC quay s\u1ed1, b\u1ecf qua nh\u00f3m n\u00e0y");
+            hN2.am("Chưa thấy NPC quay số, bỏ qua nhóm này");
             return 1;
         }
         fh = false;
@@ -414,12 +414,12 @@ public final class hU {
             Vector vector = fs.a(5000L);
             int n7 = vector == null ? 0 : fs.a(vector, as);
             int n8 = n7 == 0 && vector != null ? fs.a(vector, 10, false) : 0;
-            app.fr.B("NV quay s\u1ed1: r\u01b0\u01a1ng \u0111\u1ea7y l\u1ea7n " + i2 + ", b\u1ecf " + n7 + " \u0111\u1ed3 ng\u00e0y (gi\u1eef c\u1ea7n VIP)" + (n7 == 0 ? ", " + n8 + " KCX/NHB" : "") + ", quay n\u1ed1t " + (n4 -= n5 > 0 ? n5 - 1 : 0) + " l\u1ea7n");
+            app.fr.B("NV quay số: rương đầy lần " + i2 + ", bỏ " + n7 + " đồ ngày (giữ cần VIP)" + (n7 == 0 ? ", " + n8 + " KCX/NHB" : "") + ", quay nốt " + (n4 -= n5 > 0 ? n5 - 1 : 0) + " lần");
             if (n7 + n8 == 0) {
-                hN2.am("R\u01b0\u01a1ng \u0111\u1ea7y m\u00e0 kh\u00f4ng c\u00f2n \u0111\u1ed3 ng\u00e0y hay KCX/NHB \u0111\u1ec3 b\u1ecf, d\u1eebng quay s\u1ed1");
+                hN2.am("Rương đầy mà không còn đồ ngày hay KCX/NHB để bỏ, dừng quay số");
                 break;
             }
-            hN2.am("R\u01b0\u01a1ng \u0111\u1ea7y: \u0111\u00e3 b\u1ecf " + (n7 > 0 ? n7 + " \u0111\u1ed3 ng\u00e0y" : n8 + " KCX/NHB") + ", quay ti\u1ebfp");
+            hN2.am("Rương đầy: đã bỏ " + (n7 > 0 ? n7 + " đồ ngày" : n8 + " KCX/NHB") + ", quay tiếp");
             fU.f(hN.aN);
             fh = false;
             fi = false;
@@ -459,14 +459,14 @@ public final class hU {
     public int a(int n2, hN hN2) {
         switch (n2) {
             case 0: {
-                hN2.am("Nhi\u1ec7m v\u1ee5: N\u00f4ng tr\u1ea1i");
+                hN2.am("Nhiệm vụ: Nông trại");
                 gr gr2 = gr.a(this.C, this.bu, this.D, hV.fV, this.H);
                 gr2.a(this.F, this.G);
                 hN2.a(gr2, 0, hN.bH);
                 return 0;
             }
             case 1: {
-                hN2.am("Nhi\u1ec7m v\u1ee5: C\u00e2u c\u00e1");
+                hN2.am("Nhiệm vụ: Câu cá");
                 gK gK2 = gK.gK_a();
                 gK2.h();
                 gK2.ap = hN2.ap;
@@ -482,19 +482,19 @@ public final class hU {
                 return this.e(hN2);
             }
             case 4: {
-                hN2.am("Nhi\u1ec7m v\u1ee5: Cho \u0103n xin");
+                hN2.am("Nhiệm vụ: Cho ăn xin");
                 hs hs2 = hs.hs_a();
                 hN2.b(hs2, this.aj(4), 0x1FFFFFFFFFFFFFFFL);
                 hs2.aR(0);
                 return 0;
             }
             case 5: {
-                hN2.am("Nhi\u1ec7m v\u1ee5: Tr\u1ea3 l\u1eddi Ti\u1ebfng Anh");
+                hN2.am("Nhiệm vụ: Trả lời Tiếng Anh");
                 hN2.a(new hK(0), this.aj(5), 0x1FFFFFFFFFFFFFFFL);
                 return 0;
             }
             case 6: {
-                hN2.am("Nhi\u1ec7m v\u1ee5: Tr\u1ea3 l\u1eddi Ti\u1ebfng Vi\u1ec7t");
+                hN2.am("Nhiệm vụ: Trả lời Tiếng Việt");
                 hN2.a(new hK(1), this.aj(5), 0x1FFFFFFFFFFFFFFFL);
                 return 0;
             }
@@ -583,7 +583,7 @@ public final class hU {
             if (n2 < 0 && hX.x(hR2.gv).equals("mua")) {
                 n2 = 4;
             }
-            app.fr.B("NV d\u00f2ng \"" + hR2.gv + "\" \u0111\u00edch \"" + hR2.gw + "\" c\u00f2n " + hR2.as() + " -> \u00f4 " + n2);
+            app.fr.B("NV dòng \"" + hR2.gv + "\" đích \"" + hR2.gw + "\" còn " + hR2.as() + " -> ô " + n2);
             if (n2 >= 0) {
                 switch (n2) {
                     case 0: {
@@ -726,14 +726,14 @@ public final class hU {
     }
 
     int e(hN hN2) {
-        hN2.am("Nhi\u1ec7m v\u1ee5: Mua v\u1eadt ph\u1ea9m");
+        hN2.am("Nhiệm vụ: Mua vật phẩm");
         hO hO2 = hO.a;
         Enumeration enumeration = this.E.keys();
         while (enumeration.hasMoreElements()) {
             String string = (String)enumeration.nextElement();
             int n2 = (Integer)this.E.get(string);
             if (n2 <= 0) continue;
-            if (hX.x(string).equals(hX.x("t\u1edd v\u00e9 s\u1ed1"))) {
+            if (hX.x(string).equals(hX.x("tờ vé số"))) {
                 if (!hN2.U(11)) {
                     return 1;
                 }
@@ -748,7 +748,7 @@ public final class hU {
                 this.a(hN2, string);
                 continue;
             }
-            hN2.am("Ch\u01b0a l\u00e0m \u0111\u01b0\u1ee3c: mua ".concat(String.valueOf(string)));
+            hN2.am("Chưa làm được: mua ".concat(String.valueOf(string)));
         }
         return 1;
     }

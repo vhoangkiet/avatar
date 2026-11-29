@@ -32,7 +32,7 @@ extends fh {
 
     private void hN() {
         gT.b b2;
-        if ((b2 = gT.a(gT.be, "M\u1edf t\u1ef1 mua \u0111\u00e1 n\u00e2ng c\u1ea5p")) != null) {
+        if ((b2 = gT.a(gT.be, "Mở tự mua đá nâng cấp")) != null) {
             fU.f(100L);
             b2.aT();
             if (!fH.f.e(10000L)) {
@@ -44,22 +44,22 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("B\u1ea1n \u0111\u00e3 m\u1edf ch\u1ee9c n\u0103ng t\u1ef1 mua v\u00e0 gh\u00e9p \u0111\u00e1")) {
+        if (string.startsWith("Bạn đã mở chức năng tự mua và ghép đá")) {
             fH.f.fR();
             return true;
         }
-        if (string.startsWith("Kirby c\u1ee7a b\u1ea1n \u0111\u00e3 bi\u1ebfn h\u00ecnh th\u00e0nh ")) {
+        if (string.startsWith("Kirby của bạn đã biến hình thành ")) {
             this.aD += 1;
             fr.B("KIRBY ".concat(String.valueOf(string)));
             String string2 = gT.u(string.substring(33).trim());
             if (this.o(string2) || !gT.p(string2)) {
                 fi.eL();
-                fL.K(string + "!\nS\u1ed1 l\u1ea7n bi\u1ebfn h\u00ecnh: " + this.aD);
+                fL.K(string + "!\nSố lần biến hình: " + this.aD);
             }
             fH.e.fR();
             return true;
         }
-        if (string.startsWith("B\u1ea1n c\u1ea7n")) {
+        if (string.startsWith("Bạn cần")) {
             fi.eL();
             fH.e.fR();
             return false;
@@ -117,7 +117,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Bi\u1ebfn h\u00ecnh Kirby";
+        return "Biến hình Kirby";
     }
 
     boolean o(String string) {
@@ -139,16 +139,16 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Bi\u1ebfn h\u00ecnh: " + this.java_lang_String_w(), n2);
-        fz.a(graphics, "S\u1ed1 l\u1ea7n: " + this.aD, n2 + 14);
+        fz.a(graphics, "Biến hình: " + this.java_lang_String_w(), n2);
+        fz.a(graphics, "Số lần: " + this.aD, n2 + 14);
     }
 
     private void hO() {
         gT.b b2;
-        if ((b2 = gT.a(gT.be, "N\u00e2ng c\u1ea5p v\u1eadt ph\u1ea9m")) != null) {
+        if ((b2 = gT.a(gT.be, "Nâng cấp vật phẩm")) != null) {
             fU.f(100L);
             b2.aT();
-            gT.b b3 = gT.a(gT.b(10000L), "Bi\u1ebfn h\u00ecnh Kirby");
+            gT.b b3 = gT.a(gT.b(10000L), "Biến hình Kirby");
             if (b3 != null) {
                 fU.f(100L);
                 b3.aT();

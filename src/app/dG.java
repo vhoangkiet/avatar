@@ -29,7 +29,7 @@ implements Runnable {
         this.c.bq = true;
         try {
             String string = this.P;
-            fr.E("m\u1edf ".concat(String.valueOf(string)));
+            fr.E("mở ".concat(String.valueOf(string)));
             en.a(this.c, (SocketConnection)Connector.open((String)string));
             en.a(this.c, en.javax_microedition_io_SocketConnection_a(this.c).openDataOutputStream());
             this.c.var_java_io_DataInputStream_b = en.javax_microedition_io_SocketConnection_a(this.c).openDataInputStream();
@@ -44,7 +44,7 @@ implements Runnable {
         catch (Exception exception) {
             Exception exception2 = exception;
             exception.printStackTrace();
-            fr.E("l\u1ed7i m\u1edf socket: ".concat(String.valueOf(exception2)));
+            fr.E("lỗi mở socket: ".concat(String.valueOf(exception2)));
             try {
                 Thread.sleep(500L);
             }

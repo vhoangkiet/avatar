@@ -57,9 +57,9 @@ extends fh {
     @Override
     public String toString() {
         if (this.nC == 0) {
-            return "Nhi\u1ec7m v\u1ee5: K\u1ebft b\u1ea1n";
+            return "Nhiệm vụ: Kết bạn";
         }
-        return "Nhi\u1ec7m v\u1ee5: T\u1eb7ng qu\u00e0";
+        return "Nhiệm vụ: Tặng quà";
     }
 
     @Override
@@ -69,7 +69,7 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Ti\u1ebfn \u0111\u1ed9: " + this.aD + "/" + this.nD, n2);
+        fz.a(graphics, "Tiến độ: " + this.aD + "/" + this.nD, n2);
     }
 }
 

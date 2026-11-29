@@ -11,16 +11,16 @@ public final class hY {
 
     static {
         String[] stringArray = new String[10];
-        stringArray[0] = "m\u1ed9t";
+        stringArray[0] = "một";
         stringArray[1] = "hai";
         stringArray[2] = "ba";
-        stringArray[3] = "b\u1ed1n";
-        stringArray[4] = "n\u0103m";
-        stringArray[5] = "s\u00e1u";
-        stringArray[6] = "b\u1ea3y";
-        stringArray[7] = "t\u00e1m";
-        stringArray[8] = "ch\u00edn";
-        stringArray[9] = "m\u01b0\u1eddi";
+        stringArray[3] = "bốn";
+        stringArray[4] = "năm";
+        stringArray[5] = "sáu";
+        stringArray[6] = "bảy";
+        stringArray[7] = "tám";
+        stringArray[8] = "chín";
+        stringArray[9] = "mười";
         aA = stringArray;
         String[] stringArray2 = new String[4];
         stringArray2[0] = "phan thuong";
@@ -88,7 +88,7 @@ public final class hY {
                 String string4;
                 int n4;
                 string3 = string2.substring(2, n2).trim();
-                if ((!bl2 || string3.startsWith("Thu ho\u1ea1ch")) && (n4 = (string4 = string2.substring(n2 + 3).trim()).indexOf(47)) > 0) {
+                if ((!bl2 || string3.startsWith("Thu hoạch")) && (n4 = (string4 = string2.substring(n2 + 3).trim()).indexOf(47)) > 0) {
                     int n5 = hY.q(string4.substring(0, n4));
                     int n6 = hY.q(string4.substring(n4 + 1));
                     if (n6 > 0) {
@@ -97,7 +97,7 @@ public final class hY {
                 }
             } else if (!bl2) {
                 string3 = string2.substring(2).trim();
-                hR hR3 = hR2 = string3.equalsIgnoreCase("V\u1ee3 ch\u1ed3ng tr\u00f2 chuy\u1ec7n c\u00f9ng nhau") ? new hR(string3, "", 0, "", 0, 0) : hY.a(string3, 0, -1);
+                hR hR3 = hR2 = string3.equalsIgnoreCase("Vợ chồng trò chuyện cùng nhau") ? new hR(string3, "", 0, "", 0, 0) : hY.a(string3, 0, -1);
             }
             if (hR2 == null || hR2.gv.length() <= 0) continue;
             vector.addElement(hR2);
@@ -142,7 +142,7 @@ public final class hY {
             int n6 = hY.q(string3.substring(n2 + 1, n4));
             String string5 = string3.substring(n4 + 1).trim();
             if (string4.length() == 0 || string5.length() == 0 || n6 <= 0) continue;
-            vector.addElement(new hR("Thu ho\u1ea1ch", string5, n6, "", n5, n6));
+            vector.addElement(new hR("Thu hoạch", string5, n6, "", n5, n6));
         }
         return vector;
     }

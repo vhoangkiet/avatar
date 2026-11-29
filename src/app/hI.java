@@ -149,7 +149,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "\u0110\u00e1nh boss";
+        return "Đánh boss";
     }
 
     private void h(fv fv2) {
@@ -175,7 +175,7 @@ extends fh {
 
     @Override
     protected void h(int n2, String string) {
-        if (string.toLowerCase().equals("ta \u0111\u00e3 h\u1ed3i sinh r\u1ed3i \u0111\u00e2y")) {
+        if (string.toLowerCase().equals("ta đã hồi sinh rồi đây")) {
             this.mC = 0;
             this.jt = 0;
             this.mD = 0;
@@ -221,7 +221,7 @@ extends fh {
                     return;
                 }
                 if (!this.eI) {
-                    int n3 = fv2.g("t\u1ef1 h\u1ed3i ph\u1ee5c");
+                    int n3 = fv2.g("tự hồi phục");
                     if (n3 != -1) {
                         fv2.Z(n3, -1);
                         fH.e.e(5000L);
@@ -243,19 +243,19 @@ extends fh {
     protected boolean boolean_b(String string) {
         String string2 = string.toLowerCase().trim();
         String string3 = an[an.length - 1];
-        if (string2.startsWith("b\u1ea1n \u0111\u00e3 b\u1eadt") || string2.startsWith("b\u1ea1n \u0111\u00e3 t\u1eaft")) {
-            if (string2.indexOf("h\u1ed3i s\u1ee9c") < 0) {
+        if (string2.startsWith("bạn đã bật") || string2.startsWith("bạn đã tắt")) {
+            if (string2.indexOf("hồi sức") < 0) {
                 return false;
             }
-            this.eI = string2.startsWith("b\u1ea1n \u0111\u00e3 b\u1eadt");
+            this.eI = string2.startsWith("bạn đã bật");
             fH.e.fR();
             return true;
         }
-        if (string2.startsWith("ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 t\u1ea5n c\u00f4ng hang qu\u1ef7")) {
+        if (string2.startsWith("chúc mừng bạn đã tấn công hang quỷ")) {
             this.bw = System.currentTimeMillis() + 60000L;
             return false;
         }
-        if (string2.endsWith("\u0111\u00e3 b\u1ecb ti\u00eau di\u1ec7t")) {
+        if (string2.endsWith("đã bị tiêu diệt")) {
             if (this.mC < an.length && string2.indexOf(an[this.mC]) >= 0) {
                 fL.K(this.w(string));
                 this.ji();
@@ -265,7 +265,7 @@ extends fh {
             }
             return true;
         }
-        if (string2.startsWith("ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 ti\u00eau di\u1ec7t")) {
+        if (string2.startsWith("chúc mừng bạn đã tiêu diệt")) {
             this.mB += string2.indexOf(string3) >= 0 ? 3 : 1;
             if (this.mC < an.length && string2.indexOf(an[this.mC]) >= 0) {
                 fL.K(this.w(string));
@@ -276,21 +276,21 @@ extends fh {
             }
             return true;
         }
-        if (string2.startsWith("t\u01b0\u1edfng \u0111\u1ee5ng v\u00e0o ta m\u00e0 d\u1ec5 \u00e0") && an.length - 1 == this.mC) {
+        if (string2.startsWith("tưởng đụng vào ta mà dễ à") && an.length - 1 == this.mC) {
             this.bx = 2000L;
             this.jj();
             return true;
         }
-        if (string2.startsWith("b\u1ea1n c\u1ea7n c\u00f3")) {
+        if (string2.startsWith("bạn cần có")) {
             fL.K(this.w(string));
             fi.eL();
             return true;
         }
-        if (string.startsWith("B\u1ea1n \u0111\u00e3 \u0103n")) {
+        if (string.startsWith("Bạn đã ăn")) {
             fH.f.fR();
             return true;
         }
-        if (!string.startsWith("\u0110i ch\u1ea7m ch\u1eadm th\u00f4i ch\u1ee9 b\u1ea1n") && !string.startsWith("B\u1ea1n \u0111\u00e3 \u1edf khu v\u1ef1c n\u00e0y")) {
+        if (!string.startsWith("Đi chầm chậm thôi chứ bạn") && !string.startsWith("Bạn đã ở khu vực này")) {
             return super.boolean_b(string);
         }
         fH.a.fR();

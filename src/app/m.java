@@ -103,7 +103,7 @@ extends s {
 
     private void ah() {
         ((g)this).c = this.f;
-        ((g)this).c.k = "Ch\u1ecdn l\u1ea1i";
+        ((g)this).c.k = "Chọn lại";
     }
 
     public final void d(byte by2) {
@@ -151,7 +151,7 @@ extends s {
                     if (m2.z != -1) break;
                     if (m2.y == -1) {
                         m2.y = m2.A;
-                        ((g)m2).b.k = "T\u1ea3";
+                        ((g)m2).b.k = "Tả";
                         m2.ah();
                         break;
                     }
@@ -377,7 +377,7 @@ extends s {
                 if (this.var_boolean_n) {
                     this.G = this.G < 100 ? (byte)(this.G + 1) : (byte)100;
                     if (this.G < 50) {
-                        fd.var_fc_b.a(graphics, "B\u1eaft \u0111\u1ea7u t\u1ea3", fd.ib, this.ab - 40, 2);
+                        fd.var_fc_b.a(graphics, "Bắt đầu tả", fd.ib, this.ab - 40, 2);
                     }
                 }
             }
@@ -426,7 +426,7 @@ extends s {
     public final void ag() {
         ((g)this).b = s.k;
         ((g)this).c = this.f;
-        ((g)this).b.k = "\u0110\u1eb7t";
+        ((g)this).b.k = "Đặt";
         ((g)this).c.k = "Xong";
     }
 
@@ -448,7 +448,7 @@ extends s {
         }
         if (GameMidlet.l.ag != s.au && n2 == by2) {
             ((g)this).b = s.k;
-            ((g)this).b.k = "Ch\u1ecdn";
+            ((g)this).b.k = "Chọn";
             ((g)this).c = this.var_G_d;
         }
     }
@@ -466,7 +466,7 @@ extends s {
         } else if (this.z == -1) {
             if (this.y == -1) {
                 this.y = this.A;
-                ((g)this).b.k = "T\u1ea3";
+                ((g)this).b.k = "Tả";
                 this.ah();
                 return;
             }
@@ -790,7 +790,7 @@ extends s {
                 }
                 if (this.y == -1) break;
                 this.y = (byte)-1;
-                ((g)this).b.k = "Ch\u1ecdn";
+                ((g)this).b.k = "Chọn";
                 ((g)this).c = this.var_G_d;
             }
         }

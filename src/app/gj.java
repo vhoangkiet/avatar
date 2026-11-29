@@ -66,7 +66,7 @@ public final class gj {
         long l3;
         if (ax != (l3 = gg.b(l2))) {
             if (ax != -1L) {
-                fr.B("S\u1ef0 KI\u1ec6N sang ng\u00e0y m\u1edbi, xo\u00e1 m\u1ed1c qu\u00e0 NPC/FARM/FISH");
+                fr.B("SỰ KIỆN sang ngày mới, xoá mốc quà NPC/FARM/FISH");
             }
             ax = l3;
             fI = "";

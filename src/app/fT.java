@@ -29,7 +29,7 @@ public final class fT {
     }
 
     private static int a(char c2) {
-        return "aeoiyu\u0103\u00e2\u00ea\u00f4\u01a1\u01b0AEOIYU\u0102\u00c2\u00ca\u00d4\u01a0\u01af".indexOf(c2);
+        return "aeoiyuăâêôơưAEOIYUĂÂÊÔƠƯ".indexOf(c2);
     }
 
     public static void b(eu eu2) {
@@ -73,13 +73,13 @@ public final class fT {
                 return string;
             }
             char c2 = string2.charAt(n9);
-            char c3 = "\u00e1\u00e0\u1ea3\u00e3\u1ea1\u00e9\u00e8\u1ebb\u1ebd\u1eb9\u00f3\u00f2\u1ecf\u00f5\u1ecd\u00ed\u00ec\u1ec9\u0129\u1ecb\u00fd\u1ef3\u1ef7\u1ef9\u1ef5\u00fa\u00f9\u1ee7\u0169\u1ee5\u1eaf\u1eb1\u1eb3\u1eb5\u1eb7\u1ea5\u1ea7\u1ea9\u1eab\u1ead\u1ebf\u1ec1\u1ec3\u1ec5\u1ec7\u1ed1\u1ed3\u1ed5\u1ed7\u1ed9\u1edb\u1edd\u1edf\u1ee1\u1ee3\u1ee9\u1eeb\u1eed\u1eef\u1ef1\u00c1\u00c0\u1ea2\u00c3\u1ea0\u00c9\u00c8\u1eba\u1ebc\u1eb8\u00d3\u00d2\u1ece\u00d5\u1ecc\u00cd\u00cc\u1ec8\u0128\u1eca\u00dd\u1ef2\u1ef6\u1ef8\u1ef4\u00da\u00d9\u1ee6\u0168\u1ee4\u1eae\u1eb0\u1eb2\u1eb4\u1eb6\u1ea4\u1ea6\u1ea8\u1eaa\u1eac\u1ebe\u1ec0\u1ec2\u1ec4\u1ec6\u1ed0\u1ed2\u1ed4\u1ed6\u1ed8\u1eda\u1edc\u1ede\u1ee0\u1ee2\u1ee8\u1eea\u1eec\u1eee\u1ef0".charAt(fT.a(c2) * 5 + n8);
+            char c3 = "áàảãạéèẻẽẹóòỏõọíìỉĩịýỳỷỹỵúùủũụắằẳẵặấầẩẫậếềểễệốồổỗộớờởỡợứừửữựÁÀẢÃẠÉÈẺẼẸÓÒỎÕỌÍÌỈĨỊÝỲỶỸỴÚÙỦŨỤẮẰẲẴẶẤẦẨẪẬẾỀỂỄỆỐỒỔỖỘỚỜỞỠỢỨỪỬỮỰ".charAt(fT.a(c2) * 5 + n8);
             return string.substring(0, n5) + string2.substring(0, n7).replace(c2, c3);
         }
         String string3 = string2.substring(n6 - 2, n6);
         for (int i2 = 0; i2 < 14; ++i2) {
             if (!string3.equals("" + "aaeooudAAEOOUD".charAt(i2) + T[n2].charAt(i2))) continue;
-            String string4 = String.valueOf("\u0103\u00e2\u00ea\u00f4\u01a1\u01b0\u0111\u0102\u00c2\u00ca\u00d4\u01a0\u01af\u0110".charAt(i2));
+            String string4 = String.valueOf("ăâêôơưđĂÂÊÔƠƯĐ".charAt(i2));
             if (n3 == 2) {
                 return string4;
             }

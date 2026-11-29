@@ -55,7 +55,7 @@ public final class fx {
     }
 
     public static void fs() {
-        fr.B("M\u1ea4T K\u1ebeT N\u1ed0I server game, 16 s sau v\u00e0o l\u1ea1i");
+        fr.B("MẤT KẾT NỐI server game, 16 s sau vào lại");
         hu.iX();
         hy.iX();
         fQ.d(16000L);
@@ -64,7 +64,7 @@ public final class fx {
     public static void G(String string) {
         fh fh2;
         if ((fh2 = fi.b()) != null) {
-            fr.B("CH\u1eee N\u1ed4I ".concat(String.valueOf(string)));
+            fr.B("CHỮ NỔI ".concat(String.valueOf(string)));
             fh2.A(string);
         }
     }
@@ -77,7 +77,7 @@ public final class fx {
     }
 
     public static void ft() {
-        fr.B("K\u1ebeT N\u1ed0I H\u1eceNG, 16 s sau th\u1eed l\u1ea1i");
+        fr.B("KẾT NỐI HỎNG, 16 s sau thử lại");
         hu.iX();
         hy.iX();
         fQ.d(16000L);
@@ -131,21 +131,21 @@ public final class fx {
     public static boolean e(String string) {
         boolean bl2;
         if (gA.n(string)) {
-            fr.B("H\u1ed8P (N\u00f4ng tr\u1ea1i chuy\u1ec3n acc nu\u1ed1t) ".concat(String.valueOf(string)));
+            fr.B("HỘP (Nông trại chuyển acc nuốt) ".concat(String.valueOf(string)));
             return true;
         }
         if (hy.s(string)) {
-            fr.B("H\u1ed8P (Auto N\u00e2ng c\u1ea5p nu\u1ed1t) ".concat(String.valueOf(string)));
+            fr.B("HỘP (Auto Nâng cấp nuốt) ".concat(String.valueOf(string)));
             return true;
         }
         if (fF.b(string)) {
-            fr.B("H\u1ed8P (b\u1ed9 \u0111i\u1ec1u ph\u1ed1i nu\u1ed1t) ".concat(String.valueOf(string)));
+            fr.B("HỘP (bộ điều phối nuốt) ".concat(String.valueOf(string)));
             return true;
         }
         fh fh2 = fi.b();
         boolean bl3 = bl2 = fh2 != null && fi.bT && string != null ? fh2.boolean_b(string) : false;
         if (fh2 != null) {
-            fr.B("H\u1ed8P " + (bl2 ? "(nu\u1ed1t) " : "") + string);
+            fr.B("HỘP " + (bl2 ? "(nuốt) " : "") + string);
         }
         return bl2;
     }
@@ -168,7 +168,7 @@ public final class fx {
     public static boolean a(int n2, byte by2, String string, fl fl2) {
         fh fh2 = fi.b();
         boolean bl2 = fl2 != null && fh2 != null && fh2.boolean_u() && fo.A() ? true : false;
-        fr.B("NH\u1eacP id=" + n2 + " type=" + by2 + " \"" + string + "\"" + (fl2 != null ? " \u1ea3nh " + fl2.ir + "x" + fl2.is : "") + " auto=" + fh2 + " t\u1ef1gi\u1ea3i=" + bl2);
+        fr.B("NHẬP id=" + n2 + " type=" + by2 + " \"" + string + "\"" + (fl2 != null ? " ảnh " + fl2.ir + "x" + fl2.is : "") + " auto=" + fh2 + " tựgiải=" + bl2);
         if (bl2) {
             fh2.var_fl_a = fl2;
             fH.a.fR();

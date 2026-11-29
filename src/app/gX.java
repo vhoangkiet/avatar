@@ -84,12 +84,12 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("B\u1ea1n \u0111\u00e3 \u0103n")) {
+        if (string.startsWith("Bạn đã ăn")) {
             fH.f.fR();
             return true;
         }
-        if (!string.startsWith("B\u1ea1n ph\u1ea3i c\u00f3") && string.indexOf("B\u1ea1n kh\u00f4ng th\u1ec3") == -1) {
-            if (string.startsWith("Ng\u01b0\u01a1i \u0111\u00e3 c\u00f3 1 t\u1ea5m v\u00e9")) {
+        if (!string.startsWith("Bạn phải có") && string.indexOf("Bạn không thể") == -1) {
+            if (string.startsWith("Ngươi đã có 1 tấm vé")) {
                 hh.z.fR();
                 return true;
             }
@@ -132,7 +132,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto Ai C\u1eadp";
+        return "Auto Ai Cập";
     }
 
     @Override
@@ -231,7 +231,7 @@ extends fh {
         if (hg2.ak() < 100) {
             if (hg2.K() < 2000) {
                 fi.eL();
-                fL.K("Kh\u00f4ng \u0111\u1ee7 xu mua b\u00e1nh m\u1ef3");
+                fL.K("Không đủ xu mua bánh mỳ");
                 return;
             }
             if (fv2.z() != 480 && fv2.A() != 49) {
@@ -250,12 +250,12 @@ extends fh {
         int n3 = fO.h("pharaoh");
         if (n3 < 2000000000) {
             fi.eL();
-            fL.K("Kh\u00f4ng t\u00ecm th\u1ea5y npc: pharaoh");
+            fL.K("Không tìm thấy npc: pharaoh");
             return;
         }
         if (hg2.K() < 3000) {
             fi.eL();
-            fL.K("Kh\u00f4ng \u0111\u1ee7 xu mua v\u00e9");
+            fL.K("Không đủ xu mua vé");
             return;
         }
         int n4 = hh.z.H();

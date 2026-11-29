@@ -9,8 +9,8 @@ public final class fL {
     }
 
     public static String j(String string) {
-        if (string != null && string.toLowerCase().indexOf("v\u00e0o trang \u0111\u0103ng k") != -1) {
-            return "\u0110\u00e2y l\u00e0 b\u1ea3n g\u1ed1c, \u0111\u0103ng k\u00fd nick so\u1ea1n: go reg t\u00e0ikho\u1ea3n m\u1eadtkh\u1ea9u g\u1eedi 6020";
+        if (string != null && string.toLowerCase().indexOf("vào trang đăng k") != -1) {
+            return "Đây là bản gốc, đăng ký nick soạn: go reg tàikhoản mậtkhẩu gửi 6020";
         }
         return string;
     }

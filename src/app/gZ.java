@@ -27,7 +27,7 @@ extends hc {
     public static int a(i[] iArray) {
         for (int i2 = 0; i2 < iArray.length; ++i2) {
             i i3 = iArray[i2];
-            if (i3 == null || (i3.var_java_lang_String_e == null || i3.var_java_lang_String_e.toLowerCase().indexOf("\u0111\u00e3 k\u1ebft h\u00f4n") == -1) && i3.var_short_t != 1105) continue;
+            if (i3 == null || (i3.var_java_lang_String_e == null || i3.var_java_lang_String_e.toLowerCase().indexOf("đã kết hôn") == -1) && i3.var_short_t != 1105) continue;
             return i3.ag;
         }
         return -1;
@@ -61,7 +61,7 @@ extends hc {
         }
         if ((n2 = hg2.af() ? gZ.a(hg2.i_arr_a()) : -1) == -1) {
             hg2.hp();
-            this.ac("Kh\u00f4ng t\u00ecm th\u1ea5y v\u1ee3 ho\u1eb7c ch\u1ed3ng trong danh s\u00e1ch b\u1ea1n b\u00e8!");
+            this.ac("Không tìm thấy vợ hoặc chồng trong danh sách bạn bè!");
             return;
         }
         hg2.bp(n2);
@@ -76,7 +76,7 @@ extends hc {
         if ((fv2 = fv.a).E()) {
             fv2.eu();
         }
-        fL.J("\u0110ang ch\u0103m s\u00f3c. Xin h\u00e3y ch\u1edd...");
+        fL.J("Đang chăm sóc. Xin hãy chờ...");
         if (!this.as() && !this.at()) {
             if (this.aD > 0) {
                 fU.f(1000L);
@@ -84,7 +84,7 @@ extends hc {
                 fU.f(2000L);
                 return;
             }
-            this.ac("Farm kh\u00f4ng c\u00f3 g\u00ec \u0111\u1ec3 ch\u0103m s\u00f3c!");
+            this.ac("Farm không có gì để chăm sóc!");
         }
     }
 
@@ -161,12 +161,12 @@ extends hc {
 
     @Override
     public String toString() {
-        return "Farm gi\u00fap " + (hg.a.J() == 1 ? "v\u1ee3" : "ch\u1ed3ng");
+        return "Farm giúp " + (hg.a.J() == 1 ? "vợ" : "chồng");
     }
 
     private void ac(String string) {
         if (this.boolean_w()) {
-            fr.B("FARM V\u1ee2 CH\u1ed2NG tr\u1ea3 quy\u1ec1n: ".concat(String.valueOf(string)));
+            fr.B("FARM VỢ CHỒNG trả quyền: ".concat(String.valueOf(string)));
             fi.eJ();
             return;
         }

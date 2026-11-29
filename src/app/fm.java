@@ -20,7 +20,7 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("M\u00e3 pin kh\u00f4ng ch\u00ednh x\u00e1c")) {
+        if (string.startsWith("Mã pin không chính xác")) {
             fl.eV();
             fH.d.fR();
             return true;
@@ -30,12 +30,12 @@ extends fh {
 
     @Override
     public void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "Thu m\u1eabu captcha: " + this.it, n2);
+        fz.a(graphics, "Thu mẫu captcha: " + this.it, n2);
     }
 
     @Override
     public String toString() {
-        return "Thu m\u1eabu captcha";
+        return "Thu mẫu captcha";
     }
 
     @Override
@@ -59,17 +59,17 @@ extends fh {
                 if (fH.a.b(n3, 90000L) && this.v()) {
                     this.it += 1;
                     this.eG();
-                    fr.B("THU M\u1eaaU \u0111\u00e3 gi\u1ea3i " + this.it + " \u1ea3nh");
+                    fr.B("THU MẪU đã giải " + this.it + " ảnh");
                     if (this.it >= 25) {
                         fi.eL();
-                        fL.K("\u0110\u00e3 thu \u0111\u1ee7 25 m\u1eabu captcha.");
+                        fL.K("Đã thu đủ 25 mẫu captcha.");
                         return;
                     }
                 }
                 fU.f(2000L);
                 return;
             }
-            fr.B("THU M\u1eaaU \u0111\u0103ng xu\u1ea5t v\u00e0o l\u1ea1i, \u0111ang \u1edf " + fd.var_dF_e);
+            fr.B("THU MẪU đăng xuất vào lại, đang ở " + fd.var_dF_e);
             fm.eH();
         }
     }

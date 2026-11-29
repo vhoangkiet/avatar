@@ -83,7 +83,7 @@ public final class fq {
             bU = false;
             int n2 = fq.f(string);
             iz = n2 > 0 ? n2 - 1 : -2;
-            fr.B("R\u01af\u01a0NG c\u1ea5p r\u01b0\u01a1ng \u0111\u1ed3 = " + iz + " (" + fq.k(iz) + " \u00f4) t\u1eeb c\u00e2u: " + string);
+            fr.B("RƯƠNG cấp rương đồ = " + iz + " (" + fq.k(iz) + " ô) từ câu: " + string);
             return true;
         }
         if (by2 == 0 && by3 != 0) {
@@ -206,7 +206,7 @@ public final class fq {
     }
 
     public static String a(int n2, int n3) {
-        return "S\u1ed1 \u00f4: " + n2 + (n3 > 0 ? "/".concat(String.valueOf(n3)) : "");
+        return "Số ô: " + n2 + (n3 > 0 ? "/".concat(String.valueOf(n3)) : "");
     }
 
     static boolean a(String[] stringArray, String string) {
@@ -226,7 +226,7 @@ public final class fq {
         if (string == null) {
             return -1;
         }
-        int n3 = string.indexOf("r\u01b0\u01a1ng c\u1ea5p ");
+        int n3 = string.indexOf("rương cấp ");
         if (n3 < 0) {
             return -1;
         }
@@ -245,7 +245,7 @@ public final class fq {
 
     public static void a(String string, int n2, int n3, int n4, int n5) {
         try {
-            fr.B("RUONG ph\u00edm " + string + ": \u00f4 " + n2 + " h\u00e0ng " + (n3 > 0 ? n2 / n3 : -1) + "/" + n5 + " (hi\u1ec7n " + n4 + " h\u00e0ng), " + fd.var_w_a.a() + " menu=" + (fd.var_ds_a != null ? 1 : 0) + " h\u1ed9pTho\u1ea1i=" + (fd.var_av_a != null ? 1 : 0) + " m\u00e0n=" + (fd.var_dF_e == null ? "null" : fd.var_dF_e.getClass().getName()));
+            fr.B("RUONG phím " + string + ": ô " + n2 + " hàng " + (n3 > 0 ? n2 / n3 : -1) + "/" + n5 + " (hiện " + n4 + " hàng), " + fd.var_w_a.a() + " menu=" + (fd.var_ds_a != null ? 1 : 0) + " hộpThoại=" + (fd.var_av_a != null ? 1 : 0) + " màn=" + (fd.var_dF_e == null ? "null" : fd.var_dF_e.getClass().getName()));
             return;
         }
         catch (Throwable throwable) {

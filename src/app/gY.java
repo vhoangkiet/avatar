@@ -78,8 +78,8 @@ extends hc {
             n2 += 20;
         }
         fz.a(graphics, this.y(), n2);
-        fz.a(graphics, "C\u1ecf \u0111\u00e3 di\u1ec7t: " + this.lN, n2 + 14);
-        fz.a(graphics, "S\u00e2u \u0111\u00e3 di\u1ec7t: " + this.lO, n2 + 28);
+        fz.a(graphics, "Cỏ đã diệt: " + this.lN, n2 + 14);
+        fz.a(graphics, "Sâu đã diệt: " + this.lO, n2 + 28);
     }
 
     static boolean k(long l2) {
@@ -98,7 +98,7 @@ extends hc {
         fv fv2 = fv.a;
         if (!this.dU && !this.dV) {
             fi.eL();
-            fL.K("B\u1ea1n kh\u00f4ng b\u1eadt b\u1ea5t k\u1ef3 ch\u1ee9c n\u0103ng ch\u0103m s\u00f3c n\u00e0o. Vui l\u00f2ng xem l\u1ea1i c\u00e0i \u0111\u1eb7t!");
+            fL.K("Bạn không bật bất kỳ chức năng chăm sóc nào. Vui lòng xem lại cài đặt!");
             return;
         }
         if (this.ar()) {
@@ -132,7 +132,7 @@ extends hc {
 
     @Override
     public String toString() {
-        return "Farm gi\u00fap b\u1ea1n";
+        return "Farm giúp bạn";
     }
 
     public static void ex() {
@@ -229,7 +229,7 @@ extends hc {
         }
         if (n2 == -1) {
             hg2.hp();
-            fL.K("B\u1ea1n kh\u00f4ng c\u00f3 b\u1ea5t k\u1ef3 b\u1ea1n b\u00e8 n\u00e0o!");
+            fL.K("Bạn không có bất kỳ bạn bè nào!");
             fi.eL();
             return;
         }
@@ -242,7 +242,7 @@ extends hc {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (this.dW && string.equals("N\u00f4ng tr\u1ea1i \u0111ang c\u00f3 ng\u01b0\u1eddi")) {
+        if (this.dW && string.equals("Nông trại đang có người")) {
             this.bj += 1;
             this.dW = false;
             return true;

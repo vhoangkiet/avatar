@@ -65,7 +65,7 @@ extends fh {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "S\u1ed1 l\u1ea7n HPHV: " + this.aD, n2);
+        fz.a(graphics, "Số lần HPHV: " + this.aD, n2);
     }
 
     private void l(fv fv2) {
@@ -185,7 +185,7 @@ extends fh {
 
     @Override
     protected void h(int n2, String string) {
-        if (fv.a.w() == 58 && string.equals("Tr\u00f2 ch\u01a1i b\u1eaft \u0111\u1ea7u")) {
+        if (fv.a.w() == 58 && string.equals("Trò chơi bắt đầu")) {
             for (int i2 = 4; i2 <= 9; ++i2) {
                 fv.a.aT(i2);
             }
@@ -235,7 +235,7 @@ extends fh {
     private void k(fv fv2) {
         if (bb.isEmpty()) {
             fi.eL();
-            fL.K("C\u00f3 l\u1ed7i x\u1ea3y ra!");
+            fL.K("Có lỗi xảy ra!");
             return;
         }
         if (fv2.w() != 58) {
@@ -246,7 +246,7 @@ extends fh {
         } else {
             this.hU();
             if (this.lz < 0) {
-                fL.J("C\u00f3 l\u1ed7i x\u1ea3y ra!");
+                fL.J("Có lỗi xảy ra!");
                 return;
             }
             if (this.lA > 0) {
@@ -271,7 +271,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "H\u00f4 Phong Ho\u00e1n V\u0169";
+        return "Hô Phong Hoán Vũ";
     }
 
     static void ae(String string) {
@@ -320,7 +320,7 @@ extends fh {
             n n2;
             this.hU();
             if (this.lz < 0) {
-                fL.J("C\u00f3 l\u1ed7i x\u1ea3y ra!");
+                fL.J("Có lỗi xảy ra!");
                 return;
             }
             if (this.lz == 0) {
@@ -331,7 +331,7 @@ extends fh {
                 }
                 if (this.dF) {
                     fi.eL();
-                    fL.K("R\u01b0\u01a1ng \u0111\u1ed3 \u0111\u00e3 \u0111\u1ea7y!");
+                    fL.K("Rương đồ đã đầy!");
                     return;
                 }
                 this.iu = 0;
@@ -339,14 +339,14 @@ extends fh {
             }
             if (gS.a.aj() < 1000) {
                 fi.eL();
-                fL.K("\u0110\u00e3 h\u1ebft xu!");
+                fL.K("Đã hết xu!");
                 return;
             }
             int n3 = this.lz;
             if (this.dF) {
                 if (this.lz < 2) {
                     fi.eL();
-                    fL.K("R\u01b0\u01a1ng \u0111\u1ed3 \u0111\u00e3 \u0111\u1ea7y!");
+                    fL.K("Rương đồ đã đầy!");
                     return;
                 }
                 n3 = this.lz / 2;
@@ -387,43 +387,43 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("Ta kh\u00f4ng ph\u1ea3i")) {
+        if (string.startsWith("Ta không phải")) {
             fH.a.fR();
             return true;
         }
-        if (!string.startsWith("\u0110\u00e3 c\u00f3 ng\u01b0\u1eddi tr\u1ea3 l\u1eddi \u0111\u00fang") && !string.startsWith("V\u00e1n ch\u01a1i \u0111\u00e3 k\u1ebft th\u00fac")) {
-            if (string.startsWith("R\u01b0\u01a1ng c\u1ee7a ng\u01b0\u01a1i \u0111\u00e3 \u0111\u1ea7y") && this.iu == 1) {
+        if (!string.startsWith("Đã có người trả lời đúng") && !string.startsWith("Ván chơi đã kết thúc")) {
+            if (string.startsWith("Rương của ngươi đã đầy") && this.iu == 1) {
                 this.dF = true;
                 return true;
             }
-            if (string.indexOf("nh\u1eadn \u0111\u01b0\u1ee3c") != -1 && string.indexOf("Magic powder") != -1) {
+            if (string.indexOf("nhận được") != -1 && string.indexOf("Magic powder") != -1) {
                 this.lz += 1;
                 if (this.lz < iK) {
                     fL.K(string + " (" + this.lz + "/" + iK + ")");
                 }
                 return true;
             }
-            if (string.indexOf("tr\u1ea3 l\u1eddi sai r\u1ed3i") != -1) {
+            if (string.indexOf("trả lời sai rồi") != -1) {
                 return true;
             }
-            if (string.indexOf("mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng") != -1) {
+            if (string.indexOf("mua vật phẩm thành công") != -1) {
                 fH.e.fR();
                 return true;
             }
-            if (string.indexOf("t\u1ea1o thu\u1ed1c th\u00e0nh c\u00f4ng") != -1) {
+            if (string.indexOf("tạo thuốc thành công") != -1) {
                 this.u.fR();
                 return true;
             }
-            if (string.equals("R\u01b0\u01a1ng c\u1ee7a b\u1ea1n \u0111\u00e3 \u0111\u1ea7y")) {
+            if (string.equals("Rương của bạn đã đầy")) {
                 this.dG = true;
                 fH.e.fR();
                 return true;
             }
-            if (string.startsWith("B\u1ea1n c\u1ea7n thu\u1ed1c t\u1ea1o \u0111\u00e1m m\u00e2y")) {
+            if (string.startsWith("Bạn cần thuốc tạo đám mây")) {
                 this.lA = 0;
                 return true;
             }
-            if (string.indexOf("\u0111\u00e3 ch\u1eb7n t\u01b0\u01a1ng t\u00e1c") != -1) {
+            if (string.indexOf("đã chặn tương tác") != -1) {
                 if (this.fp != null) {
                     if (!this.bc.contains(this.fp)) {
                         this.bc.addElement(this.fp);
@@ -454,7 +454,7 @@ extends fh {
     }
 
     public static void hS() {
-        gS.a.a("S\u1ed1 l\u01b0\u1ee3ng b\u1ed9t m\u1ed7i l\u1ea7n \u0111i t\u1ea1o thu\u1ed1c?", new a(), String.valueOf(iK));
+        gS.a.a("Số lượng bột mỗi lần đi tạo thuốc?", new a(), String.valueOf(iK));
     }
 
     private void n(fv fv2) {
@@ -529,7 +529,7 @@ extends fh {
                 fi.void_a(new gR());
                 return;
             }
-            fL.K("Vui l\u00f2ng nh\u1eadp s\u1ed1 l\u01b0\u1ee3ng!");
+            fL.K("Vui lòng nhập số lượng!");
         }
 
     }

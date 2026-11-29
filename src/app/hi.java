@@ -49,7 +49,7 @@ implements be {
             return;
         }
         if (fd.var_dD_a != null) {
-            fd.var_dD_a.b("Nh\u1eadp s\u1ed1 l\u1ea7n farm ho\u1eb7c \u0111\u1ec3 tr\u1ed1ng \u0111\u1ec3 farm kh\u00f4ng gi\u1edbi h\u1ea1n!", new G("OK", new hi(this.lP, true)), null);
+            fd.var_dD_a.b("Nhập số lần farm hoặc để trống để farm không giới hạn!", new G("OK", new hi(this.lP, true)), null);
         }
     }
 
@@ -72,7 +72,7 @@ implements be {
     static void q(int n2, String string) {
         dd dd2;
         if ((dd2 = fd.var_dd_a) != null) {
-            dd2.a("Nh\u1eadp s\u1ed1 l\u1ea7n (\u0111\u1ec3 tr\u1ed1ng: KGH)", new hi(n2, false), 1);
+            dd2.a("Nhập số lần (để trống: KGH)", new hi(n2, false), 1);
             if (string != null) {
                 dd2.m(string);
             }
@@ -126,7 +126,7 @@ implements be {
             hi.q(1, String.valueOf(gZ.jF));
             return;
         }
-        fL.K("B\u1ea1n ch\u01b0a k\u1ebft h\u00f4n!");
+        fL.K("Bạn chưa kết hôn!");
     }
 
     public static void io() {

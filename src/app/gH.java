@@ -48,9 +48,9 @@ public final class gH {
             nArray[1] = n3;
             nArray[2] = gT.a(stringArray);
             int[] nArray2 = nArray;
-            if (string.startsWith("B\u1ea1n c\u00f3 mu\u1ed1n d\u00f9ng") && string.indexOf("\u0111i\u1ec3m luy\u1ec7n r\u1ed3ng \u0111\u1ec3 luy\u1ec7n r\u1ed3ng") != -1) {
+            if (string.startsWith("Bạn có muốn dùng") && string.indexOf("điểm luyện rồng để luyện rồng") != -1) {
                 X = nArray2;
-            } else if (string.startsWith("B\u1ea1n c\u00f3 mu\u1ed1n giao \u0111\u01a1n h\u00e0ng")) {
+            } else if (string.startsWith("Bạn có muốn giao đơn hàng")) {
                 Y = nArray2;
             } else if (((gr)fi.b()).Q() == 0) {
                 Z = nArray2;

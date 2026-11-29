@@ -17,7 +17,7 @@ public final class fw {
         }
         if (string.equals("s")) {
             fw.aW(35);
-            fL.J("Reset t\u1ed1c \u0111\u1ed9 game v\u1ec1 m\u1eb7c \u0111\u1ecbnh!");
+            fL.J("Reset tốc độ game về mặc định!");
             return true;
         }
         StringBuffer stringBuffer = new StringBuffer();
@@ -45,10 +45,10 @@ public final class fw {
             catch (NumberFormatException numberFormatException) {}
         }
         if (n2 > 100) {
-            fL.J("T\u1ed1c \u0111\u1ed9 qu\u00e1 ch\u1eadm s\u1ebd b\u1ecb lag. S\u1ed1 c\u00e0ng nh\u1ecf th\u00ec t\u1ed1c \u0111\u1ed9 c\u00e0ng nhanh!");
+            fL.J("Tốc độ quá chậm sẽ bị lag. Số càng nhỏ thì tốc độ càng nhanh!");
         } else {
             int n4 = n2 <= 0 ? 1 : n2;
-            fL.J("Ch\u1ec9nh t\u1ed1c \u0111\u1ed9 game: ".concat(String.valueOf(n4)));
+            fL.J("Chỉnh tốc độ game: ".concat(String.valueOf(n4)));
             fw.aW(n4);
         }
         return true;

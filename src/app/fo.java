@@ -186,10 +186,10 @@ public final class fo {
             }
             catch (Throwable throwable) {
                 k = null;
-                fr.a("n\u1ea1p captcha.bin", throwable);
+                fr.a("nạp captcha.bin", throwable);
             }
             if (!(k == null || fo.a(k) && fo.a(l))) {
-                fr.B("captcha.bin thi\u1ebfu m\u1eabu, \u0111\u1ec3 ng\u01b0\u1eddi ch\u01a1i t\u1ef1 nh\u1eadp");
+                fr.B("captcha.bin thiếu mẫu, để người chơi tự nhập");
                 k = null;
             }
         }

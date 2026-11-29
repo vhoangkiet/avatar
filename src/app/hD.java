@@ -21,14 +21,14 @@ implements be {
         boolean bl3 = hC.a(hC.bl, n2);
         Vector<String> vector = new Vector<String>();
         if (!bl2 && !bl3) {
-            vector.addElement("Th\u00eam v\u00e0o d.s t\u1ef1 d\u00f9ng");
-            vector.addElement("Th\u00eam v\u00e0o d.s t\u1ef1 b\u1ecf");
+            vector.addElement("Thêm vào d.s tự dùng");
+            vector.addElement("Thêm vào d.s tự bỏ");
         } else {
             if (bl2) {
-                vector.addElement("X\u00f3a kh\u1ecfi d.s t\u1ef1 d\u00f9ng");
+                vector.addElement("Xóa khỏi d.s tự dùng");
             }
             if (bl3) {
-                vector.addElement("X\u00f3a kh\u1ecfi d.s t\u1ef1 b\u1ecf");
+                vector.addElement("Xóa khỏi d.s tự bỏ");
             }
         }
         String[] objectArray = new String[vector.size()];
@@ -70,7 +70,7 @@ implements be {
             if (n3 >= 0) {
                 stringArray = hD.a(n3);
                 for (int i2 = 0; i2 < stringArray.length; ++i2) {
-                    boolean bl2 = stringArray[i2] == "Th\u00eam v\u00e0o d.s t\u1ef1 d\u00f9ng" || stringArray[i2] == "X\u00f3a kh\u1ecfi d.s t\u1ef1 d\u00f9ng" ? true : false;
+                    boolean bl2 = stringArray[i2] == "Thêm vào d.s tự dùng" || stringArray[i2] == "Xóa khỏi d.s tự dùng" ? true : false;
                     vector.addElement(new G(stringArray[i2], new hD((short)n3, bl2)));
                 }
             }

@@ -57,10 +57,10 @@ public final class fz {
             return "";
         }
         if (string.indexOf("Dieu Ky") >= 0) {
-            return "Di\u1ec7u K\u1ef3";
+            return "Diệu Kỳ";
         }
         if (string.indexOf("Hoan My") >= 0) {
-            return "Ho\u00e0n M\u1ef9";
+            return "Hoàn Mỹ";
         }
         if (string.startsWith("Thanh Pho ")) {
             return string.substring(10);
@@ -105,14 +105,14 @@ public final class fz {
             fz.a(graphics, "ID: " + ((n)object).var_java_lang_String_a + (string.length() > 0 ? " - ".concat(String.valueOf(string)) : ""), n3);
             fz.a(graphics, fz.a(((i)object).var_int_arr_b[0], ((i)object).var_int_arr_b[2], ((i)object).K), n3 += 14);
             if (fS.iP > 0) {
-                fz.a(graphics, "Ng\u00e0y h\u1ebft h\u1ea1n: " + fS.fr, n3 += 14);
+                fz.a(graphics, "Ngày hết hạn: " + fS.fr, n3 += 14);
             }
             if (fS.iQ > 0) {
-                fz.a(graphics, "Xu c\u1ea7n up: " + fd.a(fS.iQ), n3 += 14);
+                fz.a(graphics, "Xu cần up: " + fd.a(fS.iQ), n3 += 14);
             }
-            fz.a(graphics, "Xu up \u0111\u01b0\u1ee3c: " + fz.f(fS.iR), n3 += 14);
+            fz.a(graphics, "Xu up được: " + fz.f(fS.iR), n3 += 14);
             if (((i)object).var_short_s != -1 && gr.cK) {
-                fz.a(graphics, "Tim thu \u0111\u01b0\u1ee3c: " + (fS.iV > 0 ? fd.a(fS.iV) : "0"), n3 += 14);
+                fz.a(graphics, "Tim thu được: " + (fS.iV > 0 ? fd.a(fS.iV) : "0"), n3 += 14);
             }
             n3 += 20;
             n3 = hN.b(graphics, n3);

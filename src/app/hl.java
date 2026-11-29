@@ -153,7 +153,7 @@ extends fh {
 
     @Override
     public boolean boolean_b(String string) {
-        if (string.startsWith("Khu v\u1ef1c \u0111\u00e3 \u0111\u1ea7y")) {
+        if (string.startsWith("Khu vực đã đầy")) {
             this.eG();
             if ((this.ma += 1) >= 10) {
                 this.ma = 0;
@@ -170,16 +170,16 @@ extends fh {
             return false;
         }
         String string2 = string.toLowerCase();
-        if (string2.startsWith("b\u1ea1n \u0111\u00e3 h\u1ebft")) {
-            if (string2.indexOf("kim c\u01b0\u01a1ng xanh") != -1) {
+        if (string2.startsWith("bạn đã hết")) {
+            if (string2.indexOf("kim cương xanh") != -1) {
                 this.ex = true;
-            } else if (string2.indexOf("ng\u1ecdc huy\u1ec1n b\u00ed") != -1) {
+            } else if (string2.indexOf("ngọc huyền bí") != -1) {
                 this.ey = true;
             }
-        } else if ((eu || ev) && string2.startsWith("ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 b\u00e1n \u0111\u01b0\u1ee3c")) {
-            if (eu && string2.indexOf("kim c\u01b0\u01a1ng xanh") != -1) {
+        } else if ((eu || ev) && string2.startsWith("chúc mừng bạn đã bán được")) {
+            if (eu && string2.indexOf("kim cương xanh") != -1) {
                 this.bm = System.currentTimeMillis();
-            } else if (ev && string2.indexOf("ng\u1ecdc huy\u1ec1n b\u00ed") != -1) {
+            } else if (ev && string2.indexOf("ngọc huyền bí") != -1) {
                 this.bm = System.currentTimeMillis();
             }
         } else {
@@ -206,7 +206,7 @@ extends fh {
         }
         fU.f(3500L);
         if (n3 == -1) {
-            fr.B("B\u00c1N \u0110\u00c1 kh\u00f4ng c\u00f3 khu n\u00e0o tr\u00ean " + n2 + ", xin l\u1ea1i danh s\u00e1ch");
+            fr.B("BÁN ĐÁ không có khu nào trên " + n2 + ", xin lại danh sách");
             return false;
         }
         this.mc = n3;
@@ -217,7 +217,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto b\u00e1n \u0111\u00e1";
+        return "Auto bán đá";
     }
 
     boolean aw() {
@@ -386,7 +386,7 @@ extends fh {
             return false;
         }
         if (n2 == 2) {
-            fr.B("BANDA t\u1edbi h\u1eb9n c\u1ee7a Nhi\u1ec7m v\u1ee5: th\u00f4i b\u00e1n, tr\u1ea3 quy\u1ec1n cho ".concat(String.valueOf(fh3)));
+            fr.B("BANDA tới hẹn của Nhiệm vụ: thôi bán, trả quyền cho ".concat(String.valueOf(fh3)));
             fv.a.eu();
             fi.eJ();
             return true;
@@ -398,10 +398,10 @@ extends fh {
             ((hk)fh3).hF();
         }
         if (fh2 == null) {
-            fr.B("BANDA t\u1edbi gi\u1edd v\u1ec1 farm nh\u01b0ng ch\u01b0a n\u1ed1i Auto Farm, b\u00e1n ti\u1ebfp");
+            fr.B("BANDA tới giờ về farm nhưng chưa nối Auto Farm, bán tiếp");
             return false;
         }
-        fr.B("BANDA t\u1edbi gi\u1edd v\u1ec1 farm (auto g\u1ecdi: " + fh3 + "): th\u00f4i b\u00e1n, \u0111i farm; phi\u00ean b\u00e1n \u0111\u00e3 ch\u1ea1y " + (System.currentTimeMillis() - this.bm) / 1000L + " s");
+        fr.B("BANDA tới giờ về farm (auto gọi: " + fh3 + "): thôi bán, đi farm; phiên bán đã chạy " + (System.currentTimeMillis() - this.bm) / 1000L + " s");
         this.ez = true;
         fv.a.eu();
         fi.b(fh2);
@@ -443,8 +443,8 @@ extends fh {
     @Override
     protected void void_a(Graphics graphics, int n2) {
         if (bl > 0L) {
-            fz.a(graphics, "Th\u1eddi gian: " + fQ.h((int)((bk - bl) / 1000L)), n2);
-            fz.a(graphics, "Khu hi\u1ec7n t\u1ea1i: " + hp.a.B(), n2 + 14);
+            fz.a(graphics, "Thời gian: " + fQ.h((int)((bk - bl) / 1000L)), n2);
+            fz.a(graphics, "Khu hiện tại: " + hp.a.B(), n2 + 14);
         }
     }
 

@@ -33,7 +33,7 @@ implements Runnable {
 
     static void a(int n2, int n3, be be2) {
         if (n3 <= 0) {
-            fL.K("Vui l\u00f2ng nh\u1eadp s\u1ed1 l\u1ea7n l\u1edbn h\u01a1n 0!");
+            fL.K("Vui lòng nhập số lần lớn hơn 0!");
             return;
         }
         if (n3 == 1) {
@@ -56,7 +56,7 @@ implements Runnable {
     }
 
     public static void a(int n2, be be2) {
-        fd.var_dd_a.a("Nh\u1eadp s\u1ed1 l\u1ea7n d\u00f9ng v\u1eadt ph\u1ea9m n\u00e0y", new a(n2, be2), 1);
+        fd.var_dd_a.a("Nhập số lần dùng vật phẩm này", new a(n2, be2), 1);
         fd.var_dd_a.m("1");
     }
 
@@ -72,11 +72,11 @@ implements Runnable {
 
     static synchronized boolean B(int n2, int n3) {
         if (bT) {
-            fL.K("\u0110ang d\u00f9ng v\u1eadt ph\u1ea9m, ch\u1edd xong l\u01b0\u1ee3t tr\u01b0\u1edbc!");
+            fL.K("Đang dùng vật phẩm, chờ xong lượt trước!");
             return false;
         }
         bT = true;
-        c = new Thread((Runnable)new hH(n2, n3), "Auto M\u1edf Item");
+        c = new Thread((Runnable)new hH(n2, n3), "Auto Mở Item");
         c.start();
         return true;
     }
@@ -89,7 +89,7 @@ implements Runnable {
         }
         catch (Throwable throwable) {}
         bT = false;
-        fL.K("\u0110\u00e3 d\u00f9ng xong: " + n2 + "/" + this.mz + " l\u1ea7n");
+        fL.K("Đã dùng xong: " + n2 + "/" + this.mz + " lần");
     }
 
     static final class a

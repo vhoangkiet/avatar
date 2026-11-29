@@ -54,7 +54,7 @@ extends hc {
 
     void ag(String string) {
         this.gg = string;
-        fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n xong: " + string + " (\u0111\u00e3 \u0111i " + this.bj + "/" + (this.ag == null ? 0 : this.ag.length) + " b\u1ea1n; gi\u00fap c\u00f2n " + this.lQ + ", c\u1ecf c\u00f2n " + this.lR + ", s\u00e2u c\u00f2n " + this.lS + ")");
+        fr.B("NV nông trại bạn xong: " + string + " (đã đi " + this.bj + "/" + (this.ag == null ? 0 : this.ag.length) + " bạn; giúp còn " + this.lQ + ", cỏ còn " + this.lR + ", sâu còn " + this.lS + ")");
         this.is();
         if (fv.a.w() != 25) {
             fE.t(25);
@@ -88,11 +88,11 @@ extends hc {
             this.a(hg2.i_arr_a());
         }
         if (this.bj >= (n2 = this.ag.length)) {
-            this.ag("h\u1ebft danh s\u00e1ch b\u1ea1n b\u00e8 (" + n2 + " ng\u01b0\u1eddi)");
+            this.ag("hết danh sách bạn bè (" + n2 + " người)");
             return;
         }
         String string = this.am[this.bj];
-        fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n: m\u1edf farm " + string + " (" + (this.bj + 1) + "/" + n2 + ")");
+        fr.B("NV nông trại bạn: mở farm " + string + " (" + (this.bj + 1) + "/" + n2 + ")");
         if (fv2.E()) {
             fv2.eu();
         }
@@ -105,12 +105,12 @@ extends hc {
             return;
         }
         if (this.eh && (this.lT += 1) <= 3) {
-            fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n: m\u00e1y ch\u1ee7 b\u00e1o \"\u0110i ch\u1ea7m ch\u1eadm\" khi m\u1edf farm " + string + ", ch\u1edd r\u1ed3i m\u1edf l\u1ea1i (l\u1ea7n " + this.lT + ")");
+            fr.B("NV nông trại bạn: máy chủ báo \"Đi chầm chậm\" khi mở farm " + string + ", chờ rồi mở lại (lần " + this.lT + ")");
             fv2.eu();
             fU.f(aU);
             return;
         }
-        fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n: kh\u00f4ng v\u00e0o \u0111\u01b0\u1ee3c farm " + string + (this.eh ? " (m\u00e1y ch\u1ee7 v\u1eabn b\u00e1o \u0111i ch\u1ea7m ch\u1eadm)" : "") + ", sang ng\u01b0\u1eddi k\u1ebf");
+        fr.B("NV nông trại bạn: không vào được farm " + string + (this.eh ? " (máy chủ vẫn báo đi chầm chậm)" : "") + ", sang người kế");
         this.lT = 0;
         this.bj += 1;
     }
@@ -167,7 +167,7 @@ extends hc {
                     this.ig();
                     n2 = 0;
                 } else {
-                    fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n " + string + ": t\u01b0\u1edbi \u00f4 1 server kh\u00f4ng x\u00e1c nh\u1eadn (l\u1ea7n " + ++n2 + ")");
+                    fr.B("NV nông trại bạn " + string + ": tưới ô 1 server không xác nhận (lần " + ++n2 + ")");
                 }
                 fU.f(aW);
             }
@@ -187,10 +187,10 @@ extends hc {
             n2 = this.a(i2, 123, string, n2);
         }
         if (this.lQ <= 0 && this.lS <= 0 && this.lR <= 0) {
-            this.ag("\u0111\u1ee7 s\u1ed1");
+            this.ag("đủ số");
             return;
         }
-        fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n " + string + ": " + (n2 >= 3 ? "3 l\u1ea7n li\u1ec1n server kh\u00f4ng x\u00e1c nh\u1eadn" : "h\u1ebft vi\u1ec7c \u1edf farm n\u00e0y") + " (c\u00f2n gi\u00fap " + this.lQ + ", s\u00e2u " + this.lS + ", c\u1ecf " + this.lR + "), sang ng\u01b0\u1eddi k\u1ebf");
+        fr.B("NV nông trại bạn " + string + ": " + (n2 >= 3 ? "3 lần liền server không xác nhận" : "hết việc ở farm này") + " (còn giúp " + this.lQ + ", sâu " + this.lS + ", cỏ " + this.lR + "), sang người kế");
         fU.f(aY);
         this.is();
         this.bj += 1;
@@ -212,7 +212,7 @@ extends hc {
             this.am[n3] = iArray[n2].var_java_lang_String_a;
             ++n3;
         }
-        fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n: danh s\u00e1ch " + n3 + " ng\u01b0\u1eddi");
+        fr.B("NV nông trại bạn: danh sách " + n3 + " người");
     }
 
     @Override
@@ -225,26 +225,26 @@ extends hc {
 
     @Override
     public String toString() {
-        return "Nhi\u1ec7m v\u1ee5: N\u00f4ng tr\u1ea1i b\u1ea1n b\u00e8";
+        return "Nhiệm vụ: Nông trại bạn bè";
     }
 
     @Override
     public void void_a(Graphics graphics, int n2) {
         String string;
         if ((string = hg.a.A()) != null) {
-            fz.a(graphics, "Farm b\u1ea1n: ".concat(String.valueOf(string)), n2);
+            fz.a(graphics, "Farm bạn: ".concat(String.valueOf(string)), n2);
             n2 += 14;
         }
         if (this.lQ > 0) {
-            fz.a(graphics, "Gi\u00fap b\u1ea1n b\u00e8 c\u00f2n: " + this.lQ, n2);
+            fz.a(graphics, "Giúp bạn bè còn: " + this.lQ, n2);
             n2 += 14;
         }
         if (this.lR > 0) {
-            fz.a(graphics, "Di\u1ec7t c\u1ecf c\u00f2n: " + this.lR, n2);
+            fz.a(graphics, "Diệt cỏ còn: " + this.lR, n2);
             n2 += 14;
         }
         if (this.lS > 0) {
-            fz.a(graphics, "Di\u1ec7t s\u00e2u c\u00f2n: " + this.lS, n2);
+            fz.a(graphics, "Diệt sâu còn: " + this.lS, n2);
         }
     }
 
@@ -263,7 +263,7 @@ extends hc {
             }
             this.ig();
         } else {
-            fr.B("NV n\u00f4ng tr\u1ea1i b\u1ea1n " + string + ": " + (n3 == 124 ? "x\u1ecbt s\u00e2u" : "x\u1ecbt c\u1ecf") + " \u00f4 " + n2 + " server kh\u00f4ng x\u00e1c nh\u1eadn (l\u1ea7n " + (n4 + 1) + ")");
+            fr.B("NV nông trại bạn " + string + ": " + (n3 == 124 ? "xịt sâu" : "xịt cỏ") + " ô " + n2 + " server không xác nhận (lần " + (n4 + 1) + ")");
         }
         fU.f(aX);
         if (bl2) {
@@ -274,12 +274,12 @@ extends hc {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (this.dW && string.startsWith("\u0110i ch\u1ea7m ch\u1eadm th\u00f4i ch\u1ee9 b\u1ea1n")) {
+        if (this.dW && string.startsWith("Đi chầm chậm thôi chứ bạn")) {
             this.eh = true;
             this.dW = false;
             return true;
         }
-        if (this.dW && string.equals("N\u00f4ng tr\u1ea1i \u0111ang c\u00f3 ng\u01b0\u1eddi")) {
+        if (this.dW && string.equals("Nông trại đang có người")) {
             this.dW = false;
             return true;
         }
@@ -291,7 +291,7 @@ extends hc {
         fv fv2;
         if (!(fv2 = fv.a).L()) {
             if (this.lQ <= 0 && this.lR <= 0 && this.lS <= 0) {
-                this.ag("\u0111\u00e3 \u0111\u1ee7 s\u1ed1");
+                this.ag("đã đủ số");
                 return;
             }
             if (fv2.w() == 53) {

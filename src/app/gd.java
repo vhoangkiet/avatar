@@ -157,7 +157,7 @@ extends fh {
         if (gm.k[4] && gg.k("luyenrong")) {
             if (this.jO == 0) {
                 this.cx = false;
-                fL.J("Luy\u1ec7n r\u1ed3ng");
+                fL.J("Luyện rồng");
             }
             if (this.cx) {
                 gg.W("luyenrong");
@@ -251,7 +251,7 @@ extends fh {
             gq.fL();
             fi.void_a(gd2);
             gd2.fT();
-            fL.J("B\u1eadt Auto: S\u1ef1 ki\u1ec7n");
+            fL.J("Bật Auto: Sự kiện");
             return;
         }
     }
@@ -262,10 +262,10 @@ extends fh {
             if (gk.O()) {
                 gj.a(string, fv.a.w(), System.currentTimeMillis());
             }
-            if (gn.h(string, "Luy\u1ec7n r\u1ed3ng th\u00e0nh c\u00f4ng")) {
+            if (gn.h(string, "Luyện rồng thành công")) {
                 this.cx = true;
             }
-            if (string.trim().equalsIgnoreCase("B\u1ea1n \u0111\u00e3 nh\u1eadn qu\u00e0 b\u00e1o danh ng\u00e0y h\u00f4m nay") && fv.a.w() == 25) {
+            if (string.trim().equalsIgnoreCase("Bạn đã nhận quà báo danh ngày hôm nay") && fv.a.w() == 25) {
                 gg.W("diemdanhhangngay");
             }
             gk.Y(string);
@@ -274,7 +274,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Auto S\u1ef1 ki\u1ec7n";
+        return "Auto Sự kiện";
     }
 
     @Override
@@ -397,21 +397,21 @@ extends fh {
             return n2;
         }
         long l2 = System.currentTimeMillis();
-        fz.a(graphics, "V\u1ec1 Farm: " + gd2.b(l2), n2);
+        fz.a(graphics, "Về Farm: " + gd2.b(l2), n2);
         int n3 = n2 + 13;
         if (gm.X()) {
-            fz.a(graphics, "T\u00ecm NPC: " + gq.g(l2), n3);
+            fz.a(graphics, "Tìm NPC: " + gq.g(l2), n3);
             n3 += 13;
         }
-        fz.a(graphics, "Qu\u00e0 FARM: " + gj.d(l2), n3);
-        fz.a(graphics, "Qu\u00e0 FISH: " + gj.e(l2) + (gj.i(l2) ? " (Xong)" : ""), n3 += 13);
+        fz.a(graphics, "Quà FARM: " + gj.d(l2), n3);
+        fz.a(graphics, "Quà FISH: " + gj.e(l2) + (gj.i(l2) ? " (Xong)" : ""), n3 += 13);
         n3 += 13;
         if (gm.X()) {
-            fz.a(graphics, "Qu\u00e0 NPC: " + gj.c(l2) + (gj.h(l2) ? " (Xong)" : ""), n3);
+            fz.a(graphics, "Quà NPC: " + gj.c(l2) + (gj.h(l2) ? " (Xong)" : ""), n3);
             n3 += 13;
         }
         if (gg.boolean_a("ddsk", l2)) {
-            fz.a(graphics, "\u0110i\u1ec3m danh: \u0110\u00e3 th\u1ef1c hi\u1ec7n", n3);
+            fz.a(graphics, "Điểm danh: Đã thực hiện", n3);
         } else {
             fz.a(graphics, "Daily event reset sau: " + gq.f(gg.long_b("ddsk", l2)), n3);
         }
@@ -420,7 +420,7 @@ extends fh {
 
     void a(gu gu2) {
         if (gm.k[1] && gg.k("muasua")) {
-            fL.J("Mua s\u1eefa dinh d\u01b0\u1ee1ng");
+            fL.J("Mua sữa dinh dưỡng");
             gu2.bw(0);
             gg.W("muasua");
             gd.t(1000L);
@@ -438,7 +438,7 @@ extends fh {
 
     void c(fv fv2) {
         if (gg.k("diemdanhhangngay")) {
-            fL.J("\u0110i\u1ec3m danh");
+            fL.J("Điểm danh");
             fv2.k(43, 2, 0);
             gd.t(1000L);
         }
@@ -490,7 +490,7 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (this.var_gh_a.cD && string.startsWith("Ch\u00fac m\u1eebng b\u1ea1n \u0111\u00e3 b\u00e1n") && string.indexOf("B\u1ea1n c\u00f2n l\u1ea1i") != -1) {
+        if (this.var_gh_a.cD && string.startsWith("Chúc mừng bạn đã bán") && string.indexOf("Bạn còn lại") != -1) {
             gw.o.fR();
             return true;
         }
@@ -502,7 +502,7 @@ extends fh {
         this.v();
         if (!fJ.L()) {
             if (this.a(300000L)) {
-                fr.B("S\u1ef0 KI\u1ec6N 5 ph\u00fat kh\u00f4ng ti\u1ebfn tri\u1ec3n \u1edf b\u01b0\u1edbc " + this.jN + "/" + this.iu);
+                fr.B("SỰ KIỆN 5 phút không tiến triển ở bước " + this.jN + "/" + this.iu);
                 gd.eI();
                 return;
             }
@@ -623,7 +623,7 @@ extends fh {
 
     void d(gu gu2) {
         if (gg.k("doinlsk")) {
-            fL.J("\u0110\u1ed5i nguy\u00ean li\u1ec7u s\u1ef1 ki\u1ec7n");
+            fL.J("Đổi nguyên liệu sự kiện");
             if (gm.kd > 0) {
                 gu2.b(22, (byte)1, "" + gm.kd);
             }
@@ -644,13 +644,13 @@ extends fh {
 
     public String b(long l2) {
         if (this.ar <= 0L) {
-            return "\u0110ang v\u1ec1 Farm";
+            return "Đang về Farm";
         }
         long l3 = this.ar - l2;
         if (l3 < 0L) {
             l3 = 0L;
         }
-        return gq.f(l3) + (this.cy ? " (Thu ho\u1ea1ch)" : "");
+        return gq.f(l3) + (this.cy ? " (Thu hoạch)" : "");
     }
 
     public static boolean O() {
@@ -683,7 +683,7 @@ extends fh {
 
     void c(gu gu2) {
         if (gm.k[6] && gg.k("dotlo")) {
-            fL.J("Ch\u00e2m l\u1eeda");
+            fL.J("Châm lửa");
             gu2.n(35, 0, 0);
             gg.W("dotlo");
             gd.t(1000L);
@@ -779,7 +779,7 @@ extends fh {
     void d(fv fv2) {
         if (gm.k[3] && gg.k("aprong")) {
             if (this.jO == 0) {
-                fL.J("\u1ea4p r\u1ed3ng");
+                fL.J("Ấp rồng");
             }
             if (this.jO < n.length) {
                 int n2 = this.jO;
@@ -798,7 +798,7 @@ extends fh {
     void b(gu gu2) {
         if (gm.k[5] && gg.k("giaohang")) {
             if (this.jO == 0) {
-                fL.J("Giao \u0111\u01a1n h\u00e0ng");
+                fL.J("Giao đơn hàng");
             }
             if (this.jO < 5) {
                 int n2 = this.jO;
@@ -859,7 +859,7 @@ extends fh {
 
         @Override
         public String toString() {
-            return "V\u1ec1 ch\u0103m farm";
+            return "Về chăm farm";
         }
 
     }

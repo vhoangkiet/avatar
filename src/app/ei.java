@@ -61,7 +61,7 @@ extends dF {
     @Override
     public final void b(Graphics graphics) {
         fd.var_dq_a.t(graphics);
-        ei.a(graphics, "Ph\u00f2ng " + var_java_lang_String_p);
+        ei.a(graphics, "Phòng " + var_java_lang_String_p);
         fd.var_dq_a.a(graphics, this.aA, this.gR, this.gQ);
     }
 

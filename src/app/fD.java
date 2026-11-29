@@ -40,7 +40,7 @@ ItemStateListener {
     private final Command g;
     private final TextField d;
     private static boolean ck;
-    private final Command f = new Command("\u0110\u0103ng nh\u1eadp", 4, 1);
+    private final Command f = new Command("Đăng nhập", 4, 1);
     private final Command h;
     private int bj;
     private final TextField c;
@@ -50,18 +50,18 @@ ItemStateListener {
     private final ChoiceGroup var_javax_microedition_lcdui_ChoiceGroup_a;
     private final Form b;
     public fD() {
-        this.g = new Command("Tho\u00e1t", 2, 2);
-        this.h = new Command("X\u00f3a", 1, 2);
-        this.i = new Command("S\u1eeda", 1, 2);
-        this.j = new Command("Th\u00eam", 1, 2);
-        this.k = new Command("L\u01b0u", 4, 1);
-        this.l = new Command("H\u1ee7y", 3, 2);
-        this.m = new Command("\u0110\u1ed3ng \u00fd", 4, 1);
-        this.n = new Command("Kh\u00f4ng", 1, 2);
-        this.c = new TextField("T\u00e0i kho\u1ea3n:", null, 32, 0);
-        this.d = new TextField("M\u1eadt kh\u1ea9u:", null, 32, 65536);
+        this.g = new Command("Thoát", 2, 2);
+        this.h = new Command("Xóa", 1, 2);
+        this.i = new Command("Sửa", 1, 2);
+        this.j = new Command("Thêm", 1, 2);
+        this.k = new Command("Lưu", 4, 1);
+        this.l = new Command("Hủy", 3, 2);
+        this.m = new Command("Đồng ý", 4, 1);
+        this.n = new Command("Không", 1, 2);
+        this.c = new TextField("Tài khoản:", null, 32, 0);
+        this.d = new TextField("Mật khẩu:", null, 32, 65536);
         String[] stringArray = new String[1];
-        stringArray[0] = "Hi\u1ec7n m\u1eadt kh\u1ea9u";
+        stringArray[0] = "Hiện mật khẩu";
         this.var_javax_microedition_lcdui_ChoiceGroup_a = new ChoiceGroup("", 2, stringArray, null);
         this.b = new Form("");
         this.bj = -1;
@@ -101,7 +101,7 @@ ItemStateListener {
         }
         if (command == this.j) {
             this.bj = -1;
-            this.b.setTitle("Th\u00eam t\u00e0i kho\u1ea3n");
+            this.b.setTitle("Thêm tài khoản");
             this.c.setString("");
             this.d.setString("");
             fM.a((Displayable)this.b);
@@ -122,7 +122,7 @@ ItemStateListener {
             this.bj = this.var_javax_microedition_lcdui_List_a.getSelectedIndex();
             if (command != this.f && command != List.SELECT_COMMAND) {
                 if (command == this.h) {
-                    this.var_javax_microedition_lcdui_Alert_a = new Alert("C\u1ea3nh b\u00e1o", "X\u00f3a acc n\u00e0y kh\u1ecfi danh s\u00e1ch \u0111\u00e3 l\u01b0u, d\u1eef li\u1ec7u up thu\u00ea c\u1ee7a acc n\u00e0y bao g\u1ed3m ng\u00e0y up, xu up \u0111\u01b0\u1ee3c,... c\u0169ng b\u1ecb x\u00f3a theo! B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n x\u00f3a t\u00e0i kho\u1ea3n n\u00e0y?", null, AlertType.WARNING);
+                    this.var_javax_microedition_lcdui_Alert_a = new Alert("Cảnh báo", "Xóa acc này khỏi danh sách đã lưu, dữ liệu up thuê của acc này bao gồm ngày up, xu up được,... cũng bị xóa theo! Bạn có chắc muốn xóa tài khoản này?", null, AlertType.WARNING);
                     this.var_javax_microedition_lcdui_Alert_a.setTimeout(-2);
                     this.var_javax_microedition_lcdui_Alert_a.addCommand(this.m);
                     this.var_javax_microedition_lcdui_Alert_a.addCommand(this.n);
@@ -131,7 +131,7 @@ ItemStateListener {
                     return;
                 }
                 if (command != this.i) return;
-                this.b.setTitle("S\u1eeda t\u00e0i kho\u1ea3n");
+                this.b.setTitle("Sửa tài khoản");
                 this.c.setString(ff.b(this.bj));
                 this.d.setString(ff.c(this.bj));
                 fM.a((Displayable)this.b);
@@ -161,7 +161,7 @@ ItemStateListener {
             int n2 = ff.d(string);
             if (this.bj >= 0 && this.bj < ff.s()) {
                 if (n2 >= 0 && n2 != this.bj) {
-                    fM.a((Displayable)new Alert("L\u1ed7i", "T\u00e0i kho\u1ea3n \"" + string + "\" \u0111\u00e3 t\u1ed3n t\u1ea1i!", null, AlertType.ERROR));
+                    fM.a((Displayable)new Alert("Lỗi", "Tài khoản \"" + string + "\" đã tồn tại!", null, AlertType.ERROR));
                     return;
                 }
                 ff.b(this.bj, string, string2);
@@ -169,7 +169,7 @@ ItemStateListener {
                 ff.boolean_a(string, string2);
             } else {
                 if (string2.equals(ff.c(n2))) {
-                    fM.a((Displayable)new Alert("L\u1ed7i", "T\u00e0i kho\u1ea3n \"" + string + "\" \u0111\u00e3 t\u1ed3n t\u1ea1i!", null, AlertType.ERROR));
+                    fM.a((Displayable)new Alert("Lỗi", "Tài khoản \"" + string + "\" đã tồn tại!", null, AlertType.ERROR));
                     return;
                 }
                 ff.b(n2, string, string2);
@@ -177,7 +177,7 @@ ItemStateListener {
             this.aT();
             return;
         }
-        fM.a((Displayable)new Alert("L\u1ed7i", "B\u1ea1n ch\u01b0a nh\u1eadp t\u00e0i kho\u1ea3n ho\u1eb7c m\u1eadt kh\u1ea9u!", null, AlertType.WARNING));
+        fM.a((Displayable)new Alert("Lỗi", "Bạn chưa nhập tài khoản hoặc mật khẩu!", null, AlertType.WARNING));
     }
 
     @Override
@@ -186,14 +186,14 @@ ItemStateListener {
         ff.dl();
         int n2 = ff.s();
         if (n2 == 0) {
-            Form form = new Form("Th\u00eam t\u00e0i kho\u1ea3n");
-            form.append("Danh s\u00e1ch tr\u1ed1ng!");
+            Form form = new Form("Thêm tài khoản");
+            form.append("Danh sách trống!");
             form.addCommand(this.g);
             form.addCommand(this.j);
             form.setCommandListener((CommandListener)this);
             fM.a((Displayable)form);
         } else {
-            this.var_javax_microedition_lcdui_List_a = new List("Qu\u1ea3n l\u00fd t\u00e0i kho\u1ea3n", 3);
+            this.var_javax_microedition_lcdui_List_a = new List("Quản lý tài khoản", 3);
             String string = dl.a().c.g().trim().toLowerCase();
             for (int i2 = 0; i2 < n2; ++i2) {
                 String string2 = ff.b(i2);

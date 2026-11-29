@@ -24,13 +24,13 @@ extends fh {
 
     @Override
     public String toString() {
-        return (this.fc == 101 ? "H\u00f4n " : "\u0110\u00e1nh ") + this.a + " " + this.jF + " l\u1ea7n";
+        return (this.fc == 101 ? "Hôn " : "Đánh ") + this.a + " " + this.jF + " lần";
     }
 
     @Override
     protected void eB() {
         if (this.mx >= this.jF) {
-            fL.J("Xong " + this.mx + " l\u1ea7n");
+            fL.J("Xong " + this.mx + " lần");
             fi.eJ();
             return;
         }
@@ -51,7 +51,7 @@ extends fh {
     public static void av(int n2, int n3) {
         i i2;
         if ((i2 = hE.a.a()) == null) {
-            fL.K("H\u00e3y ch\u1ecdn m\u1ed9t ng\u01b0\u1eddi tr\u01b0\u1edbc r\u1ed3i g\u00f5 l\u1ea1i l\u1ec7nh");
+            fL.K("Hãy chọn một người trước rồi gõ lại lệnh");
             return;
         }
         fi.eL();

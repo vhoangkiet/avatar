@@ -51,38 +51,38 @@ Runnable {
         nArray[31] = 58;
         D = nArray;
         String[] stringArray = new String[32];
-        stringArray[0] = "Khu m\u1eb7t tr\u1eddi";
-        stringArray[1] = "Khu quay s\u1ed1 c\u0169";
-        stringArray[2] = "Khu \u0111\u1ea5u gi\u00e1 c\u0169";
-        stringArray[3] = "Khu \u0103n xin tr\u00e1i";
-        stringArray[4] = "Khu c\u01b0\u1edbi clan";
-        stringArray[5] = "Khu t\u00e0i x\u1ec9u";
-        stringArray[6] = "Khu c\u00f4 gi\u00e1o";
-        stringArray[7] = "D\u01b0\u1edbi khu c\u00f4 gi\u00e1o";
-        stringArray[8] = "Khu 4 con v\u1ecbt";
-        stringArray[9] = "Khu gi\u1ea3i tr\u00ed";
-        stringArray[10] = "Khu l\u1ec5 \u0111\u01b0\u1eddng";
-        stringArray[11] = "Khu c\u00f4ng vi\u00ean";
-        stringArray[12] = "Khu tr\u1ed1ng";
-        stringArray[13] = "Khu sinh th\u00e1i";
-        stringArray[14] = "Khu c\u00e1 r\u00f4";
-        stringArray[15] = "Khu c\u00e1 l\u00f3c";
-        stringArray[16] = "Khu c\u00e1 m\u1eadp";
-        stringArray[17] = "Khu ngo\u1ea1i \u00f4";
-        stringArray[18] = "Khu nh\u00e0 t\u00f9";
-        stringArray[19] = "Khu nh\u00e0 \u1edf";
-        stringArray[20] = "Khu mua s\u1eafm";
-        stringArray[21] = "N\u00f4ng tr\u1ea1i";
-        stringArray[22] = "\u0110\u1ea3o Hawai";
-        stringArray[23] = "Bi\u1ec3n Hawai";
-        stringArray[24] = "Bi\u1ec3n Hawai tr\u00e1i";
-        stringArray[25] = "Bi\u1ec3n Hawai ph\u1ea3i";
-        stringArray[26] = "Ai c\u1eadp";
-        stringArray[27] = "Sa m\u1ea1c";
-        stringArray[28] = "V\u0110B\u0110";
-        stringArray[29] = "Map ph\u00f9 th\u1ee7y";
-        stringArray[30] = "Tr\u00e1i ph\u00f9 th\u1ee7y";
-        stringArray[31] = "Ph\u1ea3i ph\u00f9 th\u1ee7y";
+        stringArray[0] = "Khu mặt trời";
+        stringArray[1] = "Khu quay số cũ";
+        stringArray[2] = "Khu đấu giá cũ";
+        stringArray[3] = "Khu ăn xin trái";
+        stringArray[4] = "Khu cưới clan";
+        stringArray[5] = "Khu tài xỉu";
+        stringArray[6] = "Khu cô giáo";
+        stringArray[7] = "Dưới khu cô giáo";
+        stringArray[8] = "Khu 4 con vịt";
+        stringArray[9] = "Khu giải trí";
+        stringArray[10] = "Khu lễ đường";
+        stringArray[11] = "Khu công viên";
+        stringArray[12] = "Khu trống";
+        stringArray[13] = "Khu sinh thái";
+        stringArray[14] = "Khu cá rô";
+        stringArray[15] = "Khu cá lóc";
+        stringArray[16] = "Khu cá mập";
+        stringArray[17] = "Khu ngoại ô";
+        stringArray[18] = "Khu nhà tù";
+        stringArray[19] = "Khu nhà ở";
+        stringArray[20] = "Khu mua sắm";
+        stringArray[21] = "Nông trại";
+        stringArray[22] = "Đảo Hawai";
+        stringArray[23] = "Biển Hawai";
+        stringArray[24] = "Biển Hawai trái";
+        stringArray[25] = "Biển Hawai phải";
+        stringArray[26] = "Ai cập";
+        stringArray[27] = "Sa mạc";
+        stringArray[28] = "VĐBĐ";
+        stringArray[29] = "Map phù thủy";
+        stringArray[30] = "Trái phù thủy";
+        stringArray[31] = "Phải phù thủy";
         Q = stringArray;
         L = 30000L;
         fE.m(0, 36, 97);
@@ -123,15 +123,15 @@ Runnable {
     public final void aT() {
         fh fh2;
         if ((fh2 = fi.b()) != null) {
-            fL.J("Kh\u00f4ng th\u1ec3 chuy\u1ec3n map khi \u0111ang b\u1eadt: " + fh2.toString());
+            fL.J("Không thể chuyển map khi đang bật: " + fh2.toString());
             return;
         }
         if (fv.a.w() == this.iK) {
-            fL.J("B\u1ea1n \u0111ang \u1edf map n\u00e0y r\u1ed3i!");
+            fL.J("Bạn đang ở map này rồi!");
             return;
         }
         if (!fE.boolean_m(this.iK)) {
-            fL.J("Map id " + this.iK + " ch\u01b0a \u0111\u01b0\u1ee3c h\u1ed7 tr\u1ee3 di chuy\u1ec3n nhanh!");
+            fL.J("Map id " + this.iK + " chưa được hỗ trợ di chuyển nhanh!");
             return;
         }
         fv.a.fg();
@@ -482,7 +482,7 @@ Runnable {
     public final void run() {
         try {
             if (!fE.u(this.iK)) {
-                fL.J("Kh\u00f4ng th\u1ec3 chuy\u1ec3n map!");
+                fL.J("Không thể chuyển map!");
             }
             return;
         }

@@ -49,7 +49,7 @@ extends fh {
                     return;
                 }
                 if (this.hr != 11) {
-                    fL.J("H\u00e3y ch\u1edd \u0111\u1ebfn khi farm xong");
+                    fL.J("Hãy chờ đến khi farm xong");
                 }
                 try {
                     this.R(gu2);
@@ -86,21 +86,21 @@ extends fh {
             gu2.aj(gt2.kQ, n4);
             if (gw.n.b(n5, 5000L)) {
                 ++n2;
-                fL.J("No b\u1ee5ng");
+                fL.J("No bụng");
                 fU.f(500L);
                 continue;
             }
             ++n3;
         }
         if (n3 > 0) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a cho \u0103n xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(7));
+            gD.a("Có lỗi xảy ra! Chưa cho ăn xong. Bạn có muốn thử lại không?", new gC(7));
             return;
         }
         if (n2 > 0) {
-            fL.K("\u0110\u00e3 cho \u0103n xong!");
+            fL.K("Đã cho ăn xong!");
             return;
         }
-        fL.K("Kh\u00f4ng con n\u00e0o \u0111\u00f3i!");
+        fL.K("Không con nào đói!");
     }
 
     public static gC a(int n2, boolean bl2) {
@@ -138,12 +138,12 @@ extends fh {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.startsWith("N\u00f4ng tr\u1ea1i c\u1ee7a b\u1ea1n hi\u1ec7n t\u1ea1i \u0111ang c\u00f3 ")) {
+        if (string.startsWith("Nông trại của bạn hiện tại đang có ")) {
             gw.s.fR();
             return true;
         }
-        if (!string.startsWith("B\u1ea1n ch\u1ec9 c\u00f3 th\u1ec3 mua t\u1ed1i \u0111a") && !string.startsWith("B\u1ea1n \u0111\u00e3 mua v\u1eadt ph\u1ea9m th\u00e0nh c\u00f4ng")) {
-            if (!string.startsWith("B\u1ea1n kh\u00f4ng th\u1ec3 mua th\u00eam") && !string.equals("H\u1ed3 c\u00e1 \u0111\u00e3 \u0111\u1ea7y")) {
+        if (!string.startsWith("Bạn chỉ có thể mua tối đa") && !string.startsWith("Bạn đã mua vật phẩm thành công")) {
+            if (!string.startsWith("Bạn không thể mua thêm") && !string.equals("Hồ cá đã đầy")) {
                 return super.boolean_b(string);
             }
             gw.n.fR();
@@ -187,9 +187,9 @@ extends fh {
             ++n4;
         }
         if (n4 <= 0) {
-            fL.K("Kh\u00f4ng c\u00f3 tr\u1ed3ng n\u00e0o \u0111\u01b0\u1ee3c thu ho\u1ea1ch!");
+            fL.K("Không có trồng nào được thu hoạch!");
         } else if (!gw.m.b(n3, 5000L)) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a thu ho\u1ea1ch xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(6));
+            gD.a("Có lỗi xảy ra! Chưa thu hoạch xong. Bạn có muốn thử lại không?", new gC(6));
         } else {
             gD.gT();
         }
@@ -261,17 +261,17 @@ extends fh {
                 if (gt2 == null || !gC.s(gt2.kR, this.kY)) continue;
                 n2 = gu2.N(gt2.kR) * 60;
                 if (!this.dl && gt2.f <= n2) {
-                    fL.J("Em c\u00f2n nh\u1ecf");
+                    fL.J("Em còn nhỏ");
                     continue;
                 }
                 if (gt2.f > n2 && gt2.g < 95) {
-                    fL.J("B\u01a1m thu\u1ed1c b\u1ed5 \u0111\u00e3");
+                    fL.J("Bơm thuốc bổ đã");
                     continue;
                 }
                 vector.addElement(gt2);
             }
             if (vector.isEmpty()) {
-                fL.K("Kh\u00f4ng c\u00f3 g\u00ec \u0111\u1ec3 b\u00e1n!");
+                fL.K("Không có gì để bán!");
                 return;
             }
             for (n3 = 0; n3 < vector.size() && this.T(); ++n3) {
@@ -283,7 +283,7 @@ extends fh {
                 fL.J("Bye bye T.T");
                 fU.f(500L);
             }
-            fL.K("S\u1ed1 v\u1eadt nu\u00f4i \u0111\u00e3 b\u00e1n: " + this.kZ);
+            fL.K("Số vật nuôi đã bán: " + this.kZ);
         }
     }
 
@@ -291,25 +291,25 @@ extends fh {
     public String toString() {
         switch (this.hr) {
             case 1: {
-                return "\u0110ang t\u01b0\u1edbi n\u01b0\u1edbc";
+                return "Đang tưới nước";
             }
             case 4: {
-                return "B\u00f3n ph\u00e2n";
+                return "Bón phân";
             }
             case 5: {
-                return "Di\u1ec7t s\u00e2u c\u1ecf";
+                return "Diệt sâu cỏ";
             }
             case 7: {
-                return "Cho v\u1eadt nu\u00f4i \u0103n";
+                return "Cho vật nuôi ăn";
             }
             case 8: {
-                return "Ch\u1eefa b\u1ec7nh";
+                return "Chữa bệnh";
             }
             case 9: {
-                return "B\u01a1m thu\u1ed1c b\u1ed5";
+                return "Bơm thuốc bổ";
             }
             case 11: {
-                return "B\u00e1n v\u1eadt nu\u00f4i";
+                return "Bán vật nuôi";
             }
         }
         return "";
@@ -355,14 +355,14 @@ extends fh {
             return;
         }
         if (n4 > 0) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a di\u1ec7t h\u1ebft s\u00e2u c\u1ecf. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(5));
+            gD.a("Có lỗi xảy ra! Chưa diệt hết sâu cỏ. Bạn có muốn thử lại không?", new gC(5));
             return;
         }
         if (n3 > 0) {
-            fL.K("\u0110\u00e3 di\u1ec7t s\u00e2u c\u1ecf xong!");
+            fL.K("Đã diệt sâu cỏ xong!");
             return;
         }
-        fL.K("Kh\u00f4ng c\u00f3 vi\u1ec7c g\u00ec \u0111\u1ec3 l\u00e0m!");
+        fL.K("Không có việc gì để làm!");
     }
 
     private void aa(gu gu2) {
@@ -386,14 +386,14 @@ extends fh {
             ++n2;
         }
         if (n3 > 0) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a b\u01a1m thu\u1ed1c b\u1ed5 xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(9));
+            gD.a("Có lỗi xảy ra! Chưa bơm thuốc bổ xong. Bạn có muốn thử lại không?", new gC(9));
             return;
         }
         if (n2 > 0) {
-            fL.K("\u0110\u00e3 b\u01a1m thu\u1ed1c b\u1ed5 xong!");
+            fL.K("Đã bơm thuốc bổ xong!");
             return;
         }
-        fL.K("T\u1ea5t c\u1ea3 \u0111\u1ec1u kh\u1ecfe kh\u00f4ng c\u1ea7n thu\u1ed1c b\u1ed5!");
+        fL.K("Tất cả đều khỏe không cần thuốc bổ!");
     }
 
     public static boolean s(int n2, int n3) {
@@ -422,7 +422,7 @@ extends fh {
             ++n2;
         }
         if (n2 == 0) {
-            fL.K("Kh\u00f4ng c\u00f3 g\u00ec \u0111\u1ec3 thu ho\u1ea1ch!");
+            fL.K("Không có gì để thu hoạch!");
         }
     }
 
@@ -469,7 +469,7 @@ extends fh {
                 gu2.aj(gt2.kQ, 121);
                 if (gw.n.b(n4, 5000L)) {
                     ++n2;
-                    string = "Kh\u1ecfi ti\u00eau ch\u1ea3y";
+                    string = "Khỏi tiêu chảy";
                     fU.f(500L);
                 } else {
                     ++n3;
@@ -483,7 +483,7 @@ extends fh {
                     if (!string.equals("")) {
                         string = string + ", ";
                     }
-                    string = string + "Kh\u1ecfi c\u00fam";
+                    string = string + "Khỏi cúm";
                     fU.f(500L);
                 } else {
                     ++n3;
@@ -493,14 +493,14 @@ extends fh {
             fL.J(string);
         }
         if (n3 > 0) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a ch\u1eefa b\u00eanh xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(8));
+            gD.a("Có lỗi xảy ra! Chưa chữa bênh xong. Bạn có muốn thử lại không?", new gC(8));
             return;
         }
         if (n2 > 0) {
-            fL.K("\u0110\u00e3 ch\u1eefa b\u00eanh xong!");
+            fL.K("Đã chữa bênh xong!");
             return;
         }
-        fL.K("T\u1ea5t c\u1ea3 \u0111\u1ec1u kh\u1ecfe!");
+        fL.K("Tất cả đều khỏe!");
     }
 
     private void S(gu gu2) {
@@ -512,7 +512,7 @@ extends fh {
             if (!gw.m.b(n2, 5000L)) continue;
             fU.f(500L);
         }
-        fL.K("\u0110\u00e3 t\u01b0\u1edbi n\u01b0\u1edbc xong!");
+        fL.K("Đã tưới nước xong!");
     }
 
     private void U(gu gu2) {
@@ -558,22 +558,22 @@ extends fh {
         }
         if (n2 <= 0) {
             W = null;
-            fL.K("C\u00e1c \u00f4 \u0111\u1ea5t \u0111\u00e3 c\u00f3 c\u00e2y!");
+            fL.K("Các ô đất đã có cây!");
             return;
         }
         if (!gw.m.b(n3, 5000L)) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a gieo h\u1ea1t xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(3, this.kW, this.kX, this.kY));
+            gD.a("Có lỗi xảy ra! Chưa gieo hạt xong. Bạn có muốn thử lại không?", new gC(3, this.kW, this.kX, this.kY));
             return;
         }
         W = null;
-        fL.K("\u0110\u00e3 gieo h\u1ea1t xong!");
+        fL.K("Đã gieo hạt xong!");
     }
 
     private void M(gu gu2) {
         if (this.T()) {
             fi.eL();
             if (this.hr != 11 && gu2.boolean_V()) {
-                fL.J("\u0110\u00e3 xong vi\u1ec7c");
+                fL.J("Đã xong việc");
             }
         }
     }
@@ -645,14 +645,14 @@ extends fh {
             ++n2;
         }
         if (n3 > 0) {
-            gD.a("C\u00f3 l\u1ed7i x\u1ea3y ra! Ch\u01b0a b\u00f3n ph\u00e2n xong. B\u1ea1n c\u00f3 mu\u1ed1n th\u1eed l\u1ea1i kh\u00f4ng?", new gC(4, 0, 0, this.kY));
+            gD.a("Có lỗi xảy ra! Chưa bón phân xong. Bạn có muốn thử lại không?", new gC(4, 0, 0, this.kY));
             return;
         }
         if (n2 > 0) {
-            fL.K("\u0110\u00e3 b\u00f3n ph\u00e2n xong!");
+            fL.K("Đã bón phân xong!");
             return;
         }
-        fL.K("Kh\u00f4ng c\u00f3 vi\u1ec7c g\u00ec \u0111\u1ec3 l\u00e0m!");
+        fL.K("Không có việc gì để làm!");
     }
 }
 

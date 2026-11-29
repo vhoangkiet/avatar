@@ -27,17 +27,17 @@ CommandListener {
     private List a;
     private TextField X;
     private final Command M;
-    private final Command I = new Command("X\u00f3a", 4, 0);
+    private final Command I = new Command("Xóa", 4, 0);
     private final Command L;
     private final boolean eH;
     private static boolean eF;
     private Form e;
     private static boolean eG;
-    private final Command J = new Command("Ch\u1ecdn t\u1ea5t c\u1ea3", 1, 1);
+    private final Command J = new Command("Chọn tất cả", 1, 1);
     private hG(boolean bl2) {
-        this.K = new Command("Th\u00eam", 1, 3);
-        this.L = new Command("\u0110\u00f3ng", 2, 2);
-        this.M = new Command("H\u1ee7y", 2, 4);
+        this.K = new Command("Thêm", 1, 3);
+        this.L = new Command("Đóng", 2, 2);
+        this.M = new Command("Hủy", 2, 4);
         this.eH = bl2;
     }
 
@@ -69,7 +69,7 @@ CommandListener {
     }
 
     private void bb() {
-        this.a = new List(this.eH ? "Danh s\u00e1ch ID t\u1ef1 b\u1ecf" : "Danh s\u00e1ch ID t\u1ef1 d\u00f9ng", 2);
+        this.a = new List(this.eH ? "Danh sách ID tự bỏ" : "Danh sách ID tự dùng", 2);
         Vector vector = this.j();
         if (!vector.isEmpty()) {
             for (int i2 = 0; i2 < vector.size(); ++i2) {
@@ -122,10 +122,10 @@ CommandListener {
         }
         if (displayable == this.a) {
             if (command == this.K) {
-                this.e = new Form(this.eH ? "Th\u00eam ID t\u1ef1 b\u1ecf" : "Th\u00eam ID t\u1ef1 d\u00f9ng");
+                this.e = new Form(this.eH ? "Thêm ID tự bỏ" : "Thêm ID tự dùng");
                 this.X = new TextField("Item ID:", "", 1024, 0);
                 this.e.append((Item)this.X);
-                this.e.append("- Th\u00eam nhi\u1ec1u ID? M\u1ed7i ID c\u00e1ch nhau d\u1ea5u ph\u1ea9y ,");
+                this.e.append("- Thêm nhiều ID? Mỗi ID cách nhau dấu phẩy ,");
                 this.e.append(this.eH ? "- VD: 2135,2136" : "- VD: 3958,4620");
                 this.e.addCommand(this.K);
                 this.e.addCommand(this.M);
@@ -181,11 +181,11 @@ CommandListener {
 
     static String p(int n2) {
         String string;
-        if ((string = hE.a.o(n2)) == null || string.equals("tr\u00f2n")) {
-            return "Ko c\u00f3 d\u1eef li\u1ec7u";
+        if ((string = hE.a.o(n2)) == null || string.equals("tròn")) {
+            return "Ko có dữ liệu";
         }
         int n3 = hE.a.aa(n2);
-        String string2 = n3 == 10 ? "Qu\u1ea7n " : (n3 == 20 ? "\u00c1o " : (n3 == 40 ? "M\u1eaft " : (n3 == 50 ? "T\u00f3c " : "")));
+        String string2 = n3 == 10 ? "Quần " : (n3 == 20 ? "Áo " : (n3 == 40 ? "Mắt " : (n3 == 50 ? "Tóc " : "")));
         return string2 + string;
     }
 

@@ -77,7 +77,7 @@ final class fk {
                 return gK2;
             }
         };
-        fr.B("AUTO g\u1eafn c\u1ea7u n\u1ed1i KC (\u0111i n\u01b0\u1edbc, v\u1ec1 farm), C\u00e2u c\u00e1 (v\u1ec1 farm, b\u00e1n \u0111\u00e1)");
+        fr.B("AUTO gắn cầu nối KC (đi nước, về farm), Câu cá (về farm, bán đá)");
     }
 
     static void U() {

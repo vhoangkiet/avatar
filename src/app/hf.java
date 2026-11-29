@@ -27,16 +27,16 @@ implements CommandListener {
     private final Command C;
     private final TextField M;
     public hf() {
-        super("C\u00e0i \u0111\u1eb7t Auto Treo Nick");
+        super("Cài đặt Auto Treo Nick");
         String[] stringArray = new String[2];
-        stringArray[0] = "\u0110\u0103ng xu\u1ea5t";
-        stringArray[1] = "\u0110\u1ee9ng c\u01b0\u1eddi";
-        this.A = new ChoiceGroup("T\u00f9y ch\u1ecdn", 1, stringArray, null);
-        this.M = new TextField("T.gian v\u1ec1 farm (ph\u00fat):", String.valueOf(ha.lI), 4, 2);
+        stringArray[0] = "Đăng xuất";
+        stringArray[1] = "Đứng cười";
+        this.A = new ChoiceGroup("Tùy chọn", 1, stringArray, null);
+        this.M = new TextField("T.gian về farm (phút):", String.valueOf(ha.lI), 4, 2);
         String[] stringArray2 = new String[1];
-        stringArray2[0] = "Thu ho\u1ea1ch \u0111\u00fang gi\u1edd";
-        this.B = new ChoiceGroup("Farm th\u00f4ng minh", 2, stringArray2, null);
-        this.C = new Command("L\u01b0u", 4, 0);
+        stringArray2[0] = "Thu hoạch đúng giờ";
+        this.B = new ChoiceGroup("Farm thông minh", 2, stringArray2, null);
+        this.C = new Command("Lưu", 4, 0);
         hf hf2 = this;
         hf2.append((Item)hf2.A);
         hf hf3 = this;
@@ -45,7 +45,7 @@ implements CommandListener {
         hf4.append((Item)hf4.B);
         hf hf5 = this;
         hf5.addCommand(hf5.C);
-        this.addCommand(new Command("H\u1ee7y", 7, 0));
+        this.addCommand(new Command("Hủy", 7, 0));
         hf hf6 = this;
         hf6.setCommandListener(hf6);
         this.A.setSelectedIndex((int)ha.bZ, true);
@@ -65,7 +65,7 @@ implements CommandListener {
             }
             catch (NumberFormatException numberFormatException) {}
             ha.ex();
-            fL.K("\u0110\u00e3 l\u01b0u c\u00e0i \u0111\u1eb7t!");
+            fL.K("Đã lưu cài đặt!");
         }
         fM.fJ();
     }

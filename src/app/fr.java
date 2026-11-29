@@ -37,7 +37,7 @@ public final class fr {
                 if (n6 <= 1) continue;
                 stringBuffer2.append(sArray[(n6 - 2) * n5 + i2]).append(32);
             }
-            fr.B("NH\u00c0 lo\u1ea1i " + n2 + " ver " + n3 + " \u1ea3nhCao " + n4 + " m\u00e3C\u1eeda " + (n4 / 24 - 1) + " k\u00edchTh\u01b0\u1edbc " + n5 + "x" + n6 + " c\u1eedaX " + n7 + " s\u1ed1\u00d4C\u1eeda " + n8 + " | h\u00e0ng d\u01b0\u1edbi (\u0111\u00e3 thay c\u1eeda): " + stringBuffer + "| h\u00e0ng tr\u00ean: " + stringBuffer2);
+            fr.B("NHÀ loại " + n2 + " ver " + n3 + " ảnhCao " + n4 + " mãCửa " + (n4 / 24 - 1) + " kíchThước " + n5 + "x" + n6 + " cửaX " + n7 + " sốÔCửa " + n8 + " | hàng dưới (đã thay cửa): " + stringBuffer + "| hàng trên: " + stringBuffer2);
         }
     }
 
@@ -74,7 +74,7 @@ public final class fr {
 
     public static void a(String string, Throwable throwable) {
         if (bX) {
-            fr.B("L\u1ed6I " + string + ": " + throwable);
+            fr.B("LỖI " + string + ": " + throwable);
         }
     }
 

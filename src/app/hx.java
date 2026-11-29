@@ -19,17 +19,17 @@ extends hw {
 
     @Override
     protected void void_a(Graphics graphics, int n2) {
-        fz.a(graphics, "\u0110\u00e3 h\u00f4n: " + this.aD + " l\u1ea7n", n2);
+        fz.a(graphics, "Đã hôn: " + this.aD + " lần", n2);
     }
 
     static void bO(int n2) {
         hx hx2 = new hx(n2);
         if (hx.R(hx2.mn)) {
             fi.void_a(hx2);
-            fL.J("B\u1eadt auto h\u00f4n");
+            fL.J("Bật auto hôn");
             return;
         }
-        fL.K("Kh\u00f4ng th\u1ec3 auto h\u00f4n \u1edf map n\u00e0y!");
+        fL.K("Không thể auto hôn ở map này!");
     }
 
     @Override
@@ -41,9 +41,9 @@ extends hw {
         Vector<G> vector = new Vector<G>();
         i i2 = hE.a.a();
         if (i2 != null && i2.P == 0 && i2.ag < 2000000000) {
-            vector.addElement(new G("H\u00f4n " + i2.var_java_lang_String_a, new a(i2.ag)));
+            vector.addElement(new G("Hôn " + i2.var_java_lang_String_a, new a(i2.ag)));
         }
-        vector.addElement(new G("H\u00f4n t\u1ea5t c\u1ea3", new a(-1)));
+        vector.addElement(new G("Hôn tất cả", new a(-1)));
         dr.a().a(vector, 2);
     }
 
@@ -59,7 +59,7 @@ extends hw {
 
     @Override
     protected boolean boolean_b(String string) {
-        if (string.indexOf("\u0111\u00e3 ch\u1eb7n t\u01b0\u01a1ng t\u00e1c") != -1 || string.startsWith("Kh\u00f4ng \u0111\u01b0\u1ee3c h\u00f4n ng\u01b0\u1eddi \u0111\u1ed3ng gi\u1edbi")) {
+        if (string.indexOf("đã chặn tương tác") != -1 || string.startsWith("Không được hôn người đồng giới")) {
             this.iY();
             return true;
         }

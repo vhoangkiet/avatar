@@ -63,9 +63,9 @@ extends dF {
         this.at = false;
         this.F = "19006610";
         String[] stringArray = new String[3];
-        stringArray[0] = "Ch\u01a1i m\u1edbi";
-        stringArray[1] = "Ch\u01a1i ti\u1ebfp";
-        stringArray[2] = "\u0110\u1ed5i t\u00e0i kho\u1ea3n";
+        stringArray[0] = "Chơi mới";
+        stringArray[1] = "Chơi tiếp";
+        stringArray[2] = "Đổi tài khoản";
         this.m = stringArray;
         this.var_java_lang_String_H = "";
         this.var_java_lang_String_I = "";
@@ -75,7 +75,7 @@ extends dF {
         this.d.aQ(2);
         this.e.aQ(2);
         this.f.aQ(0);
-        this.f.ff = "T\u00f9y ch\u1ecdn";
+        this.f.ff = "Tùy chọn";
         this.dO = 0;
         if (v.java_lang_String_a(v.j) == null) {
             j.G();
@@ -260,9 +260,9 @@ extends dF {
                 ((g)this).b = this.J;
                 this.aV = (byte)0;
                 String[] stringArray = new String[3];
-                stringArray[0] = "Ch\u01a1i ti\u1ebfp" + (!this.c.g().equals("") ? ", " + this.c.g() : "");
-                stringArray[1] = "Ch\u01a1i m\u1edbi";
-                stringArray[2] = "\u0110\u1ed5i t\u00e0i kho\u1ea3n";
+                stringArray[0] = "Chơi tiếp" + (!this.c.g().equals("") ? ", " + this.c.g() : "");
+                stringArray[1] = "Chơi mới";
+                stringArray[2] = "Đổi tài khoản";
                 this.m = stringArray;
                 return;
             }
@@ -293,7 +293,7 @@ extends dF {
                     dl.cu();
                     return;
                 }
-                fd.d("B\u1ea1n n\u00ean \u0111i\u1ec1n ch\u00ednh x\u00e1c s\u1ed1 di \u0111\u1ed9ng ho\u1eb7c email. Khi qu\u00ean m\u1eadt kh\u1ea9u, b\u1ea1n s\u1ebd d\u00f9ng n\u00f3 \u0111\u1ec3 l\u1ea5y l\u1ea1i. B\u1ea1n c\u00f3 ch\u1eafc ch\u1eafn \u0111\u00e3 \u0111i\u1ec1n s\u1ed1 di \u0111\u1ed9ng / email \u0111\u00fang ch\u01b0a?", 102);
+                fd.d("Bạn nên điền chính xác số di động hoặc email. Khi quên mật khẩu, bạn sẽ dùng nó để lấy lại. Bạn có chắc chắn đã điền số di động / email đúng chưa?", 102);
                 return;
             }
             case 50: {
@@ -399,7 +399,7 @@ extends dF {
     private void cw() {
         bq bq2 = new bq(this);
         if (!this.var_java_lang_String_H.equals("") && this.c.g().equals("")) {
-            fd.a("T\u00e0i kho\u1ea3n c\u1ee7a b\u1ea1n ch\u01b0a \u0111\u01b0\u1ee3c \u0111\u0103ng k\u00ed li\u00ean k\u1ebft v\u1edbi m\u1ed9t t\u00e0i kho\u1ea3n Team. B\u1ea1n s\u1ebd m\u1ea5t t\u00e0i kho\u1ea3n \u0111ang ch\u01a1i n\u1ebfu ti\u1ebfp t\u1ee5c. B\u1ea1n c\u00f3 mu\u1ed1n ti\u1ebfp t\u1ee5c ?", bq2);
+            fd.a("Tài khoản của bạn chưa được đăng kí liên kết với một tài khoản Team. Bạn sẽ mất tài khoản đang chơi nếu tiếp tục. Bạn có muốn tiếp tục ?", bq2);
             return;
         }
         bq2.aT();
@@ -462,8 +462,8 @@ extends dF {
             } else {
                 fd.var_dq_a.a(graphics, app.et.dx, this.ek + n2, this.e.I + this.c.hg / 2 - g.f_l, 0);
                 fd.var_dq_a.a(graphics, app.et.cH + ":", this.ek + n2, this.e.I + this.c.hg / 2, 0);
-                fd.var_dq_a.a(graphics, "S\u1ed1 di \u0111\u1ed9ng", this.ek + n2, this.f.I + this.c.hg / 2 - g.f_l, 0);
-                fd.var_dq_a.a(graphics, "ho\u1eb7c email:", this.ek + n2, this.f.I + this.c.hg / 2, 0);
+                fd.var_dq_a.a(graphics, "Số di động", this.ek + n2, this.f.I + this.c.hg / 2 - g.f_l, 0);
+                fd.var_dq_a.a(graphics, "hoặc email:", this.ek + n2, this.f.I + this.c.hg / 2, 0);
                 this.e.G(graphics);
                 this.f.G(graphics);
             }
@@ -477,7 +477,7 @@ extends dF {
         if (dF.z != null && n3 < this.ej + dF.z.getHeight() / 2) {
             n3 = this.el + this.en + 4;
         }
-        fd.var_fc_b.a(graphics, "Phi\u00ean b\u1ea3n \u0111\u01b0\u1ee3c t\u1ea3i \u1edf nsotien.com", fd.ib, n3, 2);
+        fd.var_fc_b.a(graphics, "Phiên bản được tải ở nsotien.com", fd.ib, n3, 2);
         graphics.drawImage(dF.z, fd.ib, this.bP, 3);
     }
 
@@ -571,15 +571,15 @@ extends dF {
         ((g)this).b = this.J;
         if (this.var_java_lang_String_H.equals("") && this.c.g().equals("")) {
             String[] stringArray = new String[2];
-            stringArray[0] = "Ch\u01a1i m\u1edbi";
-            stringArray[1] = "\u0110\u1ed5i t\u00e0i kho\u1ea3n";
+            stringArray[0] = "Chơi mới";
+            stringArray[1] = "Đổi tài khoản";
             this.m = stringArray;
             return;
         }
         String[] stringArray = new String[3];
-        stringArray[0] = "Ch\u01a1i ti\u1ebfp" + (!this.c.g().equals("") ? ", " + this.c.g() : "");
-        stringArray[1] = "Ch\u01a1i m\u1edbi";
-        stringArray[2] = "\u0110\u1ed5i t\u00e0i kho\u1ea3n";
+        stringArray[0] = "Chơi tiếp" + (!this.c.g().equals("") ? ", " + this.c.g() : "");
+        stringArray[1] = "Chơi mới";
+        stringArray[2] = "Đổi tài khoản";
         this.m = stringArray;
     }
 
@@ -612,7 +612,7 @@ extends dF {
                 if (this.m.length != 2) {
                     bd bd2 = new bd(this);
                     if (!this.var_java_lang_String_H.equals("") && this.c.g().equals("")) {
-                        fd.a("T\u00e0i kho\u1ea3n c\u1ee7a b\u1ea1n ch\u01b0a \u0111\u01b0\u1ee3c \u0111\u0103ng k\u00ed li\u00ean k\u1ebft v\u1edbi m\u1ed9t t\u00e0i kho\u1ea3n Team. B\u1ea1n s\u1ebd m\u1ea5t t\u00e0i kho\u1ea3n \u0111ang ch\u01a1i n\u1ebfu ti\u1ebfp t\u1ee5c. B\u1ea1n c\u00f3 mu\u1ed1n ti\u1ebfp t\u1ee5c ?", bd2);
+                        fd.a("Tài khoản của bạn chưa được đăng kí liên kết với một tài khoản Team. Bạn sẽ mất tài khoản đang chơi nếu tiếp tục. Bạn có muốn tiếp tục ?", bd2);
                         return;
                     }
                     bd2.aT();

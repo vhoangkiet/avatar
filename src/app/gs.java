@@ -15,7 +15,7 @@ extends fh {
     private int iu;
     private volatile boolean dg;
     private volatile boolean de;
-    private String ga = "S\u1eefa dinh d\u01b0\u1ee1ng";
+    private String ga = "Sữa dinh dưỡng";
     public gs() {
         this.iu = gr.cK ? 0 : 1;
         gF.dR();
@@ -34,7 +34,7 @@ extends fh {
             return;
         }
         if (this.a(180000L)) {
-            fr.B("CH\u0102M EM B\u00c9 3 ph\u00fat kh\u00f4ng ti\u1ebfn tri\u1ec3n \u1edf b\u01b0\u1edbc " + this.iu);
+            fr.B("CHĂM EM BÉ 3 phút không tiến triển ở bước " + this.iu);
             fJ.eA();
             fQ.d(16000L);
             return;
@@ -103,7 +103,7 @@ extends fh {
 
     private void gu() {
         this.iu = !gr.cM && !gr.cO ? -1 : 1;
-        int n2 = gF.v("Thu ho\u1ea1ch");
+        int n2 = gF.v("Thu hoạch");
         if (n2 != -1) {
             int n3 = this.a(2, gw.t);
             gF.bA(n2);
@@ -124,7 +124,7 @@ extends fh {
             if (this.a(gw.q, n4, 5000L)) {
                 fU.f(500L);
             }
-            if ((n3 = gH.s() == 0 ? -1 : gH.v("Qu\u1ea3n L\u00fd Em B\u00e9")) != -1) {
+            if ((n3 = gH.s() == 0 ? -1 : gH.v("Quản Lý Em Bé")) != -1) {
                 this.de = false;
                 int n5 = gH.ac();
                 int n6 = gH.ad();
@@ -139,7 +139,7 @@ extends fh {
                     if (gH.s() != 0) {
                         this.a = gG.a();
                         gH.dR();
-                        this.ga = "S\u1eefa dinh d\u01b0\u1ee1ng";
+                        this.ga = "Sữa dinh dưỡng";
                         this.iu = 2;
                         fU.f(500L);
                     }
@@ -210,23 +210,23 @@ extends fh {
     protected boolean boolean_b(String string) {
         if (this.kP == 2) {
             if (this.iu == 3) {
-                if (string.indexOf("s\u1eefa") != -1 && string.indexOf("th\u00e0nh c\u00f4ng") != -1) {
+                if (string.indexOf("sữa") != -1 && string.indexOf("thành công") != -1) {
                     this.dh = false;
                     gw.t.fR();
                     return true;
                 }
-                if (string.startsWith("B\u1ea1n kh\u00f4ng \u0111\u1ee7") || string.startsWith("Ch\u1ee9c n\u0103ng ch\u1ec9 d\u00e0nh cho")) {
+                if (string.startsWith("Bạn không đủ") || string.startsWith("Chức năng chỉ dành cho")) {
                     this.dh = true;
                     gw.t.fR();
                     return true;
                 }
             } else {
-                if (string.startsWith("C\u00e2y t\u00ecnh y\u00eau \u0111\u00e3 h\u1ebft tim")) {
+                if (string.startsWith("Cây tình yêu đã hết tim")) {
                     gw.t.fR();
                     return true;
                 }
-                if (string.startsWith("B\u1ea1n thu ho\u1ea1ch \u0111\u01b0\u1ee3c ") && string.indexOf(" tim t\u1eeb c\u00e2y t\u00ecnh y\u00eau") != -1) {
-                    int n2 = gs.b(string, "B\u1ea1n thu ho\u1ea1ch \u0111\u01b0\u1ee3c ", " tim t\u1eeb c\u00e2y t\u00ecnh y\u00eau");
+                if (string.startsWith("Bạn thu hoạch được ") && string.indexOf(" tim từ cây tình yêu") != -1) {
+                    int n2 = gs.b(string, "Bạn thu hoạch được ", " tim từ cây tình yêu");
                     if (n2 > 0) {
                         fS.bh(n2);
                     }
@@ -236,36 +236,36 @@ extends fh {
             }
         }
         if (this.kP == 1) {
-            if (string.startsWith("Ch\u1ee9c n\u0103ng qu\u1ea3n l\u00fd em b\u00e9 ch\u1ec9 \u0111\u01b0\u1ee3c")) {
+            if (string.startsWith("Chức năng quản lý em bé chỉ được")) {
                 this.de = true;
                 gw.q.fR();
                 return true;
             }
-            if (string.startsWith("B\u1ea1n c\u1ea7n c\u00f3 s\u1eefa")) {
+            if (string.startsWith("Bạn cần có sữa")) {
                 this.df = true;
                 gw.q.fR();
                 return true;
             }
         }
         if (this.kP == 3) {
-            if (string.startsWith("B\u1ea1n \u0111\u00e3 h\u1ebft s\u1eefa")) {
+            if (string.startsWith("Bạn đã hết sữa")) {
                 this.df = true;
                 this.dg = false;
                 fH.c.fR();
                 return true;
             }
-            if (string.startsWith("Em b\u00e9 \u0111\u00e3 \u0103n no")) {
+            if (string.startsWith("Em bé đã ăn no")) {
                 this.dg = true;
                 fH.c.fR();
                 return true;
             }
-            if (string.startsWith("Yummi! Em b\u00e9 \u0111\u00e3 \u0111\u01b0\u1ee3c \u0103n ngon")) {
+            if (string.startsWith("Yummi! Em bé đã được ăn ngon")) {
                 this.dg = gs.r(string) >= 10 ? true : false;
                 fH.c.fR();
                 return true;
             }
         }
-        if (this.kP == 4 && (string.startsWith("N\u00e2ng c\u1ea5p th\u00e0nh c\u00f4ng") || string.startsWith("B\u1ea1n c\u1ea7n cho b\u00e9 \u0103n no") || string.startsWith("Ch\u01b0a \u0111\u1ebfn th\u1eddi gian n\u00e2ng c\u1ea5p") || string.startsWith("B\u1ea1n c\u1ea7n \u0111\u1ea1t c\u1ea5p \u0111\u1ed9 h\u1eb9n h\u00f2") || string.trim().endsWith("Kh\u00f4ng th\u1ec3 n\u00e2ng c\u1ea5p"))) {
+        if (this.kP == 4 && (string.startsWith("Nâng cấp thành công") || string.startsWith("Bạn cần cho bé ăn no") || string.startsWith("Chưa đến thời gian nâng cấp") || string.startsWith("Bạn cần đạt cấp độ hẹn hò") || string.trim().endsWith("Không thể nâng cấp"))) {
             gw.o.fR();
             return true;
         }
@@ -281,7 +281,7 @@ extends fh {
 
     @Override
     public String toString() {
-        return "Ch\u0103m em b\u00e9";
+        return "Chăm em bé";
     }
 
     private boolean a(fU fU2, int n2, long l2) {
@@ -334,7 +334,7 @@ extends fh {
                 if (this.a(gw.q, n3, 15000L)) {
                     fU.f(500L);
                 }
-                if ((n2 = gH.s() == 0 ? -1 : gH.v("Cho \u0103n")) != -1) {
+                if ((n2 = gH.s() == 0 ? -1 : gH.v("Cho ăn")) != -1) {
                     int n4;
                     this.b = gG.a();
                     int n5 = gH.ac();
@@ -359,8 +359,8 @@ extends fh {
                         gH.r(n8, n9, n4);
                         if (this.a(fH.c, n10, 15000L)) {
                             if (this.df) {
-                                if ("S\u1eefa dinh d\u01b0\u1ee1ng".equals(this.ga)) {
-                                    this.ga = "S\u1eefa nh\u1eadp kh\u1ea9u";
+                                if ("Sữa dinh dưỡng".equals(this.ga)) {
+                                    this.ga = "Sữa nhập khẩu";
                                     return;
                                 }
                                 this.iu = 3;
@@ -384,7 +384,7 @@ extends fh {
 
     private void gx() {
         int n2;
-        if (gr.cO && this.b != null && (n2 = this.b.v("N\u00e2ng C\u1ea5p")) != -1) {
+        if (gr.cO && this.b != null && (n2 = this.b.v("Nâng Cấp")) != -1) {
             int n3 = this.a(4, gw.o);
             this.b.bA(n2);
             if (this.a(gw.o, n3, 5000L)) {

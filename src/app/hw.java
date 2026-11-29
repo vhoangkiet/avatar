@@ -90,7 +90,7 @@ extends fh {
     }
 
     static boolean r(String string) {
-        if (string.startsWith("Khu v\u1ef1c \u0111\u00e3 \u0111\u1ea7y") || string.startsWith("\u0110i ch\u1ea7m ch\u1eadm th\u00f4i ch\u1ee9 b\u1ea1n") || string.startsWith("B\u1ea1n \u0111\u00e3 \u1edf khu v\u1ef1c n\u00e0y")) {
+        if (string.startsWith("Khu vực đã đầy") || string.startsWith("Đi chầm chậm thôi chứ bạn") || string.startsWith("Bạn đã ở khu vực này")) {
             return true;
         }
         return false;

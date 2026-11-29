@@ -31,7 +31,7 @@ extends aF {
         graphics.translate((fd.var_int_C - this.hR) / 2, (fd.aF - this.hS) / 2);
         int n2 = 0 + g.f_l;
         fd.var_fc_a.a(graphics, String.valueOf(ee.a().aO), this.hR / 2, n2 - g.f_l / 2 - 2 * g.D, 2);
-        fd.var_fc_a.a(graphics, "Th\u00fa \u0111ua chi\u1ebfn th\u1eafng", this.hR / 2, n2 += g.f_l / 2 + 2 * g.D, 2);
+        fd.var_fc_a.a(graphics, "Thú đua chiến thắng", this.hR / 2, n2 += g.f_l / 2 + 2 * g.D, 2);
         fd.var_fc_b.a(graphics, this.a, this.hR / 2, n2 += g.f_l + 6 * g.D, 2);
         n2 += g.f_l << 1;
         for (int i2 = 0; i2 < 6; ++i2) {
@@ -42,13 +42,13 @@ extends aF {
             graphics.drawRegion(cZ2.b, 0, ee.b[0][0] * n3, (int)cZ2.au, n3, 0, this.hR / 2, n2 + g.f_l / 2, 3);
         }
         n2 += g.f_l / 2;
-        fd.var_fc_a.a(graphics, "Ti\u1ec1n c\u01b0\u1ee3c: ", 10, n2 += g.f_l, 0);
+        fd.var_fc_a.a(graphics, "Tiền cược: ", 10, n2 += g.f_l, 0);
         fd.var_fc_g.a(graphics, "" + this.hT, this.hR - 20, n2 + g.f_l / 2 - g.m / 2, 1);
-        fd.var_fc_a.a(graphics, "Ti\u1ec1n \u0103n: ", 10, n2 += g.f_l, 0);
+        fd.var_fc_a.a(graphics, "Tiền ăn: ", 10, n2 += g.f_l, 0);
         fd.var_fc_g.a(graphics, "" + this.hU, this.hR - 20, n2 + g.f_l / 2 - g.m / 2, 1);
-        fd.var_fc_a.a(graphics, "Ti\u1ec1n thu\u1ebf: ", 10, n2 += g.f_l, 0);
+        fd.var_fc_a.a(graphics, "Tiền thuế: ", 10, n2 += g.f_l, 0);
         fd.var_fc_g.a(graphics, "" + this.hV, this.hR - 20, n2 + g.f_l / 2 - g.m / 2, 1);
-        fd.var_fc_a.a(graphics, "Ti\u1ec1n nh\u1eadn \u0111\u01b0\u1ee3c: ", 10, n2 += g.f_l, 0);
+        fd.var_fc_a.a(graphics, "Tiền nhận được: ", 10, n2 += g.f_l, 0);
         fd.var_fc_g.a(graphics, "" + this.hW, this.hR - 20, n2 + g.f_l / 2 - g.m / 2, 1);
         super.paint(graphics);
     }

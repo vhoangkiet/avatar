@@ -13,13 +13,13 @@ extends g {
 
     static void fC() {
         Vector<G> vector = new Vector<G>();
-        vector.addElement(new G("Th\u00eam ho\u1eb7c s\u1eeda TK", new fD()));
-        vector.addElement(fI.a("Nh\u1eadp t\u1eeb file n\u1ed9i b\u1ed9", 5));
-        vector.addElement(fI.a("Nh\u1eadp t\u1eeb file tr\u00ean m\u00e1y", 7));
-        vector.addElement(fI.a("Xu\u1ea5t ra file text", 8));
-        vector.addElement(fI.a("X\u00f3a h\u1ebft TK \u0111\u00e3 l\u01b0u", 9));
-        vector.addElement(fI.a("X\u00f3a r\u00e1c d\u1eef li\u1ec7u TK", 11));
-        vector.addElement(fI.a("Xu\u1ea5t m\u1eabu captcha", 41));
+        vector.addElement(new G("Thêm hoặc sửa TK", new fD()));
+        vector.addElement(fI.a("Nhập từ file nội bộ", 5));
+        vector.addElement(fI.a("Nhập từ file trên máy", 7));
+        vector.addElement(fI.a("Xuất ra file text", 8));
+        vector.addElement(fI.a("Xóa hết TK đã lưu", 9));
+        vector.addElement(fI.a("Xóa rác dữ liệu TK", 11));
+        vector.addElement(fI.a("Xuất mẫu captcha", 41));
         dr.a().a(vector, 0);
     }
 
@@ -32,14 +32,14 @@ extends g {
         if (!fQ.bT && !fQ.cq) {
             dl dl2 = dl.a();
             if (dl2.c.g().length() != 0 && dl2.d.g().length() != 0) {
-                vector.addElement(fI.a("L\u01b0u TK hi\u1ec7n t\u1ea1i", 1));
+                vector.addElement(fI.a("Lưu TK hiện tại", 1));
             }
-            vector.addElement(new G("Chuy\u1ec3n TK", new fR()));
-            vector.addElement(fI.a("Qu\u1ea3n l\u00fd TK", 2));
+            vector.addElement(new G("Chuyển TK", new fR()));
+            vector.addElement(fI.a("Quản lý TK", 2));
         } else {
-            vector.addElement(fI.a("T\u1eaft Auto", 3));
+            vector.addElement(fI.a("Tắt Auto", 3));
         }
-        vector.addElement(fI.a("Ki\u1ec3u g\u00f5 TV", 4));
+        vector.addElement(fI.a("Kiểu gõ TV", 4));
         vector.addElement(new G(et.cy, 4));
         vector.addElement(new G(et.bc, 5));
         vector.addElement(new G(et.cA, 9));
@@ -56,59 +56,59 @@ extends g {
 
     static String m() {
         if (fz.cc) {
-            return "Hi\u1ec7n th\u00f4ng tin";
+            return "Hiện thông tin";
         }
-        return "T\u1eaft th\u00f4ng tin";
+        return "Tắt thông tin";
     }
 
     public static void fE() {
         Vector<G> vector = new Vector<G>();
         fh fh2 = fi.b();
         if (fh2 != null || hH.aH()) {
-            vector.addElement(fI.a("T\u1eaft Auto", 20));
+            vector.addElement(fI.a("Tắt Auto", 20));
         } else {
             vector.addElement(fI.a("Menu Auto", 22));
-            vector.addElement(new G("Auto Nhi\u1ec7m v\u1ee5", new be(){
+            vector.addElement(new G("Auto Nhiệm vụ", new be(){
                 @Override
                 public void aT() {
                     hT.gm();
                 }
             }));
-            vector.addElement(new G("Auto S\u1ef1 ki\u1ec7n", new gl()));
-            vector.addElement(new G("Auto Nhi\u1ec7m v\u1ee5 c\u1eb7p \u0111\u00f4i", new be(){
+            vector.addElement(new G("Auto Sự kiện", new gl()));
+            vector.addElement(new G("Auto Nhiệm vụ cặp đôi", new be(){
                 @Override
                 public void aT() {
                     fZ.eQ();
                 }
             }));
             if (fr.bX) {
-                vector.addElement(fI.a("Thu m\u1eabu captcha", 42));
+                vector.addElement(fI.a("Thu mẫu captcha", 42));
             }
         }
-        vector.addElement(fI.a("C\u00e0i \u0111\u1eb7t up thu\u00ea", 23));
+        vector.addElement(fI.a("Cài đặt up thuê", 23));
         vector.addElement(fI.a(fI.m(), 24));
         if (dk.dR == 13) {
-            vector.addElement(fI.a("B\u00e1n h\u1ebft c\u00e1", 25));
+            vector.addElement(fI.a("Bán hết cá", 25));
         }
         if (fh2 == null) {
-            vector.addElement(fI.a("Chuy\u1ec3n map", 26));
+            vector.addElement(fI.a("Chuyển map", 26));
         }
-        vector.addElement(fI.a("B\u1ecf v\u1eadt ph\u1ea9m", 27));
-        vector.addElement(fI.a("Gi\u1eef k\u1ebft n\u1ed1i (" + (fB.cj ? "ON" : "OFF") + ")", 28));
-        vector.addElement(fI.a("Danh s\u00e1ch NPC", 29));
-        vector.addElement(new G("L\u1ec7nh chat", new be(){
+        vector.addElement(fI.a("Bỏ vật phẩm", 27));
+        vector.addElement(fI.a("Giữ kết nối (" + (fB.cj ? "ON" : "OFF") + ")", 28));
+        vector.addElement(fI.a("Danh sách NPC", 29));
+        vector.addElement(new G("Lệnh chat", new be(){
             @Override
             public void aT() {
                 fp.eY();
             }
         }));
-        vector.addElement(fI.a("Ki\u1ec3u g\u00f5 TV", 4));
+        vector.addElement(fI.a("Kiểu gõ TV", 4));
         if (dk.dR != 25 && dp.aj != null && dp.aj.size() > 0) {
             for (int i2 = 0; i2 < dp.aj.size(); ++i2) {
                 vector.addElement(new G(((er)dp.aj.elementAt((int)i2)).O, 2, i2));
             }
         }
-        vector.addElement(fI.a("\u0110\u0103ng xu\u1ea5t", 30));
+        vector.addElement(fI.a("Đăng xuất", 30));
         if (fh2 == null) {
             vector.addElement(new G(et.ay, 2, dp.a()));
         }
@@ -117,13 +117,13 @@ extends g {
 
     public static void m(Vector vector) {
         if (fi.b() != null) {
-            vector.addElement(fI.a("T\u1eaft Auto", 20));
+            vector.addElement(fI.a("Tắt Auto", 20));
         } else {
             vector.addElement(fI.a("Menu Auto", 22));
         }
-        vector.addElement(fI.a("C\u00e0i \u0111\u1eb7t up thu\u00ea", 23));
+        vector.addElement(fI.a("Cài đặt up thuê", 23));
         vector.addElement(fI.a(fI.m(), 24));
-        vector.addElement(fI.a("Ki\u1ec3u g\u00f5 TV", 4));
+        vector.addElement(fI.a("Kiểu gõ TV", 4));
     }
 
     static void fG() {
@@ -133,9 +133,9 @@ extends g {
             vector.addElement(new G(fO.g(i2), new a(fO.p(i2))));
         }
         if (n2 > 0) {
-            vector.addElement(fI.a("X\u00f3a h\u1ebft danh s\u00e1ch", 40));
+            vector.addElement(fI.a("Xóa hết danh sách", 40));
         }
-        vector.addElement(fI.a((fO.co ? "T\u1eaft" : "B\u1eadt") + " thu th\u1eadp NPC", 39));
+        vector.addElement(fI.a((fO.co ? "Tắt" : "Bật") + " thu thập NPC", 39));
         dr.a().a(vector, 2);
     }
 
@@ -178,7 +178,7 @@ extends g {
                 return;
             }
             case 5: {
-                fM.a("M\u1edf file game n\u00e0y b\u1eb1ng WinRAR, k\u00e9o th\u1ea3 file acc.txt v\u00e0o. Sau \u0111\u00f3 quay l\u1ea1i \u0111\u00e2y b\u1ea5m n\u00fat b\u00ean d\u01b0\u1edbi!", fI.a("Nh\u1eadp d\u1eef li\u1ec7u", 6), fd.ah);
+                fM.a("Mở file game này bằng WinRAR, kéo thả file acc.txt vào. Sau đó quay lại đây bấm nút bên dưới!", fI.a("Nhập dữ liệu", 6), fd.ah);
                 return;
             }
             case 6: {
@@ -186,10 +186,10 @@ extends g {
                 String string = fu.d("/acc.txt");
                 if (string != null && string.trim().length() != 0) {
                     ff.e(string);
-                    fL.K("Nh\u1eadp d\u1eef li\u1ec7u th\u00e0nh c\u00f4ng! C\u1ea3nh b\u00e1o: h\u00e3y tho\u00e1t game v\u00e0 m\u1edf file game n\u00e0y b\u1eb1ng WinRAR x\u00f3a file acc.txt \u0111i \u0111\u1ec3 tr\u00e1nh l\u1ed9 TK");
+                    fL.K("Nhập dữ liệu thành công! Cảnh báo: hãy thoát game và mở file game này bằng WinRAR xóa file acc.txt đi để tránh lộ TK");
                     return;
                 }
-                fL.K("Nh\u1eadp d\u1eef li\u1ec7u th\u1ea5t b\u1ea1i! File acc.txt tr\u1ed1ng r\u1ed7ng.");
+                fL.K("Nhập dữ liệu thất bại! File acc.txt trống rỗng.");
                 return;
             }
             case 7: {
@@ -202,28 +202,28 @@ extends g {
             }
             case 9: {
                 if (ff.s() > 0) {
-                    fM.a("C\u1ea3nh b\u00e1o! Thao t\u00e1c n\u00e0y s\u1ebd X\u00f3a H\u1ebft danh s\u00e1ch t\u00e0i kho\u1ea3n \u0111\u00e3 l\u01b0u v\u00e0 d\u1eef li\u1ec7u up thu\u00ea c\u1ee7a nh\u1eefng acc n\u00e0y bao g\u1ed3m ng\u00e0y up, xu up \u0111\u01b0\u1ee3c,... D\u1eef li\u1ec7u \u0111\u00e3 x\u00f3a s\u1ebd kh\u00f4ng th\u1ec3 kh\u00f4i ph\u1ee5c. B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n x\u00f3a kh\u00f4ng?", fI.a("\u0110\u1ed3ng \u00fd", 10), new G("Kh\u00f4ng", -1));
+                    fM.a("Cảnh báo! Thao tác này sẽ Xóa Hết danh sách tài khoản đã lưu và dữ liệu up thuê của những acc này bao gồm ngày up, xu up được,... Dữ liệu đã xóa sẽ không thể khôi phục. Bạn có chắc muốn xóa không?", fI.a("Đồng ý", 10), new G("Không", -1));
                     return;
                 }
-                fL.K("Hi\u1ec7n ch\u01b0a c\u00f3 t\u00e0i kho\u1ea3n n\u00e0o \u0111\u01b0\u1ee3c l\u01b0u");
+                fL.K("Hiện chưa có tài khoản nào được lưu");
                 return;
             }
             case 10: {
                 fd.eu();
                 ff.dl();
                 ff.ez();
-                fL.K("\u0110\u00e3 x\u00f3a h\u1ebft danh s\u00e1ch t\u00e0i kho\u1ea3n!");
+                fL.K("Đã xóa hết danh sách tài khoản!");
                 return;
             }
             case 11: {
-                fM.a("C\u1ea3nh b\u00e1o! Thao t\u00e1c n\u00e0y s\u1ebd x\u00f3a d\u1eef li\u1ec7u up thu\u00ea c\u1ee7a nh\u1eefng acc Kh\u00f4ng N\u1eb1m Trong danh s\u00e1ch t\u00e0i kho\u1ea3n \u0111\u00e3 l\u01b0u bao g\u1ed3m ng\u00e0y up, xu up \u0111\u01b0\u1ee3c,... D\u1eef li\u1ec7u \u0111\u00e3 x\u00f3a s\u1ebd kh\u00f4ng th\u1ec3 kh\u00f4i ph\u1ee5c. B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n x\u00f3a kh\u00f4ng?", fI.a("\u0110\u1ed3ng \u00fd", 12), new G("Kh\u00f4ng", -1));
+                fM.a("Cảnh báo! Thao tác này sẽ xóa dữ liệu up thuê của những acc Không Nằm Trong danh sách tài khoản đã lưu bao gồm ngày up, xu up được,... Dữ liệu đã xóa sẽ không thể khôi phục. Bạn có chắc muốn xóa không?", fI.a("Đồng ý", 12), new G("Không", -1));
                 return;
             }
             case 12: {
                 fd.eu();
                 ff.dl();
                 int n3 = ff.t();
-                fL.K("\u0110\u00e3 x\u00f3a d\u1eef li\u1ec7u up thu\u00ea c\u1ee7a " + n3 + " acc kh\u00f4ng n\u1eb1m trong danh s\u00e1ch t\u00e0i kho\u1ea3n \u0111\u00e3 l\u01b0u!");
+                fL.K("Đã xóa dữ liệu up thuê của " + n3 + " acc không nằm trong danh sách tài khoản đã lưu!");
                 return;
             }
             case 14: 
@@ -239,7 +239,7 @@ extends g {
                 fi.eL();
                 gd.fS();
                 fV.fS();
-                fL.J("T\u1eaft auto");
+                fL.J("Tắt auto");
                 return;
             }
             case 21: {
@@ -252,9 +252,9 @@ extends g {
             }
             case 23: {
                 Vector<G> vector = new Vector<G>();
-                vector.addElement(fI.a("C\u00e0i xu c\u1ea7n up", 31));
-                vector.addElement(fI.a("C\u00e0i s\u1ed1 ng\u00e0y up", 32));
-                vector.addElement(fI.a("Reset d\u1eef li\u1ec7u", 33));
+                vector.addElement(fI.a("Cài xu cần up", 31));
+                vector.addElement(fI.a("Cài số ngày up", 32));
+                vector.addElement(fI.a("Reset dữ liệu", 33));
                 dr.a().a(vector, 0);
                 return;
             }
@@ -272,9 +272,9 @@ extends g {
             }
             case 27: {
                 Vector<G> vector = new Vector<G>();
-                vector.addElement(new G("B\u1ecf h\u1ebft m\u1ed3i c\u00e2u", new fs(1)));
-                vector.addElement(new G("B\u1ecf h\u1ebft KCX", new fs(3)));
-                vector.addElement(new G("B\u1ecf h\u1ebft NHB", new fs(4)));
+                vector.addElement(new G("Bỏ hết mồi câu", new fs(1)));
+                vector.addElement(new G("Bỏ hết KCX", new fs(3)));
+                vector.addElement(new G("Bỏ hết NHB", new fs(4)));
                 dr.a().a(vector, 0);
                 return;
             }
@@ -291,19 +291,19 @@ extends g {
                 return;
             }
             case 31: {
-                fd.var_dd_a.a("C\u00e0i s\u1ed1 xu c\u1ea7n up cho id (" + fI.n() + "):", new b(true), 1);
+                fd.var_dd_a.a("Cài số xu cần up cho id (" + fI.n() + "):", new b(true), 1);
                 if (fS.iQ <= 0) break;
                 fd.var_dd_a.m(String.valueOf(fS.iQ));
                 return;
             }
             case 32: {
-                fd.var_dd_a.a("C\u00e0i s\u1ed1 ng\u00e0y c\u1ea7n up cho id (" + fI.n() + "):", new b(false), 1);
+                fd.var_dd_a.a("Cài số ngày cần up cho id (" + fI.n() + "):", new b(false), 1);
                 if (fS.iP <= 0) break;
                 fd.var_dd_a.m(String.valueOf(fS.iP));
                 return;
             }
             case 33: {
-                fM.a("B\u1ea1n c\u00f3 ch\u1eafc mu\u1ed1n reset c\u00e0i \u0111\u1eb7t cho id (" + fI.n() + ") kh\u00f4ng?", fI.a("OK", 34), new G("Kh\u00f4ng", -1));
+                fM.a("Bạn có chắc muốn reset cài đặt cho id (" + fI.n() + ") không?", fI.a("OK", 34), new G("Không", -1));
                 return;
             }
             case 34: {
@@ -338,14 +338,14 @@ extends g {
 
     public static void n(Vector vector) {
         if (fi.b() != null) {
-            vector.addElement(fI.a("T\u1eaft Auto", 20));
+            vector.addElement(fI.a("Tắt Auto", 20));
         } else {
-            vector.addElement(new G("Auto x\u1ebfp KC", new fj.a(3)));
+            vector.addElement(new G("Auto xếp KC", new fj.a(3)));
         }
         vector.addElement(new G("Auto Farm", new fj.a(5)));
-        vector.addElement(new G("Auto b\u00e1n \u0111\u00e1", new fj.a(15)));
-        vector.addElement(fI.a("B\u1ecf v\u1eadt ph\u1ea9m", 27));
-        vector.addElement(fI.a("R\u01b0\u01a1ng \u0111\u1ed3", 38));
+        vector.addElement(new G("Auto bán đá", new fj.a(15)));
+        vector.addElement(fI.a("Bỏ vật phẩm", 27));
+        vector.addElement(fI.a("Rương đồ", 38));
         vector.addElement(fI.a(fI.m(), 24));
     }
 
@@ -356,19 +356,19 @@ extends g {
         ff.dl();
         switch (ff.int_a(string, string2)) {
             case 0: {
-                fL.K("B\u1ea1n ch\u01b0a nh\u1eadp t\u00e0i kho\u1ea3n ho\u1eb7c m\u1eadt kh\u1ea9u!");
+                fL.K("Bạn chưa nhập tài khoản hoặc mật khẩu!");
                 return;
             }
             case 1: {
-                fL.K("Th\u00eam t\u00e0i kho\u1ea3n (" + string + ") th\u00e0nh c\u00f4ng!");
+                fL.K("Thêm tài khoản (" + string + ") thành công!");
                 return;
             }
             case 2: {
-                fL.K("T\u00e0i kho\u1ea3n (" + ff.b(ff.d(string)) + ") \u0111\u00e3 t\u1ed3n t\u1ea1i!");
+                fL.K("Tài khoản (" + ff.b(ff.d(string)) + ") đã tồn tại!");
                 return;
             }
         }
-        fL.K("S\u1eeda t\u00e0i kho\u1ea3n (" + string + ") th\u00e0nh c\u00f4ng!");
+        fL.K("Sửa tài khoản (" + string + ") thành công!");
     }
 
     static void fD() {
@@ -376,7 +376,7 @@ extends g {
         Vector<G> vector = new Vector<G>();
         vector.addElement(fI.a("Telex" + (n2 == 1 ? " (ON)" : ""), 15));
         vector.addElement(fI.a("VNI" + (n2 == 2 ? " (ON)" : ""), 16));
-        vector.addElement(fI.a("M\u1eb7c \u0111\u1ecbnh" + (n2 == 0 ? " (ON)" : ""), 14));
+        vector.addElement(fI.a("Mặc định" + (n2 == 0 ? " (ON)" : ""), 14));
         dr.a().a(vector, 2);
     }
 

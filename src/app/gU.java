@@ -16,14 +16,14 @@ import javax.microedition.lcdui.List;
 
 public final class gU
 implements CommandListener {
-    private final List b = new List("Ch\u1ecdn m\u1ed9t ho\u1eb7c nhi\u1ec1u Kirby", 2);
-    private final Command x = new Command("B\u1eaft \u0111\u1ea7u", 4, 0);
+    private final List b = new List("Chọn một hoặc nhiều Kirby", 2);
+    private final Command x = new Command("Bắt đầu", 4, 0);
     public gU() {
         for (int i2 = 0; i2 < gT.bd.size(); ++i2) {
             this.b.append(((gT.c)gT.bd.elementAt((int)i2)).a, null);
         }
         this.b.addCommand(this.x);
-        this.b.addCommand(new Command("\u0110\u00f3ng", 7, 0));
+        this.b.addCommand(new Command("Đóng", 7, 0));
         this.b.setCommandListener((CommandListener)this);
     }
 
@@ -42,7 +42,7 @@ implements CommandListener {
                 vector.addElement(i2);
             }
             if (vector.isEmpty()) {
-                fL.K("B\u1ea1n kh\u00f4ng ch\u1ecdn b\u1ea5t k\u1ef3 Kirby n\u00e0o!");
+                fL.K("Bạn không chọn bất kỳ Kirby nào!");
             } else {
                 int[] nArray = new int[vector.size()];
                 for (int i3 = 0; i3 < nArray.length; ++i3) {

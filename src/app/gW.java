@@ -29,14 +29,14 @@ public final class gW
 extends Form
 implements CommandListener,
 ItemStateListener {
-    private final TextField I = new TextField("Xu kh\u1edfi \u0111i\u1ec3m:", String.valueOf((int)gQ.a), 10, 2);
+    private final TextField I = new TextField("Xu khởi điểm:", String.valueOf((int)gQ.a), 10, 2);
     private final StringItem a;
     private final Command z;
-    private final TextField J = new TextField("T\u1ef7 l\u1ec7 nh\u00e2n ti\u1ec1n c\u01b0\u1ee3c:", String.valueOf(gQ.b), 10, 0);
-    private final TextField K = new TextField("Th\u1eed t\u00ednh s\u1ed1 l\u1ea7n thua li\u00ean ti\u1ebfp:", "10", 2, 2);
+    private final TextField J = new TextField("Tỷ lệ nhân tiền cược:", String.valueOf(gQ.b), 10, 0);
+    private final TextField K = new TextField("Thử tính số lần thua liên tiếp:", "10", 2, 2);
     public gW() {
-        super("C\u00e0i \u0111\u1eb7t Auto TX");
-        this.a = new StringItem("KQ th\u1eed t\u00ednh to\u00e1n:", gQ.a(gQ.a, gQ.b, 10));
+        super("Cài đặt Auto TX");
+        this.a = new StringItem("KQ thử tính toán:", gQ.a(gQ.a, gQ.b, 10));
         this.z = new Command("Save", 4, 0);
         gW gW2 = this;
         gW2.append((Item)gW2.I);
@@ -80,20 +80,20 @@ ItemStateListener {
                 float f3 = Float.parseFloat(this.J.getString().trim());
                 if (!(f2 < 1000.0f) && !(f2 > 3.0E7f)) {
                     if (f3 < 1.0f) {
-                        fM.a((Displayable)new Alert("L\u1ed7i", "T\u1ef7 l\u1ec7 nh\u00e2n ko h\u1ee3p l\u1ec7!", null, AlertType.ERROR));
+                        fM.a((Displayable)new Alert("Lỗi", "Tỷ lệ nhân ko hợp lệ!", null, AlertType.ERROR));
                         return;
                     }
                 } else {
-                    fM.a((Displayable)new Alert("L\u1ed7i", "Xu c\u01b0\u1ee3c ko h\u1ee3p l\u1ec7!", null, AlertType.ERROR));
+                    fM.a((Displayable)new Alert("Lỗi", "Xu cược ko hợp lệ!", null, AlertType.ERROR));
                     return;
                 }
                 gQ.a = f2;
                 gQ.b = f3;
                 gQ.ex();
-                fL.K("L\u01b0u c\u00e0i \u0111\u1eb7t th\u00e0nh c\u00f4ng");
+                fL.K("Lưu cài đặt thành công");
             }
             catch (Exception exception) {
-                fM.a((Displayable)new Alert("L\u1ed7i", "C\u00f3 l\u1ed7i x\u1ea3y ra. H\u00e3y xem l\u1ea1i c\u00e0i \u0111\u1eb7t!", null, AlertType.ERROR));
+                fM.a((Displayable)new Alert("Lỗi", "Có lỗi xảy ra. Hãy xem lại cài đặt!", null, AlertType.ERROR));
                 return;
             }
         }

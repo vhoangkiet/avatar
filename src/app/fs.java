@@ -150,7 +150,7 @@ Runnable {
             fv.a.eu();
         }
         if (fi.b() == null) {
-            fL.K("\u0110\u00e3 b\u1ecf " + n2 + " v\u1eadt ph\u1ea9m");
+            fL.K("Đã bỏ " + n2 + " vật phẩm");
         }
     }
 
@@ -159,7 +159,7 @@ Runnable {
         for (int i2 = 0; i2 < vector.size(); ++i2) {
             Object e2 = vector.elementAt(i2);
             if (!(e2 instanceof el) || !fs.a((el)e2) || fs.a((int)((el)e2).P, nArray)) continue;
-            fr.B("B\u1ece \u0111\u1ed3 ng\u00e0y " + ((el)e2).P + " (" + ((el)e2).X + ")");
+            fr.B("BỎ đồ ngày " + ((el)e2).P + " (" + ((el)e2).X + ")");
             fv.a.X(((el)e2).P, 1);
             ++n2;
             fU.f(50L);

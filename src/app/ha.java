@@ -39,13 +39,13 @@ extends fh {
     @Override
     public void void_a(Graphics graphics, int n2) {
         int n3 = (int)((this.aO - System.currentTimeMillis()) / 1000L);
-        fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin ch\u1edd..."), n2);
+        fz.a(graphics, "Farming: " + (n3 > 0 ? fQ.h(n3) : "xin chờ..."), n2);
     }
 
     public void gV() {
         fv fv2 = fv.a;
         if (bZ != 0 && !fE.boolean_m(fv2.w())) {
-            fL.K("Kh\u00f4ng th\u1ec3 treo nick \u1edf map n\u00e0y!");
+            fL.K("Không thể treo nick ở map này!");
             return;
         }
         this.lJ = fv2.w();
@@ -88,7 +88,7 @@ extends fh {
         }
         if ((var4_3 = he.a) == null) {
             fi.eL();
-            fL.K("Ch\u01b0a n\u1ed1i Auto Farm v\u00e0o Treo nick!");
+            fL.K("Chưa nối Auto Farm vào Treo nick!");
             return;
         }
         ((he)var4_3).k(dt);

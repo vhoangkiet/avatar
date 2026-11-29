@@ -127,7 +127,7 @@ extends dF {
             dl.a().c.t(string2);
             dl.a().d.t(string3);
             dl.a().cx();
-            fd.w("\u0110\u0103ng k\u00fd th\u00e0nh c\u00f4ng.");
+            fd.w("Đăng ký thành công.");
             var_be_d = null;
         }
     }
@@ -477,7 +477,7 @@ extends dF {
                     Vector<G> vector = new Vector<G>();
                     fI.m(vector);
                     if (var_be_d != null) {
-                        vector.addElement(new G("\u0110\u0103ng k\u00fd", var_be_d));
+                        vector.addElement(new G("Đăng ký", var_be_d));
                     }
                     if (fd.ii == 0) {
                         vector.addElement(dp.a().M);

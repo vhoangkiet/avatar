@@ -21,7 +21,7 @@ implements Runnable {
             System.out.println("ERROR 1111111111");
         }
         if (this.a.c.br) {
-            fr.E("qu\u00e1 20 gi\u00e2y ch\u01b0a m\u1edf xong socket (m\u00e1y \u0111ang ch\u1edd tr\u1ea3 l\u1eddi h\u1ed9p quy\u1ec1n ho\u1eb7c ch\u1ecdn \u0111i\u1ec3m truy c\u1eadp?)");
+            fr.E("quá 20 giây chưa mở xong socket (máy đang chờ trả lời hộp quyền hoặc chọn điểm truy cập?)");
             try {
                 en.javax_microedition_io_SocketConnection_a(this.a.c).close();
                 ek.a(en.ek_a(this.a.c)).removeAllElements();

@@ -38,7 +38,7 @@ implements cS {
                         }
                         for (n4 = 0; n4 < 2; ++n4) {
                             i i3 = s.i_a(du2.java_io_DataInputStream_a().readInt());
-                            s.i_a(du2.java_io_DataInputStream_a().readInt()).A = du2.java_io_DataInputStream_a().readShort();
+                            i3.A = du2.java_io_DataInputStream_a().readShort();
                             i i4 = i3;
                             int n5 = 0;
                             i4.var_short_x = (short)n5;
@@ -120,7 +120,7 @@ implements cS {
                         }
                         for (n8 = 0; n8 < 2; ++n8) {
                             i i11 = s.i_a(du2.java_io_DataInputStream_a().readInt());
-                            s.i_a(du2.java_io_DataInputStream_a().readInt()).var_byte_v = du2.java_io_DataInputStream_a().readByte();
+                            i11.var_byte_v = du2.java_io_DataInputStream_a().readByte();
                             i11.A = du2.java_io_DataInputStream_a().readShort();
                             i11.var_short_w = (short)(du2.java_io_DataInputStream_a().readShort() - i11.var_short_u);
                             i11.var_short_x = (short)(du2.java_io_DataInputStream_a().readShort() - i11.var_short_v);

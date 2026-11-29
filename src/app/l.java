@@ -12,7 +12,7 @@ extends cV {
     }
 
     public final void b(dn dn2) {
-        this.o(-66);
+        this.o((byte)-66);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeShort(dn2.aD);
             this.var_du_a.java_io_DataOutputStream_a().writeByte(dn2.H / 24);
@@ -24,49 +24,49 @@ extends cV {
     }
 
     public final void d(short s2) {
-        this.o(-84);
+        this.o((byte)-84);
         this.af(s2);
         this.cd();
     }
 
     public final void N() {
-        this.o(-15);
+        this.o((byte)-15);
         this.cd();
         fd.x(et.bL);
     }
 
     public final void P() {
-        this.o(-37);
+        this.o((byte)-37);
         this.cd();
         fd.x(et.bL);
     }
 
     public final void M() {
-        this.o(-11);
+        this.o((byte)-11);
         this.ae(dl.cO);
         this.cd();
     }
 
     public final void R() {
-        this.o(-41);
+        this.o((byte)-41);
         this.cd();
     }
 
     public final void c(short s2) {
-        this.o(-80);
+        this.o((byte)-80);
         this.ag(s2);
         this.cd();
     }
 
     public final void m(int n2) {
         fd.ev();
-        this.o(-65);
+        this.o((byte)-65);
         this.ae(n2);
         this.cd();
     }
 
     public final void a(int n2, int n3, int n4, int n5, int n6, int n7) {
-        this.o(-71);
+        this.o((byte)-71);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeShort(n2);
             this.var_du_a.java_io_DataOutputStream_a().writeByte(n3);
@@ -80,7 +80,7 @@ extends cV {
     }
 
     public final void a(String string, int n2, int n3) {
-        this.o(-75);
+        this.o((byte)-75);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeByte(n3);
             this.var_du_a.java_io_DataOutputStream_a().writeUTF(string);
@@ -93,7 +93,7 @@ extends cV {
     }
 
     public final void h(int n2, int n3) {
-        this.o(-24);
+        this.o((byte)-24);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeShort(n2);
             this.var_du_a.java_io_DataOutputStream_a().writeByte(n3);
@@ -103,37 +103,37 @@ extends cV {
     }
 
     public final void q(int n2) {
-        this.o(-104);
+        this.o((byte)-104);
         this.ae(n2);
         this.cd();
     }
 
     public final void Q() {
-        this.o(-40);
+        this.o((byte)-40);
         this.cd();
     }
 
     public final void p(int n2) {
-        this.o(-70);
+        this.o((byte)-70);
         this.ae(n2);
         this.cd();
     }
 
     public final void o(int n2) {
-        this.o(-69);
+        this.o((byte)-69);
         this.ae(n2);
         this.cd();
     }
 
     public final void n(int n2) {
-        this.o(-67);
+        this.o((byte)-67);
         this.af(n2);
         this.cd();
     }
 
     public final void l(int n2) {
         if (GameMidlet.im == 9 || GameMidlet.im == 11) {
-            this.o(57);
+            this.o((byte)57);
             this.af(n2);
             this.cd();
         }
@@ -148,7 +148,7 @@ extends cV {
 
     public final void a(dn dn2) {
         System.out.println("doBuyItemHouse; " + dn2.aD);
-        this.o(-74);
+        this.o((byte)-74);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeShort(dn2.aD);
             this.var_du_a.java_io_DataOutputStream_a().writeByte(dn2.H / 24);
@@ -160,20 +160,20 @@ extends cV {
     }
 
     public final void b(short s2) {
-        this.o(-14);
+        this.o((byte)-14);
         this.ag(s2);
         this.cd();
         fd.x(et.bL);
     }
 
     public final void O() {
-        this.o(-16);
+        this.o((byte)-16);
         this.cd();
         fd.x(et.bL);
     }
 
     public final void a(short[] sArray, int n2) {
-        this.o(-46);
+        this.o((byte)-46);
         try {
             this.var_du_a.java_io_DataOutputStream_a().writeShort(n2);
             this.var_du_a.java_io_DataOutputStream_a().writeShort(sArray.length);

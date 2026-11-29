@@ -47,7 +47,7 @@ implements cS {
                         short s4 = du2.java_io_DataInputStream_a().readShort();
                         for (int i2 = 0; i2 < s4; ++i2) {
                             i i3 = new i();
-                            new i().ag = du2.java_io_DataInputStream_a().readInt();
+                            i3.ag = du2.java_io_DataInputStream_a().readInt();
                             i3.var_byte_p = du2.java_io_DataInputStream_a().readByte();
                             vector.addElement(i3);
                         }
@@ -57,7 +57,7 @@ implements cS {
                 }
                 case -66: {
                     dn dn2 = new dn();
-                    new dn().aD = du2.java_io_DataInputStream_a().readShort();
+                    dn2.aD = du2.java_io_DataInputStream_a().readShort();
                     dn2.H = du2.java_io_DataInputStream_a().readByte();
                     dn2.I = du2.java_io_DataInputStream_a().readByte();
                     bb.bb_a().e(dn2);
@@ -78,7 +78,7 @@ implements cS {
                     short s8 = du2.java_io_DataInputStream_a().readShort();
                     for (n4 = 0; n4 < s8; ++n4) {
                         object = new dn();
-                        new dn().aD = du2.java_io_DataInputStream_a().readShort();
+                        ((dn)object).aD = du2.java_io_DataInputStream_a().readShort();
                         ((dE)object).H = du2.java_io_DataInputStream_a().readByte() * 24;
                         ((dE)object).I = du2.java_io_DataInputStream_a().readByte() * 24;
                         ((dn)object).aq = du2.java_io_DataInputStream_a().readByte();

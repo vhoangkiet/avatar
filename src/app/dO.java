@@ -21,7 +21,7 @@ implements cS {
 
     public static i i_a(du du2) throws IOException {
         i i2 = new i();
-        new i().ag = du2.java_io_DataInputStream_a().readInt();
+        i2.ag = du2.java_io_DataInputStream_a().readInt();
         i2.a(du2.java_io_DataInputStream_a().readUTF());
         byte by2 = du2.java_io_DataInputStream_a().readByte();
         for (int i3 = 0; i3 < by2; ++i3) {

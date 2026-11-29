@@ -85,7 +85,7 @@ public final class j {
         int n2 = 0;
         for (int i2 = 0; i2 < s2; ++i2) {
             da da2 = new da();
-            new da().V = dataInputStream.readShort();
+            da2.V = dataInputStream.readShort();
             if (da2.V > n2) {
                 n2 = da2.V;
             }
@@ -228,7 +228,7 @@ public final class j {
             var_java_util_Vector_f = new Vector();
             for (int i2 = 0; i2 < s2; ++i2) {
                 p p2 = new p();
-                new p().E = dataInputStream.readShort();
+                p2.E = dataInputStream.readShort();
                 p2.G = dataInputStream.readShort();
                 int n2 = dataInputStream.readInt();
                 p2.e = new byte[n2];
@@ -338,7 +338,7 @@ public final class j {
         var_java_util_Vector_e = new Vector();
         for (int i2 = 0; i2 < s2; ++i2) {
             df df2 = new df();
-            new df().V = dataInputStream.readShort();
+            df2.V = dataInputStream.readShort();
             df2.var_java_lang_String_a = dataInputStream.readUTF();
             dataInputStream.readUTF();
             df2.var_int_arr_a[0] = dataInputStream.readInt();
@@ -524,7 +524,7 @@ public final class j {
         }
         image = v.a(image, -65281);
         object = new p();
-        new p().G = p2.G;
+        ((p)object).G = p2.G;
         ((p)object).E = p2.E;
         ((p)object).b = image;
         ((p)object).F = p2.F;
@@ -576,7 +576,7 @@ public final class j {
         if (!bl2) {
             n2 = dataInputStream.readShort();
         }
-        Vector<dS> vector = new Vector<dS>();
+        Vector<dQ> vector = new Vector<dQ>();
         for (int i2 = 0; i2 < n2; ++i2) {
             dQ dQ2;
             int n3 = dataInputStream.readShort();
@@ -585,28 +585,28 @@ public final class j {
             short s3 = dataInputStream.readShort();
             if (s3 == -2) {
                 dQ2 = new dS();
-                new dS().aH = (short)n3;
+                dQ2.aH = (short)n3;
                 dQ2.var_int_arr_a[0] = n4;
                 dQ2.var_int_arr_a[1] = s2;
                 dQ2.G = s3;
                 dQ2.var_java_lang_String_a = dataInputStream.readUTF();
                 dQ2.bl = dataInputStream.readByte();
                 dQ2.az = dataInputStream.readShort();
-                vector.addElement((dS)dQ2);
+                vector.addElement(dQ2);
                 continue;
             }
             if (s3 != -1) {
                 dQ2 = new dR();
-                new dR().aH = (short)n3;
+                dQ2.aH = (short)n3;
                 dQ2.var_int_arr_a[0] = n4;
                 dQ2.var_int_arr_a[1] = s2;
                 dQ2.G = s3;
                 ((dR)dQ2).aI = dataInputStream.readShort();
-                vector.addElement((dS)dQ2);
+                vector.addElement(dQ2);
                 continue;
             }
             dQ2 = new a();
-            new a().aH = (short)n3;
+            dQ2.aH = (short)n3;
             dQ2.var_int_arr_a[0] = n4;
             dQ2.var_int_arr_a[1] = s2;
             dQ2.G = s3;
@@ -624,7 +624,7 @@ public final class j {
                 ((a)dQ2).var_byte_arr_a[n3] = dataInputStream.readByte();
                 ((a)dQ2).var_byte_arr_b[n3] = dataInputStream.readByte();
             }
-            vector.addElement((dS)dQ2);
+            vector.addElement(dQ2);
         }
         return vector;
     }
@@ -650,7 +650,7 @@ public final class j {
         int n2 = 0;
         while (n2 < s2) {
             _do do_ = new _do();
-            new _do().aE = dataInputStream.readShort();
+            do_.aE = dataInputStream.readShort();
             do_.a = dataInputStream.readUTF();
             dataInputStream.readUTF();
             do_.aj = dataInputStream.readShort();
@@ -671,7 +671,7 @@ public final class j {
             int n3 = 0;
             while (n3 < by2) {
                 h h2 = new h();
-                new h().H = dataInputStream.readByte();
+                h2.H = dataInputStream.readByte();
                 h2.I = dataInputStream.readByte();
                 do_.ah.addElement(h2);
                 n3 = (byte)(n3 + 1);
@@ -732,7 +732,7 @@ public final class j {
         int n2 = 0;
         while (n2 < s2) {
             dn dn2 = new dn();
-            new dn().V = dataInputStream.readShort();
+            dn2.V = dataInputStream.readShort();
             dn2.aD = dataInputStream.readShort();
             dn2.fc = dataInputStream.readByte();
             dn2.H = dataInputStream.readByte();

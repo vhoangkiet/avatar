@@ -1439,7 +1439,7 @@ extends fh {
     public static gr a(boolean bl2) {
         gr.dl();
         gr gr2 = new gr();
-        new gr().cT = true;
+        gr2.cT = true;
         gr2.var_boolean_cU = bl2;
         return gr2;
     }

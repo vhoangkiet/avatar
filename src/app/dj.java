@@ -349,7 +349,7 @@ extends dF {
                 this.dO = 5;
                 for (n4 = 0; n4 < s2; ++n4) {
                     dE2 = new er();
-                    new er().cI = dataInputStream.readShort();
+                    ((er)dE2).cI = dataInputStream.readShort();
                     ((er)dE2).O = dataInputStream.readUTF();
                     ((er)dE2).aa = dataInputStream.readUTF();
                     ((er)dE2).hd = fd.d.a(((er)dE2).aa);

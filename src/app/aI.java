@@ -104,7 +104,7 @@ implements cS {
         by2 = du2.java_io_DataInputStream_a().readByte();
         by3 = du2.java_io_DataInputStream_a().readByte();
         aJ.var_eq_a = new eq();
-        new eq().aR = du2.java_io_DataInputStream_a().readShort();
+        aJ.var_eq_a.aR = du2.java_io_DataInputStream_a().readShort();
         aJ.var_eq_a.al = du2.java_io_DataInputStream_a().readShort();
         aJ.var_eq_a.aS = du2.java_io_DataInputStream_a().readShort();
         aJ.var_eq_a.aT = du2.java_io_DataInputStream_a().readShort();
@@ -214,7 +214,7 @@ implements cS {
                     Vector<df> vector2 = new Vector<df>();
                     for (n7 = 0; n7 < s4; ++n7) {
                         df df4 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readByte();
+                        df4.V = du2.java_io_DataInputStream_a().readByte();
                         df4.l = du2.java_io_DataInputStream_a().readShort();
                         if (df4.V > 100) {
                             vector2.addElement(df4);
@@ -226,7 +226,7 @@ implements cS {
                     Vector<df> vector3 = new Vector<df>();
                     for (n6 = 0; n6 < by3; ++n6) {
                         df3 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readByte();
+                        df3.V = du2.java_io_DataInputStream_a().readByte();
                         df3.l = du2.java_io_DataInputStream_a().readShort();
                         vector3.addElement(df3);
                     }
@@ -237,7 +237,7 @@ implements cS {
                     vector2 = new Vector();
                     for (n7 = 0; n7 < s4; ++n7) {
                         df3 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readShort();
+                        df3.V = du2.java_io_DataInputStream_a().readShort();
                         df3.l = du2.java_io_DataInputStream_a().readShort();
                         vector2.addElement(df3);
                     }
@@ -245,7 +245,7 @@ implements cS {
                     Vector<df> vector4 = new Vector<df>();
                     for (n6 = 0; n6 < by3; ++n6) {
                         df df5 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readShort();
+                        df5.V = du2.java_io_DataInputStream_a().readShort();
                         df5.l = du2.java_io_DataInputStream_a().readShort();
                         vector4.addElement(df5);
                     }
@@ -258,7 +258,7 @@ implements cS {
                     vector3.removeAllElements();
                     for (n5 = 0; n5 < by3; ++n5) {
                         df2 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readShort();
+                        df2.V = du2.java_io_DataInputStream_a().readShort();
                         df2.l = du2.java_io_DataInputStream_a().readInt();
                         vector3.addElement(df2);
                     }
@@ -266,7 +266,7 @@ implements cS {
                     by3 = du2.java_io_DataInputStream_a().readByte();
                     for (n5 = 0; n5 < by3; ++n5) {
                         df2 = new df();
-                        new df().V = du2.java_io_DataInputStream_a().readShort();
+                        df2.V = du2.java_io_DataInputStream_a().readShort();
                         System.out.println("pppppppp: " + df2.V + "    " + df2.l);
                         df2.l = du2.java_io_DataInputStream_a().readInt();
                         vector4.addElement(df2);
@@ -286,7 +286,7 @@ implements cS {
                 }
                 case 62: {
                     df df6 = new df();
-                    new df().V = du2.java_io_DataInputStream_a().readShort();
+                    df6.V = du2.java_io_DataInputStream_a().readShort();
                     df6.l = du2.java_io_DataInputStream_a().readByte();
                     du2.java_io_DataInputStream_a().readInt();
                     du2.java_io_DataInputStream_a().readByte();
@@ -353,7 +353,7 @@ implements cS {
                 }
                 case 71: {
                     df df8 = new df();
-                    new df().V = du2.java_io_DataInputStream_a().readByte();
+                    df8.V = du2.java_io_DataInputStream_a().readByte();
                     du2.java_io_DataInputStream_a().readInt();
                     du2.java_io_DataInputStream_a().readByte();
                     int n19 = du2.java_io_DataInputStream_a().readInt();
@@ -562,7 +562,7 @@ implements cS {
                         df9.l += 1;
                     } else {
                         df df10 = new df();
-                        new df().V = aR2.al;
+                        df10.V = aR2.al;
                         df10.l = 1;
                         aJ.F.addElement(df10);
                     }

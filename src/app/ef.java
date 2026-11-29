@@ -139,7 +139,7 @@ extends dF {
         el2.P = ((a)this.ay.elementAt((int)n2)).aH;
         GameMidlet.l.a(el2);
         el2 = new el();
-        new el().P = (short)4;
+        el2.P = (short)4;
         GameMidlet.l.a(el2);
         el2 = new el();
         n2 = v.a.nextInt(this.ax.size());

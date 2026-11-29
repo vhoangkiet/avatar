@@ -1070,7 +1070,7 @@ extends s {
             }
             if (n4 != 0) continue;
             dZ2 = new dZ();
-            new dZ().J = this.var_dZ_arr_arr_a[byArray[n3] / 8][byArray[n3] % 8].J;
+            dZ2.J = this.var_dZ_arr_arr_a[byArray[n3] / 8][byArray[n3] % 8].J;
             dZ2.gc = 40;
             dZ2.bs = (byte)1;
             dZ2.gb = this.aA;

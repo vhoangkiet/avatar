@@ -60,7 +60,7 @@ public final class aG {
         int n3 = 0;
         for (n2 = 0; n2 < s2; ++n2) {
             da2 = new da();
-            new da().V = dataInputStream.readShort();
+            da2.V = dataInputStream.readShort();
             if (da2.V > n3) {
                 n3 = da2.V;
             }
@@ -393,7 +393,7 @@ public final class aG {
         A = new Vector();
         for (n5 = 0; n5 < s4; ++n5) {
             d d2 = new d();
-            new d().var_byte_c = dataInputStream.readByte();
+            d2.var_byte_c = dataInputStream.readByte();
             d2.var_java_lang_String_a = dataInputStream.readUTF();
             d2.var_java_lang_String_b = dataInputStream.readUTF();
             d2.var_int_arr_a[0] = dataInputStream.readInt();
@@ -419,7 +419,7 @@ public final class aG {
         byte by2 = dataInputStream.readByte();
         for (n2 = 0; n2 < by2; ++n2) {
             aH aH2 = new aH();
-            new aH().W = true;
+            aH2.W = true;
             aH2.V = dataInputStream.readShort();
             aH2.ag = dataInputStream.readShort();
             aH2.i = dataInputStream.readByte();
@@ -432,7 +432,7 @@ public final class aG {
         byte by3 = dataInputStream.readByte();
         for (n3 = 0; n3 < by3; ++n3) {
             aH aH3 = new aH();
-            new aH().W = false;
+            aH3.W = false;
             aH3.V = dataInputStream.readShort();
             aH3.ag = dataInputStream.readShort();
             aH3.b = dataInputStream.readUTF();
@@ -461,7 +461,7 @@ public final class aG {
         s3 = dataInputStream.readShort();
         for (n4 = 0; n4 < s3; ++n4) {
             aR aR2 = new aR();
-            new aR().V = dataInputStream.readShort();
+            aR2.V = dataInputStream.readShort();
             aR2.s = dataInputStream.readUTF();
             aR2.al = dataInputStream.readShort();
             aR2.am = dataInputStream.readShort();
@@ -477,7 +477,7 @@ public final class aG {
         byte by5 = dataInputStream.readByte();
         for (n2 = 0; n2 < by5; ++n2) {
             aH aH4 = new aH();
-            new aH().W = false;
+            aH4.W = false;
             aH4.V = dataInputStream.readShort();
             aH4.ag = dataInputStream.readShort();
             aH4.b = dataInputStream.readUTF();

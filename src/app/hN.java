@@ -259,7 +259,7 @@ extends fh {
         }
         hV.U(hO.a.q());
         hN hN2 = new hN();
-        new hN().hr = n2;
+        hN2.hr = n2;
         Class<hN> clazz = hN.class;
         synchronized (hN.class) {
             var_hN_a = hN2;

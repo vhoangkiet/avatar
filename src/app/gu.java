@@ -333,7 +333,7 @@ public class gu {
         gv[] gvArray = new gv[objectArray.length];
         for (int i2 = 0; i2 < objectArray.length; ++i2) {
             gv gv2 = new gv();
-            new gv().bj = i2;
+            gv2.bj = i2;
             C c2 = (C)objectArray[i2];
             if (c2 != null) {
                 gv2.bh = c2.bh;

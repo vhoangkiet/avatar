@@ -94,7 +94,7 @@ extends hc {
 
     public static gZ a(int n2) {
         gZ gZ2 = new gZ();
-        new gZ().gS = n2;
+        gZ2.gS = n2;
         return gZ2;
     }
 

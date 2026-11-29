@@ -32,7 +32,7 @@ extends dF {
             cZ = bC = g.F;
         }
         var_eu_a = new eu();
-        new eu().var_int_H = cZ + 5;
+        var_eu_a.var_int_H = cZ + 5;
         this.da();
         var_eu_a.g(true);
         var_eu_a.aP(40);

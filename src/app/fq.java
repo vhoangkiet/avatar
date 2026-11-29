@@ -145,7 +145,7 @@ public final class fq {
             ((i)object).var_java_util_Vector_b = new Vector();
             for (int i4 = 0; i4 < sArray2.length; ++i4) {
                 el el2 = new el();
-                new el().P = sArray2[i4];
+                el2.P = sArray2[i4];
                 ((i)object).a(el2);
             }
             if (sArray2.length > sArray.length) {

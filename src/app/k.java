@@ -52,7 +52,7 @@ implements cS {
                 }
                 case -14: {
                     p p2 = new p();
-                    new p().E = du2.java_io_DataInputStream_a().readShort();
+                    p2.E = du2.java_io_DataInputStream_a().readShort();
                     p2.F = du2.java_io_DataInputStream_a().readShort();
                     int n2 = du2.java_io_DataInputStream_a().readUnsignedShort();
                     p2.e = new byte[n2];
@@ -72,7 +72,7 @@ implements cS {
                     short s2 = du2.java_io_DataInputStream_a().readByte();
                     for (n3 = 0; n3 < s2; ++n3) {
                         p p3 = new p();
-                        new p().E = du2.java_io_DataInputStream_a().readShort();
+                        p3.E = du2.java_io_DataInputStream_a().readShort();
                         p3.F = du2.java_io_DataInputStream_a().readShort();
                         vector.addElement(p3);
                     }
@@ -84,7 +84,7 @@ implements cS {
                     byte by2 = du2.java_io_DataInputStream_a().readByte();
                     for (int i3 = 0; i3 < by2; ++i3) {
                         p p4 = new p();
-                        new p().E = du2.java_io_DataInputStream_a().readShort();
+                        p4.E = du2.java_io_DataInputStream_a().readShort();
                         p4.F = du2.java_io_DataInputStream_a().readShort();
                         vector.addElement(p4);
                     }

@@ -656,7 +656,7 @@ extends s {
         this.ab = fd.aF / 2 - af - 12;
         for (int i2 = 0; i2 < 6; ++i2) {
             dX dX2 = new dX();
-            new dX().fc = i2;
+            dX2.fc = i2;
             dX2.H = this.aa + i2 % 3 * (ae + 10);
             dX2.I = this.ab + i2 / 3 * (af + 8);
             this.var_java_util_Vector_o.addElement(dX2);

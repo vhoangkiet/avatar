@@ -481,26 +481,26 @@ implements cP {
         }
         for (n3 = 0; n3 < 10; ++n3) {
             object2 = new i();
-            new i().var_byte_b = (byte)n2;
+            ((i)object2).var_byte_b = (byte)n2;
             object = new el();
             Vector<Object> vector6 = vector;
-            new el().P = ((dQ)vector6.elementAt((int)v.g((int)vector6.size()))).aH;
+            ((el)object).P = ((dQ)vector6.elementAt((int)v.g((int)vector6.size()))).aH;
             ((i)object2).a((el)object);
             object = new el();
             Vector<Object> vector7 = vector2;
-            new el().P = ((dQ)vector7.elementAt((int)v.g((int)vector7.size()))).aH;
+            ((el)object).P = ((dQ)vector7.elementAt((int)v.g((int)vector7.size()))).aH;
             ((i)object2).a((el)object);
             object = new el();
             Vector<Object> vector8 = vector3;
-            new el().P = ((dQ)vector8.elementAt((int)v.g((int)vector8.size()))).aH;
+            ((el)object).P = ((dQ)vector8.elementAt((int)v.g((int)vector8.size()))).aH;
             ((i)object2).a((el)object);
             object = new el();
             Vector<Object> vector9 = vector4;
-            new el().P = ((dQ)vector9.elementAt((int)v.g((int)vector9.size()))).aH;
+            ((el)object).P = ((dQ)vector9.elementAt((int)v.g((int)vector9.size()))).aH;
             ((i)object2).a((el)object);
             object = new el();
             Vector<Object> vector10 = vector5;
-            new el().P = ((dQ)vector10.elementAt((int)v.g((int)vector10.size()))).aH;
+            ((el)object).P = ((dQ)vector10.elementAt((int)v.g((int)vector10.size()))).aH;
             ((i)object2).a((el)object);
             ((i)object2).v();
             this.aw.addElement(object2);

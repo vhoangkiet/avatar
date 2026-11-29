@@ -1876,7 +1876,7 @@ extends dF {
                 df2.l += n3;
             } else {
                 df2 = new df();
-                new df().V = d3.var_byte_c;
+                df2.V = d3.var_byte_c;
                 df2.l = n3;
                 df2.var_java_lang_String_a = d3.var_java_lang_String_a;
                 df2.var_int_arr_a[0] = d3.var_short_a;
@@ -2028,7 +2028,7 @@ extends dF {
                 return;
             }
             object = new df();
-            new df().V = ez2.al;
+            ((df)object).V = ez2.al;
             ((df)object).l = n3;
             ((df)object).var_int_arr_a[0] = ez2.var_short_a;
             ((df)object).var_java_lang_String_a = ez2.var_java_lang_String_a;
@@ -2041,7 +2041,7 @@ extends dF {
             return;
         }
         object = new df();
-        new df().V = ez2.V;
+        ((df)object).V = ez2.V;
         ((df)object).l = n3;
         ((df)object).var_int_arr_a[0] = aG.ez_a((int)ez2.V).var_short_a;
         ((df)object).var_java_lang_String_a = aG.ez_a((int)ez2.V).var_java_lang_String_a;
@@ -2251,7 +2251,7 @@ extends dF {
             df2.l += s3;
         } else {
             df2 = new df();
-            new df().V = s2;
+            df2.V = s2;
             df2.l = s3;
             F.addElement(df2);
         }

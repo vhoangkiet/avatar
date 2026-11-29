@@ -718,7 +718,7 @@ implements cP {
         int n2 = 0;
         for (int i2 = 0; i2 < GameMidlet.l.var_java_util_Vector_b.size(); ++i2) {
             el el2 = new el();
-            new el().P = ((el)GameMidlet.l.var_java_util_Vector_b.elementAt((int)i2)).P;
+            el2.P = ((el)GameMidlet.l.var_java_util_Vector_b.elementAt((int)i2)).P;
             if (j.dQ_a((short)el2.P).bk == dQ2.bk) {
                 el2.P = dQ2.aH;
                 n2 = 1;
@@ -727,7 +727,7 @@ implements cP {
         }
         if (n2 == 0) {
             el el3 = new el();
-            new el().P = dQ2.aH;
+            el3.P = dQ2.aH;
             i.a(el3);
             i.v();
         }
@@ -1174,13 +1174,13 @@ implements cP {
 
     public static void i(i i2) {
         i = new i();
-        new i().var_java_util_Vector_b = new Vector();
+        i.var_java_util_Vector_b = new Vector();
         ((n)dp.i).N = (byte)0;
         dp.i.var_byte_b = i2.var_byte_b;
         dp.i.var_short_h = i2.var_short_h;
         for (int i3 = 0; i3 < i2.var_java_util_Vector_b.size(); ++i3) {
             el el2 = new el();
-            new el().P = ((el)i2.var_java_util_Vector_b.elementAt((int)i3)).P;
+            el2.P = ((el)i2.var_java_util_Vector_b.elementAt((int)i3)).P;
             i.a(el2);
         }
     }
@@ -1251,7 +1251,7 @@ implements cP {
                         byArray[i2 * 34 + i3] = (byte)inputStream.read();
                         if (byArray[i2 * 34 + i3] != 69) continue;
                         ec ec2 = new ec();
-                        new ec().bu = (byte)i3;
+                        ec2.bu = (byte)i3;
                         ec2.bv = (byte)i2;
                         ec2.aM = (short)(n4 + 819);
                         ec2.u = et.E[n4];
@@ -1601,7 +1601,7 @@ implements cP {
 
     public final Vector java_util_Vector_a(i i2, int n2) {
         i i3 = new i();
-        new i().var_java_lang_String_a = i2.var_java_lang_String_a;
+        i3.var_java_lang_String_a = i2.var_java_lang_String_a;
         i3.e(i2.a());
         i3.ag = i2.ag;
         i3.var_short_n = i2.var_short_n;

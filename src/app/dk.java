@@ -517,7 +517,7 @@ public final class dk {
                     if (aC2.ab == aC2.X) {
                         aC2.ab = (short)0;
                         n4 = new aD();
-                        new aD().V = aC2.V;
+                        ((aD)n4).V = aC2.V;
                         ((aD)n4).cl = aC2.cl;
                         ((aD)n4).at = aC2.at;
                         switch (aC2.au) {
@@ -1449,7 +1449,7 @@ public final class dk {
                         }
                         if (q[n27] != 27) continue;
                         object = new h();
-                        new h().H = dk.i(n27);
+                        ((h)object).H = dk.i(n27);
                         ((h)object).I = dk.j(n27);
                         ((h)object).f = (short)((5 - dp.var_java_util_Vector_al.size() % 6 << 1) + dp.var_java_util_Vector_al.size() / 6);
                         dp.var_java_util_Vector_al.addElement(object);

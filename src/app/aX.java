@@ -27,7 +27,7 @@ implements cR {
             System.out.println("size item: ".concat(String.valueOf(by2)));
             for (int i2 = 0; i2 < by2; ++i2) {
                 _do do_ = new _do();
-                new _do().aE = du2.java_io_DataInputStream_a().readByte();
+                do_.aE = du2.java_io_DataInputStream_a().readByte();
                 do_.aj = du2.java_io_DataInputStream_a().readShort();
                 do_.b = du2.java_io_DataInputStream_a().readByte();
                 do_.ae = du2.java_io_DataInputStream_a().readShort();
@@ -36,7 +36,7 @@ implements cR {
                 do_.ah = new Vector();
                 for (int i3 = 0; i3 < by3; ++i3) {
                     h h2 = new h();
-                    new h().H = du2.java_io_DataInputStream_a().readByte();
+                    h2.H = du2.java_io_DataInputStream_a().readByte();
                     h2.I = du2.java_io_DataInputStream_a().readByte();
                     do_.ah.addElement(h2);
                 }
@@ -91,7 +91,7 @@ implements cR {
             Vector<dn> vector = new Vector<dn>();
             for (int i2 = 0; i2 < by2; ++i2) {
                 dn dn2 = new dn();
-                new dn().fc = du2.java_io_DataInputStream_a().readByte();
+                dn2.fc = du2.java_io_DataInputStream_a().readByte();
                 dn2.aD = du2.java_io_DataInputStream_a().readByte();
                 dn2.H = du2.java_io_DataInputStream_a().readByte();
                 dn2.I = du2.java_io_DataInputStream_a().readByte();
@@ -115,7 +115,7 @@ implements cR {
             byte by2 = du2.java_io_DataInputStream_a().readByte();
             for (n4 = 0; n4 < by2; ++n4) {
                 i i2 = new i();
-                new i().ag = du2.java_io_DataInputStream_a().readInt();
+                i2.ag = du2.java_io_DataInputStream_a().readInt();
                 i2.a(du2.java_io_DataInputStream_a().readUTF());
                 n3 = du2.java_io_DataInputStream_a().readByte();
                 for (n2 = 0; n2 < n3; ++n2) {
@@ -140,7 +140,7 @@ implements cR {
             byte by3 = du2.java_io_DataInputStream_a().readByte();
             for (n2 = 0; n2 < by3; ++n2) {
                 az az2 = new az();
-                new az().i = du2.java_io_DataInputStream_a().readByte();
+                az2.i = du2.java_io_DataInputStream_a().readByte();
                 az2.S = du2.java_io_DataInputStream_a().readShort();
                 az2.ck = du2.java_io_DataInputStream_a().readInt();
                 az2.H = du2.java_io_DataInputStream_a().readShort();
@@ -156,7 +156,7 @@ implements cR {
                 dk.aa = new Vector();
                 for (n3 = 0; n3 < n2; ++n3) {
                     h h2 = new h();
-                    new h().J = du2.java_io_DataInputStream_a().readShort();
+                    h2.J = du2.java_io_DataInputStream_a().readShort();
                     h2.H = du2.java_io_DataInputStream_a().readShort();
                     h2.I = du2.java_io_DataInputStream_a().readShort();
                     h2.e = du2.java_io_DataInputStream_a().readByte();
@@ -277,7 +277,7 @@ implements cR {
                     short s5 = du2.java_io_DataInputStream_a().readShort();
                     if (by4 == 1) {
                         er er2 = new er();
-                        new er().he = s5;
+                        er2.he = s5;
                         er2.O = du2.java_io_DataInputStream_a().readUTF();
                         er2.cI = du2.java_io_DataInputStream_a().readShort();
                         er2.fc = du2.java_io_DataInputStream_a().readByte();
@@ -309,7 +309,7 @@ implements cR {
                     for (n9 = 0; n9 < by6; ++n9) {
                         int n10;
                         object2 = new i();
-                        new i().ag = du2.java_io_DataInputStream_a().readInt();
+                        ((i)object2).ag = du2.java_io_DataInputStream_a().readInt();
                         ((i)object2).a(du2.java_io_DataInputStream_a().readUTF());
                         byte by7 = du2.java_io_DataInputStream_a().readByte();
                         for (n10 = 0; n10 < by7; ++n10) {
@@ -456,7 +456,7 @@ implements cR {
                     Vector<el> vector = new Vector<el>();
                     for (n14 = 0; n14 < s8; ++n14) {
                         el el2 = new el();
-                        new el().P = du2.java_io_DataInputStream_a().readShort();
+                        el2.P = du2.java_io_DataInputStream_a().readShort();
                         el2.bI = du2.java_io_DataInputStream_a().readByte();
                         el2.X = du2.java_io_DataInputStream_a().readUTF();
                         vector.addElement(el2);
@@ -467,7 +467,7 @@ implements cR {
                     Vector<el> vector4 = new Vector<el>();
                     for (int i10 = 0; i10 < s9; ++i10) {
                         el el3 = new el();
-                        new el().P = du2.java_io_DataInputStream_a().readShort();
+                        el3.P = du2.java_io_DataInputStream_a().readShort();
                         el3.bI = du2.java_io_DataInputStream_a().readByte();
                         el3.X = du2.java_io_DataInputStream_a().readUTF();
                         vector4.addElement(el3);
@@ -501,7 +501,7 @@ implements cR {
                                 l.a().d(by17);
                             }
                             aC aC2 = new aC();
-                            new aC().V = by17;
+                            aC2.V = by17;
                             aC2.at = du2.java_io_DataInputStream_a().readByte();
                             aC aC3 = aC2;
                             aC3.X = aC3.ab = (short)du2.java_io_DataInputStream_a().readByte();
@@ -544,7 +544,7 @@ implements cR {
                             return;
                         }
                         aB aB2 = new aB();
-                        new aB().V = by17;
+                        aB2.V = by17;
                         byte[] byArray = new byte[du2.java_io_DataInputStream_a().readShort()];
                         du2.java_io_DataInputStream_a().read(byArray);
                         aB2.var_javax_microedition_lcdui_Image_b = v.javax_microedition_lcdui_Image_a(byArray);
@@ -587,7 +587,7 @@ implements cR {
                     Vector<er> vector = new Vector<er>();
                     for (int i16 = 0; i16 < by22; ++i16) {
                         er er3 = new er();
-                        new er().he = du2.java_io_DataInputStream_a().readShort();
+                        er3.he = du2.java_io_DataInputStream_a().readShort();
                         er3.O = du2.java_io_DataInputStream_a().readUTF();
                         er3.cI = du2.java_io_DataInputStream_a().readShort();
                         vector.addElement(er3);
@@ -678,7 +678,7 @@ implements cR {
                 }
                 case -74: {
                     dn dn2 = new dn();
-                    new dn().aD = du2.java_io_DataInputStream_a().readShort();
+                    dn2.aD = du2.java_io_DataInputStream_a().readShort();
                     dn2.H = 24 * du2.java_io_DataInputStream_a().readByte();
                     dn2.I = 24 * du2.java_io_DataInputStream_a().readByte();
                     bb.bb_a().c(dn2);
@@ -699,7 +699,7 @@ implements cR {
                     Vector<aV> vector = new Vector<aV>();
                     for (int i20 = 0; i20 < by28; ++i20) {
                         aV aV2 = new aV();
-                        new aV().i = du2.java_io_DataInputStream_a().readByte();
+                        aV2.i = du2.java_io_DataInputStream_a().readByte();
                         switch (aV2.i) {
                             case 1: {
                                 aV2.P = du2.java_io_DataInputStream_a().readShort();
@@ -872,7 +872,7 @@ implements cR {
                     short s19 = du2.java_io_DataInputStream_a().readShort();
                     for (int i24 = 0; i24 < s19; ++i24) {
                         el el4 = new el();
-                        new el().P = du2.java_io_DataInputStream_a().readShort();
+                        el4.P = du2.java_io_DataInputStream_a().readShort();
                         el4.bI = du2.java_io_DataInputStream_a().readByte();
                         el4.X = du2.java_io_DataInputStream_a().readUTF();
                         vector.addElement(el4);
@@ -898,7 +898,7 @@ implements cR {
                         short s21 = du2.java_io_DataInputStream_a().readByte();
                         for (int i25 = 0; i25 < s21; ++i25) {
                             h h2 = new h();
-                            new h().J = du2.java_io_DataInputStream_a().readByte();
+                            h2.J = du2.java_io_DataInputStream_a().readByte();
                             h2.H = du2.java_io_DataInputStream_a().readByte();
                             h2.I = du2.java_io_DataInputStream_a().readByte();
                             dH2.at.addElement(h2);
@@ -985,7 +985,7 @@ implements cR {
                     Vector<dz> vector = new Vector<dz>();
                     while (du2.java_io_DataInputStream_a().available() > 0) {
                         dz dz2 = new dz();
-                        new dz().L = du2.java_io_DataInputStream_a().readUTF();
+                        dz2.L = du2.java_io_DataInputStream_a().readUTF();
                         dz2.N = du2.java_io_DataInputStream_a().readUTF();
                         du2.java_io_DataInputStream_a().readUTF();
                         dz2.M = du2.java_io_DataInputStream_a().readUTF();
@@ -999,7 +999,7 @@ implements cR {
                 case -22: {
                     int n41 = du2.java_io_DataInputStream_a().readInt();
                     dc dc2 = new dc();
-                    new dc().Q = du2.java_io_DataInputStream_a().readByte();
+                    dc2.Q = du2.java_io_DataInputStream_a().readByte();
                     dc2.aP = du2.java_io_DataInputStream_a().readByte();
                     dc2.aE = du2.java_io_DataInputStream_a().readByte();
                     dc2.aI = du2.java_io_DataInputStream_a().readByte();
@@ -1017,7 +1017,7 @@ implements cR {
                     String string22 = "";
                     if (n42 != -1) {
                         i27 = new i();
-                        new i().ag = n42;
+                        i27.ag = n42;
                         i27.a(du2.java_io_DataInputStream_a().readUTF());
                         short s29 = du2.java_io_DataInputStream_a().readByte();
                         for (int i28 = 0; i28 < s29; ++i28) {
@@ -1042,7 +1042,7 @@ implements cR {
                 }
                 case -21: {
                     i i29 = new i();
-                    new i().ag = du2.java_io_DataInputStream_a().readInt();
+                    i29.ag = du2.java_io_DataInputStream_a().readInt();
                     i29.var_java_lang_String_a = du2.java_io_DataInputStream_a().readUTF();
                     String string23 = du2.java_io_DataInputStream_a().readUTF();
                     dp.a().a(i29, string23);
@@ -1050,7 +1050,7 @@ implements cR {
                 }
                 case -19: {
                     i i30 = new i();
-                    new i().ag = du2.java_io_DataInputStream_a().readInt();
+                    i30.ag = du2.java_io_DataInputStream_a().readInt();
                     i30.var_java_lang_String_a = du2.java_io_DataInputStream_a().readUTF();
                     boolean bl3 = du2.java_io_DataInputStream_a().readBoolean();
                     String string24 = du2.java_io_DataInputStream_a().readUTF();
@@ -1215,12 +1215,12 @@ implements cR {
                     el el5;
                     dl.a().cx();
                     GameMidlet.l = new i();
-                    new i().ag = du2.java_io_DataInputStream_a().readInt();
+                    GameMidlet.l.ag = du2.java_io_DataInputStream_a().readInt();
                     byte by44 = du2.java_io_DataInputStream_a().readByte();
                     GameMidlet.l.var_java_util_Vector_b = new Vector();
                     for (n4 = 0; n4 < by44; ++n4) {
                         el5 = new el();
-                        new el().P = du2.java_io_DataInputStream_a().readShort();
+                        el5.P = du2.java_io_DataInputStream_a().readShort();
                         GameMidlet.l.a(el5);
                     }
                     GameMidlet.l.var_byte_b = du2.java_io_DataInputStream_a().readByte();
@@ -1244,7 +1244,7 @@ implements cR {
                     n2 = du2.java_io_DataInputStream_a().readByte();
                     for (n3 = 0; n3 < n2; ++n3) {
                         object = new er();
-                        new er().O = du2.java_io_DataInputStream_a().readUTF();
+                        ((er)object).O = du2.java_io_DataInputStream_a().readUTF();
                         ((er)object).cI = du2.java_io_DataInputStream_a().readShort();
                         dp.aj.addElement(object);
                     }
@@ -1252,7 +1252,7 @@ implements cR {
                     byte by45 = du2.java_io_DataInputStream_a().readByte();
                     for (n5 = 0; n5 < by45; ++n5) {
                         object3 = new er();
-                        new er().he = du2.java_io_DataInputStream_a().readShort();
+                        ((er)object3).he = du2.java_io_DataInputStream_a().readShort();
                         ((er)object3).O = du2.java_io_DataInputStream_a().readUTF();
                         ((er)object3).cI = du2.java_io_DataInputStream_a().readShort();
                         dp.ak.addElement(object3);
@@ -1281,7 +1281,7 @@ implements cR {
                     by44 = du2.java_io_DataInputStream_a().readByte();
                     for (n4 = 0; n4 < by44; ++n4) {
                         object3 = new dg();
-                        new dg().U = du2.java_io_DataInputStream_a().readShort();
+                        ((dg)object3).U = du2.java_io_DataInputStream_a().readShort();
                         ((dg)object3).a = du2.java_io_DataInputStream_a().readUTF();
                         ((dg)object3).aA = du2.java_io_DataInputStream_a().readShort();
                         ((dg)object3).an = du2.java_io_DataInputStream_a().readInt();

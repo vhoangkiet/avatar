@@ -23,7 +23,7 @@ implements cS {
                     Vector<eh> vector = new Vector<eh>();
                     while (du2.java_io_DataInputStream_a().available() > 0) {
                         eh eh2 = new eh();
-                        new eh().bG = du2.java_io_DataInputStream_a().readByte();
+                        eh2.bG = du2.java_io_DataInputStream_a().readByte();
                         eh2.bH = du2.java_io_DataInputStream_a().readByte();
                         du2.java_io_DataInputStream_a().readByte();
                         eh2.ai = du2.java_io_DataInputStream_a().readByte();
@@ -39,7 +39,7 @@ implements cS {
                     byte by2 = du2.java_io_DataInputStream_a().readByte();
                     while (du2.java_io_DataInputStream_a().available() > 0) {
                         q q2 = new q();
-                        new q().O = du2.java_io_DataInputStream_a().readByte();
+                        q2.O = du2.java_io_DataInputStream_a().readByte();
                         int n2 = du2.java_io_DataInputStream_a().readUnsignedByte();
                         q2.P = (byte)(n2 % 16);
                         q2.Q = (byte)(n2 / 16);
@@ -67,7 +67,7 @@ implements cS {
                     Vector<i> vector = new Vector<i>();
                     while (du2.java_io_DataInputStream_a().available() > 0) {
                         i i2 = new i();
-                        new i().ag = du2.java_io_DataInputStream_a().readInt();
+                        i2.ag = du2.java_io_DataInputStream_a().readInt();
                         if (i2.ag == -1) {
                             i2.a("");
                         } else {

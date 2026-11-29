@@ -1,0 +1,5 @@
+build_classes/
+j2me-api.jar
+AVATAR_NST_rebuilt.jar
+.sources.txt
+*.class

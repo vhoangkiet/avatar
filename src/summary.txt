@@ -1,0 +1,26 @@
+Summary for /home/hoangkiet/Desktop/Work/avatar/AVATAR_NST.jar
+Decompiled with CFR 0.152
+
+
+aJ
+----------------------------
+
+p()
+  Unable to fully structure code
+b()
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+ax
+----------------------------
+
+b()
+  Unable to fully structure code
+
+
+ev
+----------------------------
+
+af()
+  Unable to fully structure code

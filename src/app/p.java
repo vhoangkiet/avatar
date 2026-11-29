@@ -1,0 +1,17 @@
+package app;
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  javax.microedition.lcdui.Image
+ */
+import javax.microedition.lcdui.Image;
+
+public final class p {
+    public short G;
+    public byte[] e;
+    public short E;
+    public short F;
+    public Image b;
+}
+

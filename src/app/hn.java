@@ -5,70 +5,232 @@ package app;
 import java.util.Vector;
 
 public final class hn {
-    private static final int[] ai;
+    private static final int[] ai = new int[]{-1, -1};
 
-    static {
-        int[] nArray = new int[2];
-        nArray[0] = -1;
-        nArray[1] = -1;
-        ai = nArray;
+    private static boolean evalBoard(short[][] board, int priorityColor, int[] outStats) {
+        // outStats: [0]=score, [1]=cascades, [2]=cleared, [3]=hasExtraTurn(1/0), [4]=gemBonus
+        int cascades = 0;
+        int cleared = 0;
+        int shapeScore = 0;
+        int gemBonus = 0;
+        boolean extraTurn = false;
+        boolean[][] matched = new boolean[8][8];
+        int[][] hLen = new int[8][8];
+        int[][] vLen = new int[8][8];
+
+        while (cascades < 10) {
+            boolean found = false;
+            for (int r = 0; r < 8; ++r) {
+                for (int c = 0; c < 8; ++c) {
+                    matched[r][c] = false;
+                    hLen[r][c] = 0;
+                    vLen[r][c] = 0;
+                }
+            }
+
+            // Horizontal runs
+            for (int r = 0; r < 8; ++r) {
+                int c = 0;
+                while (c < 8) {
+                    short val = board[r][c];
+                    int end = c + 1;
+                    while (end < 8 && board[r][end] == val) {
+                        ++end;
+                    }
+                    int len = end - c;
+                    if (val >= 0 && len >= 3) {
+                        found = true;
+                        for (int k = c; k < end; ++k) {
+                            matched[r][k] = true;
+                            hLen[r][k] = len;
+                        }
+                        int mult = cascades == 0 ? 10 : 7;
+                        if (len >= 5) {
+                            shapeScore += 1800 * mult;
+                            if (cascades == 0) {
+                                extraTurn = true;
+                            }
+                        } else if (len == 4) {
+                            shapeScore += 700 * mult;
+                            if (cascades == 0) {
+                                extraTurn = true;
+                            }
+                        }
+                    }
+                    c = end;
+                }
+            }
+
+            // Vertical runs
+            for (int c = 0; c < 8; ++c) {
+                int r = 0;
+                while (r < 8) {
+                    short val = board[r][c];
+                    int end = r + 1;
+                    while (end < 8 && board[end][c] == val) {
+                        ++end;
+                    }
+                    int len = end - r;
+                    if (val >= 0 && len >= 3) {
+                        found = true;
+                        for (int k = r; k < end; ++k) {
+                            matched[k][c] = true;
+                            vLen[k][c] = len;
+                        }
+                        int mult = cascades == 0 ? 10 : 7;
+                        if (len >= 5) {
+                            shapeScore += 1800 * mult;
+                            if (cascades == 0) {
+                                extraTurn = true;
+                            }
+                        } else if (len == 4) {
+                            shapeScore += 700 * mult;
+                            if (cascades == 0) {
+                                extraTurn = true;
+                            }
+                        }
+                    }
+                    r = end;
+                }
+            }
+
+            if (!found) {
+                break;
+            }
+            ++cascades;
+
+            for (int r = 0; r < 8; ++r) {
+                for (int c = 0; c < 8; ++c) {
+                    if (!matched[r][c]) {
+                        continue;
+                    }
+                    ++cleared;
+                    if (hLen[r][c] >= 3 && vLen[r][c] >= 3) {
+                        shapeScore += (cascades == 1 ? 9500 : 6000);
+                        if (cascades == 1) {
+                            extraTurn = true;
+                        }
+                    }
+                    gemBonus += hn.gemWeight(board[r][c], priorityColor);
+                }
+            }
+
+            hn.void_a(board, matched);
+        }
+
+        if (cascades == 0) {
+            return false;
+        }
+
+        int score = cascades * 10000 + cleared * 250 + shapeScore + gemBonus;
+        outStats[0] = score;
+        outStats[1] = cascades;
+        outStats[2] = cleared;
+        outStats[3] = extraTurn ? 1 : 0;
+        outStats[4] = gemBonus;
+        return true;
+    }
+
+    private static int gemWeight(int color, int priorityColor) {
+        int w = 0;
+        if (priorityColor >= 0 && priorityColor <= 5 && color == priorityColor) {
+            w += 350;
+        }
+        switch (color) {
+            case 3: // Xanh lam (Kim cuong xanh / Mana)
+                return w + 160;
+            case 5: // Tim (Ngoc huyen bi)
+                return w + 140;
+            case 4: // Xanh la
+                return w + 90;
+            case 0: // Vang
+                return w + 80;
+            case 1: // Trang
+                return w + 50;
+            case 2: // Do
+                return w + 40;
+            default:
+                return w;
+        }
+    }
+
+    private static void copyBoard(short[][] src, short[][] dst) {
+        for (int r = 0; r < 8; ++r) {
+            System.arraycopy(src[r], 0, dst[r], 0, 8);
+        }
+    }
+
+    private static int bestFollowUpScore(short[][] board, int priorityColor) {
+        int best = 0;
+        short[][] sim = new short[8][8];
+        int[] stats = new int[5];
+        for (int r = 0; r < 8; ++r) {
+            for (int c = 0; c < 8; ++c) {
+                short v = board[r][c];
+                if (v < 0) {
+                    continue;
+                }
+                if (c < 7 && board[r][c + 1] >= 0 && board[r][c + 1] != v) {
+                    hn.copyBoard(board, sim);
+                    sim[r][c] = board[r][c + 1];
+                    sim[r][c + 1] = v;
+                    if (hn.c(sim, r, c) >= 3 || hn.c(sim, r, c + 1) >= 3) {
+                        if (hn.evalBoard(sim, priorityColor, stats) && stats[0] > best) {
+                            best = stats[0];
+                        }
+                    }
+                }
+                if (r < 7 && board[r + 1][c] >= 0 && board[r + 1][c] != v) {
+                    hn.copyBoard(board, sim);
+                    sim[r][c] = board[r + 1][c];
+                    sim[r + 1][c] = v;
+                    if (hn.c(sim, r, c) >= 3 || hn.c(sim, r + 1, c) >= 3) {
+                        if (hn.evalBoard(sim, priorityColor, stats) && stats[0] > best) {
+                            best = stats[0];
+                        }
+                    }
+                }
+            }
+        }
+        return best;
     }
 
     static int a(short[][] sArray, int n2, int n3, int n4, int n5, int n6) {
-        int n7 = sArray[n2][n3];
-        int n8 = sArray[n4][n5];
-        if (n7 >= 0 && n8 >= 0 && n7 != n8) {
-            int n9;
-            int n10;
-            int n11;
-            int n12;
-            short[][] sArray2 = new short[8][8];
-            for (n12 = 0; n12 < 8; ++n12) {
-                for (n11 = 0; n11 < 8; ++n11) {
-                    sArray2[n12][n11] = sArray[n12][n11];
-                }
-            }
-            sArray2[n2][n3] = (short)n8;
-            sArray2[n4][n5] = (short)n7;
-            n12 = hn.c(sArray2, n2, n3);
-            n11 = hn.c(sArray2, n4, n5);
-            if (n12 < 3 && n11 < 3) {
-                return -1;
-            }
-            int n13 = n12 > n11 ? n12 : n11;
-            int n14 = hn.boolean_a(sArray2, n2, n3) || hn.boolean_a(sArray2, n4, n5) ? 1 : 0;
-            int n15 = 0;
-            int n16 = 0;
-            boolean[][] blArray = new boolean[8][8];
-            while (n15 < 10) {
-                for (n10 = 0; n10 < 8; ++n10) {
-                    for (n9 = 0; n9 < 8; ++n9) {
-                        blArray[n10][n9] = false;
-                    }
-                }
-                if (!hn.boolean_a(sArray2, blArray)) break;
-                ++n15;
-                for (n10 = 0; n10 < 8; ++n10) {
-                    for (n9 = 0; n9 < 8; ++n9) {
-                        if (!blArray[n10][n9]) continue;
-                        ++n16;
-                    }
-                }
-                hn.void_a(sArray2, blArray);
-            }
-            n10 = n15 * 10000 + n16 * 100;
-            if (n13 >= 5) {
-                n10 += 5000;
-            } else if (n13 == 4) {
-                n10 += 2000;
-            }
-            if (n14 != 0) {
-                n10 += 3000;
-            }
-            n9 = n12 >= 3 ? n8 : n7;
-            return n10 + hn.l(n9, n6);
+        short n7 = sArray[n2][n3];
+        short n8 = sArray[n4][n5];
+        if (n7 < 0 || n8 < 0 || n7 == n8) {
+            return -1;
         }
-        return -1;
+        short[][] sim = new short[8][8];
+        hn.copyBoard(sArray, sim);
+        sim[n2][n3] = n8;
+        sim[n4][n5] = n7;
+        int m1 = hn.c(sim, n2, n3);
+        int m2 = hn.c(sim, n4, n5);
+        if (m1 < 3 && m2 < 3) {
+            return -1;
+        }
+
+        int[] stats = new int[5];
+        if (!hn.evalBoard(sim, n6, stats)) {
+            return -1;
+        }
+        int score = stats[0];
+        // Bonus if both swapped gems simultaneously form matches
+        if (m1 >= 3 && m2 >= 3) {
+            score += 2500;
+        }
+
+        // 2-ply lookahead on the resulting board after gravity:
+        // If we earned an extra turn (match-4 / match-5 / L-T), high follow-up is OUR bonus;
+        // otherwise high follow-up is dangerous because it's the opponent's turn.
+        int followUp = hn.bestFollowUpScore(sim, n6);
+        if (stats[3] == 1) {
+            score += (followUp * 45) / 100;
+        } else {
+            score -= (followUp * 35) / 100;
+        }
+        return score;
     }
 
     static boolean a(Vector vector, int n2, int n3) {
@@ -127,89 +289,31 @@ public final class hn {
         return n5;
     }
 
-    static boolean boolean_a(short[][] sArray, boolean[][] blArray) {
-        int n2;
-        int n3;
-        int n4;
-        int n5;
-        int n6 = 0;
-        for (n5 = 0; n5 < 8; ++n5) {
-            n4 = 0;
-            while (n4 < 8) {
-                for (n3 = n4 + 1; n3 < 8 && sArray[n5][n3] == sArray[n5][n4]; ++n3) {
-                }
-                if (sArray[n5][n4] >= 0 && n3 - n4 >= 3) {
-                    for (n2 = n4; n2 < n3; ++n2) {
-                        blArray[n5][n2] = true;
-                    }
-                    n6 = 1;
-                }
-                n4 = n3;
-            }
-        }
-        for (n5 = 0; n5 < 8; ++n5) {
-            n4 = 0;
-            while (n4 < 8) {
-                for (n3 = n4 + 1; n3 < 8 && sArray[n3][n5] == sArray[n4][n5]; ++n3) {
-                }
-                if (sArray[n4][n5] >= 0 && n3 - n4 >= 3) {
-                    for (n2 = n4; n2 < n3; ++n2) {
-                        blArray[n2][n5] = true;
-                    }
-                    n6 = 1;
-                }
-                n4 = n3;
-            }
-        }
-        return n6 != 0;
-    }
-
-    static int l(int n2, int n3) {
-        if (n3 >= 0 && n3 <= 5 && n2 == n3) {
-            return 60;
-        }
-        if (n2 == 3) {
-            return 50;
-        }
-        if (n2 == 4) {
-            return 40;
-        }
-        if (n2 == 0) {
-            return 30;
-        }
-        if (n2 == 1) {
-            return 20;
-        }
-        if (n2 == 2) {
-            return 10;
-        }
-        return 0;
-    }
-
     public static int[] a(short[] sArray, int n2, Vector vector) {
         int n3;
         short[][] sArray2 = new short[8][8];
         for (n3 = 0; n3 < 64; ++n3) {
             sArray2[n3 >> 3][n3 & 7] = sArray[n3];
         }
-        n3 = -1;
+        int bestScore = Integer.MIN_VALUE;
         int[] nArray = ai;
         for (int i2 = 0; i2 < 8; ++i2) {
             for (int i3 = 0; i3 < 8; ++i3) {
                 int n4;
-                if (i3 < 7 && !hn.a(vector, (i2 << 3) + i3, (i2 << 3) + i3 + 1) && (n4 = hn.a(sArray2, i2, i3, i2, i3 + 1, n2)) > n3) {
-                    n3 = n4;
-                    int[] nArray2 = new int[2];
-                    nArray2[0] = (i2 << 3) + i3;
-                    nArray2[1] = (i2 << 3) + i3 + 1;
-                    nArray = nArray2;
+                if (i3 < 7 && !hn.a(vector, (i2 << 3) + i3, (i2 << 3) + i3 + 1)) {
+                    n4 = hn.a(sArray2, i2, i3, i2, i3 + 1, n2);
+                    if (n4 != -1 && n4 > bestScore) {
+                        bestScore = n4;
+                        nArray = new int[]{(i2 << 3) + i3, (i2 << 3) + i3 + 1};
+                    }
                 }
-                if (i2 >= 7 || hn.a(vector, (i2 << 3) + i3, (i2 + 1 << 3) + i3) || (n4 = hn.a(sArray2, i2, i3, i2 + 1, i3, n2)) <= n3) continue;
-                n3 = n4;
-                int[] nArray3 = new int[2];
-                nArray3[0] = (i2 << 3) + i3;
-                nArray3[1] = (i2 + 1 << 3) + i3;
-                nArray = nArray3;
+                if (i2 < 7 && !hn.a(vector, (i2 << 3) + i3, (i2 + 1 << 3) + i3)) {
+                    n4 = hn.a(sArray2, i2, i3, i2 + 1, i3, n2);
+                    if (n4 != -1 && n4 > bestScore) {
+                        bestScore = n4;
+                        nArray = new int[]{(i2 << 3) + i3, (i2 + 1 << 3) + i3};
+                    }
+                }
             }
         }
         return nArray;
@@ -227,12 +331,4 @@ public final class hn {
             }
         }
     }
-
-    static boolean boolean_a(short[][] sArray, int n2, int n3) {
-        if (sArray[n2][n3] >= 0 && hn.int_a(sArray, n2, n3) >= 3 && hn.b(sArray, n2, n3) >= 3) {
-            return true;
-        }
-        return false;
-    }
 }
-
